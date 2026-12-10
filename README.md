@@ -1,6 +1,10 @@
 # Dota 2 迷乱奇境图鉴
 
-简体中文玩家图鉴，基线为北京时间 2026 年 12 月 10 日的客户端 7022。可直接打开 [index.html](index.html)。电脑和手机均使用同一个页面，英雄、物品、遭遇和成就有独立的分享链接。
+**[进入迷乱奇境在线图鉴 →](https://lootc.github.io/midway-of-madness-atlas-zh/)**
+
+[查英雄](https://lootc.github.io/midway-of-madness-atlas-zh/#/heroes) · [配四人阵容](https://lootc.github.io/midway-of-madness-atlas-zh/#/teams) · [刷成就](https://lootc.github.io/midway-of-madness-atlas-zh/#/achievements)
+
+简体中文玩家图鉴，基线为北京时间 2026 年 12 月 10 日的客户端 7022。电脑和手机均可浏览。离线使用时，下载并解压整个项目，再用浏览器打开 `index.html`。
 
 ## 查阅与记进度
 
