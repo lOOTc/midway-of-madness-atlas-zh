@@ -179,14 +179,14 @@
   {
     "id": "beat_ascension_5",
     "gameId": 7,
-    "name": "在癫狂难度下击败科里奥克奇",
+    "name": "在疯魔难度下击败科里奥克奇",
     "en": "Defeat Cogliacci on Insanity Difficulty",
     "category": "难度通关",
-    "summary": "在癫狂难度下击败科里奥克奇",
-    "tip": "选择 D6 癫狂完成最终首领战，在结算界面检查通关进度。",
+    "summary": "在疯魔难度下击败科里奥克奇",
+    "tip": "选择 D6 疯魔完成最终首领战，在结算界面检查通关进度。",
     "requirements": [
-      "在癫狂难度下击败科里奥克奇",
-      "配置最低难度为 D6 癫狂。",
+      "在疯魔难度下击败科里奥克奇",
+      "配置最低难度为 D6 疯魔。",
       "此成就属于第二幕第二章解锁的内容。"
     ],
     "minAscension": 5,
@@ -259,7 +259,7 @@
     "en": "Defeat Cogliacci on Puppet King Difficulty or higher with every hero",
     "category": "难度通关",
     "summary": "使用每一名英雄在木偶王或更高难度下击败科里奥克奇",
-    "tip": "在每个英雄页面分别勾选木偶王或癫狂通关，以免漏刷。更低难度的胜场不会满足此门槛。",
+    "tip": "在车队档案按英雄勾选木偶王或疯魔通关，以免漏刷。更低难度的胜场不会满足此门槛。",
     "requirements": [
       "使用每一名英雄在木偶王或更高难度下击败科里奥克奇",
       "配置最低难度为 D5 木偶王。",

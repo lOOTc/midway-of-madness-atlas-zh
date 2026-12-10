@@ -49,7 +49,10 @@ window.renderWorld=(root,c,page,id,params)=>{
     html+=group('攻略与判定',list(x.tip));
     const pairs=[['items','item',x.itemIds||x.relatedItemIds],['heroes','hero',x.heroIds],['events','event',x.eventIds],['monsters','monster',x.monsterIds],['encounters','encounter',x.encounterIds]];
     let links=pairs.map(([k,t,ids])=>related(k,t,ids)).join('');
-    if(!links){if(/antique|craft/.test(id))links='<a class="chip" href="#/items?tab=antiques">古董配方</a>';else if(/hero/.test(id))links='<a class="chip" href="#/heroes">英雄强度与物品池</a>';else if(/ascension|cogliacci/.test(id))links=related('monsters','monster',['npc_dota_boss_cogliacci']);}
+    if(/antique|craft/.test(id))links+='<a class="chip" href="#/items?tab=antiques">全部古董配方</a>';
+    if(/hero/.test(id))links+='<a class="chip" href="#/heroes">英雄强度与物品池</a>';
+    if(/souvenir/.test(id))links+='<a class="chip" href="#/items?category=纪念品">纪念品与英雄归属</a>';
+    if(!links&&/ascension|cogliacci/.test(id))links=related('monsters','monster',['npc_dota_boss_cogliacci']);
     html+=group('相关条目',links);
   }
   html+=`<div class="sources">客户端 7022 · ${x.source?.startsWith('https://')?src(x.source,'配置原文'):src(c.gameSources.configuration,'模式配置')}${(x.additionalSources||[]).filter(u=>typeof u==='string'&&u.startsWith('https://')).map((u,i)=>src(u,'补充来源 '+(i+1))).join('')}</div>`;root.innerHTML=html;

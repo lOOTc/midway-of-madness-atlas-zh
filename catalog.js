@@ -47,7 +47,7 @@ window.renderCatalog = (root,c,page,id,params)=>{
     }detail();return;
   }
   if(page==='items'){
-    let tab=params.get('tab')||'all', inventory=new Map(),query='',category='';
+    let tab=params.get('tab')||'all', inventory=new Map(),query='',category=params.get('category')||'';
     const recipeItems=data.items.filter(x=>x.recipes?.length);
     const components=[...new Set(recipeItems.flatMap(x=>x.recipes.flatMap(r=>r.ingredients)))].map(id=>maps.items.get(id)).filter(Boolean).sort((a,b)=>a.name.localeCompare(b.name,'zh'));
     function inventoryView(){

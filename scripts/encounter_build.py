@@ -10,7 +10,7 @@ from html import unescape
 from encounter_sources import NPC, SCRIPTS, LOC, REPO, PROJECT, fetch, kv3, kv1, walk, localization, chinese_localizations
 from encounter_notes import MECHANICS, MORPH_TACTICS, combat_fields
 
-DIFFICULTIES = ["小丑","王牌小丑","宫廷小丑","花衣小丑","木偶王","癫狂"]
+DIFFICULTIES = ["小丑","王牌小丑","宫廷小丑","花衣小丑","木偶王","疯魔"]
 VALUE_LABELS = {
     "damage":"伤害","duration":"持续（秒）","radius":"半径","impact_radius":"打击半径","explosion_radius":"爆炸半径",
     "damage_per_second":"每秒伤害","stun_duration":"眩晕（秒）","root_duration":"定身（秒）","interval":"间隔（秒）",
@@ -342,6 +342,7 @@ def build_events(defs,stages,name,english,ability,source):
 
 def build_achievements(defs,zh,en,source):
     corrected = {
+        "beat_ascension_5":"在疯魔难度下击败科里奥克奇",
         "reach_aghanim":"抵达巅峰法师阿哈利姆",
         "beat_aghanim":"击败巅峰法师阿哈利姆",
         "beat_ascension_3_all_heroes":"使用每一名英雄在木偶王或更高难度下击败科里奥克奇",
@@ -353,7 +354,7 @@ def build_achievements(defs,zh,en,source):
         "play_the_mode":"完成一局后检查模式的成就面板。",
         "reach_aghanim":"记录抵达阿哈利姆房间的对局；抵达与击败是两个成就。",
         "beat_aghanim":"预留位移与持续输出给最后的水晶、长矛和光束阶段。",
-        "beat_ascension_3_all_heroes":"在每个英雄页面分别勾选木偶王或癫狂通关，以免漏刷。更低难度的胜场不会满足此门槛。",
+        "beat_ascension_3_all_heroes":"在车队档案按英雄勾选木偶王或疯魔通关，以免漏刷。更低难度的胜场不会满足此门槛。",
         "discover_an_antique":"在英雄物品池里选定一件古董，按配方收集组件和卷轴。",
         "discover_all_antiques":"成就配置列出 26 个可计数物品 ID，完成其中 22 种即可。同一件重复合成不会增加种类。",
         "win_with_all_souvenirs":"优先选择尚未登记的纪念品，并让该局至少通过第一位首领。",
