@@ -1,0 +1,399 @@
+[
+  {
+    "id": "bonus_unicycle_race",
+    "name": "独轮车大赛",
+    "en": "Unicycle Derby",
+    "category": "幕间小游戏",
+    "summary": "尽可能多骑几圈，沿途收集金币。躲开香蕉。",
+    "tip": "先认清弯道再加速，直线路段连吃金币。为一枚弯外金币掉头通常会损失整圈时间。 队员可分跑赛道内外侧，避免争抢同一串金币或撞在一起。",
+    "encounterId": "bonus_unicycle_race",
+    "rules": [
+      "沿赛道完成整圈，途中可拾取金币。碰香蕉会打滑，撞树也会损失速度。",
+      "高速时转向较慢，进弯前可以减速。"
+    ],
+    "scoring": [
+      "每枚金币 10 金。",
+      "每完成一圈 200 金。",
+      "杂耍结算的收集金钱会发给所有队员；如出现第一名奖励，并列时分摊该奖励。"
+    ],
+    "abilities": [
+      {
+        "id": "unicycle_race_summon_unicycle",
+        "name": "独轮车",
+        "en": "Unicycle Race Summon Unicycle",
+        "description": "一辆竞速独轮车。撞上墙壁、树木或其他骑手会将你弹回并使你被减速，而你下车时撞到的骑手会被眩晕。如果你被撞下车，可以走回你的独轮车重新骑上去。",
+        "values": [
+          {
+            "label": "打击半径",
+            "value": "75"
+          },
+          {
+            "label": "击退距离",
+            "value": "70"
+          },
+          {
+            "label": "冷却（秒）",
+            "value": "3.0"
+          },
+          {
+            "label": "施法前摇（秒）",
+            "value": "0.5"
+          }
+        ]
+      },
+      {
+        "id": "unicycle_race_speed_boost",
+        "name": "加速",
+        "en": "Unicycle Race Speed Boost",
+        "description": "用力蹬2秒。提升最大速度和加速度。加速时转向更困难。",
+        "values": [
+          {
+            "label": "持续（秒）",
+            "value": "2"
+          },
+          {
+            "label": "冷却（秒）",
+            "value": "5"
+          },
+          {
+            "label": "施法前摇（秒）",
+            "value": "0.0"
+          }
+        ]
+      },
+      {
+        "id": "unicycle_race_slow_down",
+        "name": "减速",
+        "en": "Unicycle Race Slow Down",
+        "description": "急刹车0.5秒，以便通过急转弯。",
+        "values": [
+          {
+            "label": "持续（秒）",
+            "value": "0.5"
+          },
+          {
+            "label": "冷却（秒）",
+            "value": "1"
+          },
+          {
+            "label": "施法前摇（秒）",
+            "value": "0.0"
+          }
+        ]
+      },
+      {
+        "id": "unicycle_race_bananas",
+        "name": "香蕉",
+        "en": "Unicycle Race Bananas",
+        "description": "向你所在的赛道上投掷一个香蕉皮。第一个碾过它的骑手会从独轮车上摔下来。",
+        "values": [
+          {
+            "label": "冷却（秒）",
+            "value": "20"
+          },
+          {
+            "label": "施法前摇（秒）",
+            "value": "0.0"
+          }
+        ]
+      }
+    ],
+    "duration": 45,
+    "stages": [
+      "杂耍表演 1"
+    ],
+    "source": "https://github.com/SteamDatabase/GameTracking-Dota2/blob/c0aed141f65e851d1333414ff1fda9b103ec9d7d/game/dota_addons/dark_carnival/scripts/npc/npc_abilities_event_rounds.txt",
+    "additionalSources": [
+      "https://github.com/SteamDatabase/GameTracking-Dota2/blob/c0aed141f65e851d1333414ff1fda9b103ec9d7d/game/dota/pak01_dir/resource/localization/dark_carnival_game_mode_english.txt"
+    ]
+  },
+  {
+    "id": "bonus_tight_rope",
+    "name": "平衡表演",
+    "en": "Balance Act",
+    "category": "幕间小游戏",
+    "summary": "走过钢丝绳，不要掉下去。",
+    "tip": "跳跃落点在相邻钢索上；前后夹击时把战盾留给无法避开的飞刀。 队员走相邻绳索，领先者报飞刀方向，给后方留出换绳落点。",
+    "encounterId": "bonus_tight_rope",
+    "rules": [
+      "在相邻钢索间跳跃，兼顾飞刀轨迹、金币与落脚点。",
+      "有 3 次尝试，剩余尝试次数是结算项目。"
+    ],
+    "scoring": [
+      "每枚金币 40 金。",
+      "结算另统计剩余尝试次数。",
+      "杂耍结算的收集金钱会发给所有队员；如出现第一名奖励，并列时分摊该奖励。"
+    ],
+    "abilities": [
+      {
+        "id": "dark_carnival_tight_rope_jump",
+        "name": "跳跃",
+        "en": "Tight Rope Jump",
+        "description": "跳跃到相邻绳索上的最近点，最远为140距离。",
+        "values": [
+          {
+            "label": "眩晕（秒）",
+            "value": "0"
+          },
+          {
+            "label": "跳跃距离",
+            "value": "140"
+          },
+          {
+            "label": "冷却（秒）",
+            "value": "0.7"
+          },
+          {
+            "label": "施法距离",
+            "value": "300"
+          },
+          {
+            "label": "施法前摇（秒）",
+            "value": "0.0"
+          }
+        ]
+      },
+      {
+        "id": "dark_carnival_tight_rope_shield",
+        "name": "战盾",
+        "en": "Tight Rope Shield",
+        "description": "在2秒内，来自任意方向射向你的匕首都会被格挡。",
+        "values": [
+          {
+            "label": "持续（秒）",
+            "value": "2"
+          },
+          {
+            "label": "冷却（秒）",
+            "value": "12"
+          },
+          {
+            "label": "施法前摇（秒）",
+            "value": "0.0"
+          }
+        ]
+      }
+    ],
+    "duration": 60,
+    "stages": [
+      "杂耍表演 1"
+    ],
+    "source": "https://github.com/SteamDatabase/GameTracking-Dota2/blob/c0aed141f65e851d1333414ff1fda9b103ec9d7d/game/dota_addons/dark_carnival/scripts/npc/npc_abilities_event_rounds.txt",
+    "additionalSources": [
+      "https://github.com/SteamDatabase/GameTracking-Dota2/blob/c0aed141f65e851d1333414ff1fda9b103ec9d7d/game/dota/pak01_dir/resource/localization/dark_carnival_game_mode_english.txt"
+    ]
+  },
+  {
+    "id": "bonus_rolling_globe",
+    "name": "环球旅行",
+    "en": "Globetrotting",
+    "category": "幕间小游戏",
+    "summary": "接住金币，躲开炸弹，小心大风",
+    "tip": "在场地中部预判金币落点，阵风来时提前向内侧调整，避免被推下边缘。 分别负责不同的落币区，给转向和刹球留出余地，不要为了同一枚金币互相碰撞。",
+    "encounterId": "bonus_rolling_globe",
+    "rules": [
+      "利用滚球接住掉落的金币，避开炸弹。球有惯性，阵风会改变运动轨迹。",
+      "冲刺期间方向锁定，结束后有喘息时间。"
+    ],
+    "scoring": [
+      "每枚金币 30 金。",
+      "杂耍结算的收集金钱会发给所有队员；如出现第一名奖励，并列时分摊该奖励。"
+    ],
+    "abilities": [
+      {
+        "id": "dark_carnival_rolling_globe_mad_dash",
+        "name": "疯狂冲刺！",
+        "en": "Rolling Globe Mad Dash",
+        "description": "以更大的力度向你面朝的方向推动你的球，持续1.5秒。冲刺期间你的朝向将被锁定，冲刺结束后需要1秒来喘口气。",
+        "values": [
+          {
+            "label": "持续（秒）",
+            "value": "1.5"
+          },
+          {
+            "label": "冷却（秒）",
+            "value": "7"
+          },
+          {
+            "label": "施法前摇（秒）",
+            "value": "0.0"
+          }
+        ]
+      }
+    ],
+    "duration": 60,
+    "stages": [
+      "杂耍表演 1"
+    ],
+    "source": "https://github.com/SteamDatabase/GameTracking-Dota2/blob/c0aed141f65e851d1333414ff1fda9b103ec9d7d/game/dota_addons/dark_carnival/scripts/npc/npc_abilities_event_rounds.txt",
+    "additionalSources": [
+      "https://github.com/SteamDatabase/GameTracking-Dota2/blob/c0aed141f65e851d1333414ff1fda9b103ec9d7d/game/dota/pak01_dir/resource/localization/dark_carnival_game_mode_english.txt"
+    ]
+  },
+  {
+    "id": "bonus_player_battle",
+    "name": "马戏团大乱斗",
+    "en": "Big Top Brawl",
+    "category": "幕间小游戏",
+    "summary": "战斗至倒计时结束。",
+    "tip": "想刷存活成就时，保留保命技能应对最后一人；刷伤害时抓住对手技能空档再追击。 这是玩家间对战；需要最后存活成就的队员应优先保证存活，其他人仍可通过输出累计结算金钱。",
+    "encounterId": "bonus_player_battle",
+    "rules": [
+      "玩家相互交战直到倒计时结束。",
+      "结算记录伤害与金钱，最后存活者可触发独立成就。"
+    ],
+    "scoring": [
+      "游戏以每造成 100 点伤害为一个计分项目。",
+      "金钱结算包含领取金钱与第一名奖励。",
+      "杂耍结算的收集金钱会发给所有队员；如出现第一名奖励，并列时分摊该奖励。"
+    ],
+    "abilities": [],
+    "duration": 45,
+    "stages": [
+      "杂耍表演 2"
+    ],
+    "source": "https://github.com/SteamDatabase/GameTracking-Dota2/blob/c0aed141f65e851d1333414ff1fda9b103ec9d7d/game/dota_addons/dark_carnival/scripts/npc/npc_abilities_event_rounds.txt",
+    "additionalSources": [
+      "https://github.com/SteamDatabase/GameTracking-Dota2/blob/c0aed141f65e851d1333414ff1fda9b103ec9d7d/game/dota/pak01_dir/resource/localization/dark_carnival_game_mode_english.txt"
+    ]
+  },
+  {
+    "id": "bonus_hero_cannonball",
+    "name": "英雄炮弹",
+    "en": "Hero Cannonball",
+    "category": "幕间小游戏",
+    "summary": "从大炮里把自己发射出去，击碎目标，但要避开红色的目标。",
+    "tip": "先看目标的移动方向，提前量瞄金靶；红靶即将切入射线时等其经过再发射。 不同炮位分别追踪不同金靶，避免两人同时瞄准一个将被打掉的靶。",
+    "encounterId": "bonus_hero_cannonball",
+    "rules": [
+      "调整朝向，用发射技能把自己打向移动靶。",
+      "普通靶和金靶加分，红靶扣分。"
+    ],
+    "scoring": [
+      "普通靶 +4 分，金靶 +25 分，红靶 −10 分。",
+      "每分基础换算 10 金。",
+      "杂耍结算的收集金钱会发给所有队员；如出现第一名奖励，并列时分摊该奖励。"
+    ],
+    "abilities": [
+      {
+        "id": "dark_carnival_hero_cannonball_fire",
+        "name": "发射！",
+        "en": "Hero Cannonball Fire",
+        "description": "面向前方，把自己从大炮里发射出去。",
+        "values": [
+          {
+            "label": "冷却（秒）",
+            "value": "0"
+          },
+          {
+            "label": "施法前摇（秒）",
+            "value": "0.0"
+          }
+        ]
+      }
+    ],
+    "duration": 45,
+    "stages": [
+      "杂耍表演 2"
+    ],
+    "source": "https://github.com/SteamDatabase/GameTracking-Dota2/blob/c0aed141f65e851d1333414ff1fda9b103ec9d7d/game/dota_addons/dark_carnival/scripts/npc/npc_abilities_event_rounds.txt",
+    "additionalSources": [
+      "https://github.com/SteamDatabase/GameTracking-Dota2/blob/c0aed141f65e851d1333414ff1fda9b103ec9d7d/game/dota/pak01_dir/resource/localization/dark_carnival_game_mode_english.txt"
+    ]
+  },
+  {
+    "id": "bonus_mystery_box",
+    "name": "神秘洗牌",
+    "en": "Mystery Shuffle",
+    "category": "幕间小游戏",
+    "summary": "盯紧移动的箱子，打开其中三个可以获得里面的内容。",
+    "tip": "开局只追一两个确定有大金币的箱子，队员分别记住不同位置，洗牌结束再报点。 四人分别报自己盯住的箱子，先开已确认的金币箱，再处理未确定的位置。",
+    "encounterId": "bonus_mystery_box",
+    "rules": [
+      "观察最初展示的内容，随后跟踪移动的箱子。",
+      "每人可打开 3 个箱子，箱内也可能藏有地雷。"
+    ],
+    "scoring": [
+      "大金币 500 金，小金币 150 金。",
+      "每名玩家有 3 次开箱机会。",
+      "杂耍结算的收集金钱会发给所有队员；如出现第一名奖励，并列时分摊该奖励。"
+    ],
+    "abilities": [
+      {
+        "id": "dark_carnival_mystery_box_open",
+        "name": "开箱",
+        "en": "Mystery Box Open",
+        "description": "打开一个百戏大王的箱子，看看里面有什么。",
+        "values": [
+          {
+            "label": "施法距离",
+            "value": "200"
+          },
+          {
+            "label": "施法前摇（秒）",
+            "value": "0.0"
+          }
+        ]
+      }
+    ],
+    "duration": 45,
+    "stages": [
+      "杂耍表演 2"
+    ],
+    "source": "https://github.com/SteamDatabase/GameTracking-Dota2/blob/c0aed141f65e851d1333414ff1fda9b103ec9d7d/game/dota_addons/dark_carnival/scripts/npc/npc_abilities_event_rounds.txt",
+    "additionalSources": [
+      "https://github.com/SteamDatabase/GameTracking-Dota2/blob/c0aed141f65e851d1333414ff1fda9b103ec9d7d/game/dota/pak01_dir/resource/localization/dark_carnival_game_mode_english.txt"
+    ]
+  },
+  {
+    "id": "bonus_chicken",
+    "name": "咯咯鸡",
+    "en": "Cluckles",
+    "category": "奖励事件",
+    "summary": "追赶不会死亡的奖励鸡，靠造成伤害获取金袋。",
+    "tip": "安排一人沿鸡的移动方向捡袋，其余人持续输出。该独立配置未列入两轮常规杂耍的候选名单。",
+    "encounterId": "bonus_chicken",
+    "rules": [
+      "持续攻击咯咯鸡使其掉落金袋，掉落后及时捡取。",
+      "奖励鸡不会死亡，每掉一个金袋移动就会更快。",
+      "另一种遇法是在战斗轮次开箱遇见奖励鸡，该机制持续 20 秒。独立奖励场的配置时限则为 30 秒。"
+    ],
+    "scoring": [
+      "两个技能档的掉落阈值分别为 200 / 400 伤害，每次掉落 3 袋。",
+      "每袋 20 / 40 金，本事件技能表内总上限为 2500 / 4000 金。",
+      "箱子奖励鸡有独立的轮次奖池：首个战斗轮为 500 金，终场轮为 4000 金。刷出概率的单位未公开。"
+    ],
+    "abilities": [
+      {
+        "id": "dark_carnival_bonus_chicken",
+        "name": "金鹅",
+        "en": "Bonus Chicken",
+        "description": "咯咯鸡每受到200 / 400点伤害就会抖落3袋金袋，每袋价值20 / 40金钱，最高总计2500 / 4000金钱。咕咕鸡每掉落一袋金袋都会跑得更快，不会阵亡。",
+        "values": [
+          {
+            "label": "每次掉落所需伤害",
+            "value": "200 / 400"
+          },
+          {
+            "label": "每袋金钱",
+            "value": "20 / 40"
+          },
+          {
+            "label": "总金钱上限",
+            "value": "2500 / 4000"
+          },
+          {
+            "label": "每次数量",
+            "value": "3"
+          }
+        ]
+      }
+    ],
+    "duration": 30,
+    "stages": [],
+    "source": "https://github.com/SteamDatabase/GameTracking-Dota2/blob/c0aed141f65e851d1333414ff1fda9b103ec9d7d/game/dota_addons/dark_carnival/scripts/npc/npc_abilities_event_rounds.txt",
+    "additionalSources": [
+      "https://github.com/SteamDatabase/GameTracking-Dota2/blob/c0aed141f65e851d1333414ff1fda9b103ec9d7d/game/dota/pak01_dir/scripts/dark_carnival_game_mode.vdata"
+    ]
+  }
+]

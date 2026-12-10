@@ -1,0 +1,1198 @@
+[
+  {
+    "id": "combat_1_melee_clowns",
+    "name": "欢乐大棒槌",
+    "en": "Comedy Clubbers",
+    "category": "常规战斗",
+    "summary": "主要敌人：硬核段子手、俏皮话大王。",
+    "tip": "先随队处理场上能控制或远程输出的敌人，范围伤害覆盖这些近战单位。",
+    "monsterIds": [
+      "npc_dota_clown_melee_creep",
+      "npc_dota_clown_melee_creep_medium"
+    ],
+    "duration": 70,
+    "gameId": 1,
+    "stages": [
+      "关卡 1-1"
+    ],
+    "inRoundPool": true,
+    "family": "小丑",
+    "eventId": null,
+    "minAscension": null,
+    "source": "https://github.com/SteamDatabase/GameTracking-Dota2/blob/c0aed141f65e851d1333414ff1fda9b103ec9d7d/game/dota/pak01_dir/scripts/dark_carnival_game_mode_encounters.vdata"
+  },
+  {
+    "id": "combat_2_ranged_clowns",
+    "name": "吐槽大会",
+    "en": "Comedy Roast",
+    "category": "常规战斗",
+    "summary": "主要敌人：硬核段子手、众包工人。",
+    "tip": "向前发射有宽度的弹道，横向移动可以脱离攻击线。",
+    "monsterIds": [
+      "npc_dota_clown_melee_creep",
+      "npc_dota_ranged_clown"
+    ],
+    "duration": 75,
+    "gameId": 2,
+    "stages": [
+      "关卡 1-2"
+    ],
+    "inRoundPool": true,
+    "family": "小丑",
+    "eventId": null,
+    "minAscension": null,
+    "source": "https://github.com/SteamDatabase/GameTracking-Dota2/blob/c0aed141f65e851d1333414ff1fda9b103ec9d7d/game/dota/pak01_dir/scripts/dark_carnival_game_mode_encounters.vdata"
+  },
+  {
+    "id": "combat_3_giant_clowns",
+    "name": "集体歇斯底里",
+    "en": "Mass Hysteria",
+    "category": "常规战斗",
+    "summary": "主要敌人：硬核段子手、滑稽小丑。",
+    "tip": "挥槌砸击身边的一片区域，命中会眩晕。",
+    "monsterIds": [
+      "npc_dota_clown_melee_creep",
+      "npc_dota_giant_melee_clown"
+    ],
+    "duration": 80,
+    "gameId": 3,
+    "stages": [
+      "关卡 1-3"
+    ],
+    "inRoundPool": true,
+    "family": "小丑",
+    "eventId": null,
+    "minAscension": null,
+    "source": "https://github.com/SteamDatabase/GameTracking-Dota2/blob/c0aed141f65e851d1333414ff1fda9b103ec9d7d/game/dota/pak01_dir/scripts/dark_carnival_game_mode_encounters.vdata"
+  },
+  {
+    "id": "combat_4_life_stealer_automaton",
+    "name": "恶魔附身",
+    "en": "Devils Inside",
+    "category": "机关首领",
+    "summary": "主要敌人：尖牙怪Mk2、硬核段子手。",
+    "tip": "横向避开挥爪，扑击落地后利用动作间隙回击。狂暴或寄生爆炸期间拉开。",
+    "monsterIds": [
+      "npc_dota_life_stealer_automaton",
+      "npc_dota_clown_melee_creep"
+    ],
+    "duration": 120,
+    "gameId": 40,
+    "stages": [
+      "第 1 关：终章"
+    ],
+    "inRoundPool": true,
+    "family": "小丑",
+    "eventId": null,
+    "minAscension": null,
+    "source": "https://github.com/SteamDatabase/GameTracking-Dota2/blob/c0aed141f65e851d1333414ff1fda9b103ec9d7d/game/dota/pak01_dir/scripts/dark_carnival_game_mode_encounters.vdata"
+  },
+  {
+    "id": "combat_6_acrobat",
+    "name": "双重猴戏",
+    "en": "Monkey See, Monkey Deux",
+    "category": "常规战斗",
+    "summary": "主要敌人：气袋小丑、俏皮话大王、小丑猴、硬核段子手。",
+    "tip": "沿前方喷射并位移，留下减速气云。",
+    "monsterIds": [
+      "npc_dota_dark_carnival_whoopie_clown",
+      "npc_dota_clown_melee_creep_medium",
+      "npc_dota_dark_carnival_monkey_king",
+      "npc_dota_clown_melee_creep"
+    ],
+    "duration": 85,
+    "gameId": 6,
+    "stages": [
+      "关卡 2-1"
+    ],
+    "inRoundPool": true,
+    "family": "小丑",
+    "eventId": null,
+    "minAscension": null,
+    "source": "https://github.com/SteamDatabase/GameTracking-Dota2/blob/c0aed141f65e851d1333414ff1fda9b103ec9d7d/game/dota/pak01_dir/scripts/dark_carnival_game_mode_encounters.vdata"
+  },
+  {
+    "id": "combat_7_pie_catapults",
+    "name": "派对至死",
+    "en": "Die à la Mode",
+    "category": "常规战斗",
+    "summary": "主要敌人：投挞机、硬核段子手、俏皮话大王。",
+    "tip": "抛物线投射至目标区，馅饼造成伤害并降低移动和攻击速度。",
+    "monsterIds": [
+      "npc_dota_pie_catapult",
+      "npc_dota_clown_melee_creep",
+      "npc_dota_clown_melee_creep_medium"
+    ],
+    "duration": 90,
+    "gameId": 7,
+    "stages": [
+      "关卡 2-2"
+    ],
+    "inRoundPool": true,
+    "family": "小丑",
+    "eventId": null,
+    "minAscension": null,
+    "source": "https://github.com/SteamDatabase/GameTracking-Dota2/blob/c0aed141f65e851d1333414ff1fda9b103ec9d7d/game/dota/pak01_dir/scripts/dark_carnival_game_mode_encounters.vdata"
+  },
+  {
+    "id": "combat_8_jester_archers",
+    "name": "人身弓击",
+    "en": "Bow-zos",
+    "category": "常规战斗",
+    "summary": "主要敌人：硬核段子手、弓击人。",
+    "tip": "横移穿过箭阵的空隙，避开魔盒落点的减速区。",
+    "monsterIds": [
+      "npc_dota_clown_melee_creep",
+      "npc_dota_jester_archer",
+      "npc_dota_jester_jack_in_the_box"
+    ],
+    "duration": 95,
+    "gameId": 8,
+    "stages": [
+      "关卡 2-3"
+    ],
+    "inRoundPool": true,
+    "family": "小丑",
+    "eventId": null,
+    "minAscension": null,
+    "source": "https://github.com/SteamDatabase/GameTracking-Dota2/blob/c0aed141f65e851d1333414ff1fda9b103ec9d7d/game/dota/pak01_dir/scripts/dark_carnival_game_mode_encounters.vdata"
+  },
+  {
+    "id": "combat_9_sven_automaton",
+    "name": "发条砍刀",
+    "en": "Clockwork Cleaver",
+    "category": "机关首领",
+    "summary": "主要敌人：流浪复制品、硬核段子手。",
+    "tip": "锤子锁定时远离队友，劈砍波横移躲避，近战避开环绕护盾后从侧面输出。",
+    "monsterIds": [
+      "npc_dota_sven_automaton",
+      "npc_dota_clown_melee_creep",
+      "npc_dota_dark_carnival_sven_automaton_warcry_orbit_shield"
+    ],
+    "duration": 120,
+    "gameId": 19,
+    "stages": [
+      "第 2 关：终章"
+    ],
+    "inRoundPool": true,
+    "family": "小丑",
+    "eventId": null,
+    "minAscension": null,
+    "source": "https://github.com/SteamDatabase/GameTracking-Dota2/blob/c0aed141f65e851d1333414ff1fda9b103ec9d7d/game/dota/pak01_dir/scripts/dark_carnival_game_mode_encounters.vdata"
+  },
+  {
+    "id": "combat_11_primal_beast",
+    "name": "傲慢与掠食",
+    "en": "Pride and Predators",
+    "category": "常规战斗",
+    "summary": "主要敌人：压轴大毛兽、硬核段子手、吐槽大师、俏皮话大王。",
+    "tip": "侧移躲冲撞，践踏期间边撤边打。一人被抓时其余人离开砸地区。",
+    "monsterIds": [
+      "npc_dota_creature_primal_beast",
+      "npc_dota_clown_melee_creep",
+      "npc_dota_ranged_clown_flamethrower",
+      "npc_dota_clown_melee_creep_medium"
+    ],
+    "duration": 100,
+    "gameId": 16,
+    "stages": [
+      "关卡 3-1"
+    ],
+    "inRoundPool": true,
+    "family": "小丑",
+    "eventId": null,
+    "minAscension": null,
+    "source": "https://github.com/SteamDatabase/GameTracking-Dota2/blob/c0aed141f65e851d1333414ff1fda9b103ec9d7d/game/dota/pak01_dir/scripts/dark_carnival_game_mode_encounters.vdata"
+  },
+  {
+    "id": "combat_12_clown_confluence",
+    "name": "小丑暴乱",
+    "en": "Mass Clownfusion",
+    "category": "常规战斗",
+    "summary": "主要敌人：爆笑小丑、硬核段子手、滑稽小丑、众包工人、气袋小丑、吐槽大师。",
+    "tip": "近身砸地并眩晕范围内目标。",
+    "monsterIds": [
+      "npc_dota_giga_melee_clown",
+      "npc_dota_clown_melee_creep",
+      "npc_dota_giant_melee_clown",
+      "npc_dota_ranged_clown",
+      "npc_dota_dark_carnival_whoopie_clown",
+      "npc_dota_ranged_clown_flamethrower"
+    ],
+    "duration": 105,
+    "gameId": 21,
+    "stages": [
+      "关卡 3-2"
+    ],
+    "inRoundPool": true,
+    "family": "小丑",
+    "eventId": null,
+    "minAscension": null,
+    "source": "https://github.com/SteamDatabase/GameTracking-Dota2/blob/c0aed141f65e851d1333414ff1fda9b103ec9d7d/game/dota/pak01_dir/scripts/dark_carnival_game_mode_encounters.vdata"
+  },
+  {
+    "id": "combat_11_giga_frog",
+    "name": "蛙池乱斗",
+    "en": "Pondemonium",
+    "category": "常规战斗",
+    "summary": "主要敌人：牛蛙、重装步兵、变形蝌蚪、两栖法师、长鞭、泥潜蛙、蛙灵术士。",
+    "tip": "近距离范围砸击，命中会眩晕。",
+    "monsterIds": [
+      "npc_dota_giga_melee_frog",
+      "npc_dota_frog_melee_creep",
+      "npc_dota_dark_carnival_frog_shaman",
+      "npc_dota_dark_carnival_bubble_frog",
+      "npc_dota_dark_carnival_stun_frog",
+      "npc_dota_dark_carnival_submerge_frog",
+      "npc_dota_dark_carnival_frog_mystic"
+    ],
+    "duration": 100,
+    "gameId": 47,
+    "stages": [
+      "关卡 3-1"
+    ],
+    "inRoundPool": true,
+    "family": "蛙群",
+    "eventId": null,
+    "minAscension": null,
+    "source": "https://github.com/SteamDatabase/GameTracking-Dota2/blob/c0aed141f65e851d1333414ff1fda9b103ec9d7d/game/dota/pak01_dir/scripts/dark_carnival_game_mode_encounters.vdata"
+  },
+  {
+    "id": "combat_12_gaolers",
+    "name": "狱卒围场",
+    "en": "Jailhouse Croak",
+    "category": "常规战斗",
+    "summary": "主要敌人：海妖束缚者、狱卒、重装步兵、变形蝌蚪、两栖法师、长鞭、泥潜蛙、蛙灵术士。",
+    "tip": "射出网，命中区域内的目标会被定身。",
+    "monsterIds": [
+      "npc_dota_dark_carnival_naga_siren",
+      "npc_dota_dark_carnival_gaoler",
+      "npc_dota_frog_melee_creep",
+      "npc_dota_dark_carnival_frog_shaman",
+      "npc_dota_dark_carnival_bubble_frog",
+      "npc_dota_dark_carnival_stun_frog",
+      "npc_dota_dark_carnival_submerge_frog",
+      "npc_dota_dark_carnival_frog_mystic",
+      "npc_dota_dark_carnival_gaoler_lamp"
+    ],
+    "duration": 105,
+    "gameId": 57,
+    "stages": [
+      "关卡 3-2"
+    ],
+    "inRoundPool": true,
+    "family": "蛙群",
+    "eventId": null,
+    "minAscension": null,
+    "source": "https://github.com/SteamDatabase/GameTracking-Dota2/blob/c0aed141f65e851d1333414ff1fda9b103ec9d7d/game/dota/pak01_dir/scripts/dark_carnival_game_mode_encounters.vdata"
+  },
+  {
+    "id": "combat_1_bubble_frogs",
+    "name": "泡泡正在酝酿",
+    "en": "There's Bubble Brewing",
+    "category": "常规战斗",
+    "summary": "主要敌人：两栖法师、重装步兵。",
+    "tip": "旋转发射泡泡，命中造成伤害和减速。",
+    "monsterIds": [
+      "npc_dota_dark_carnival_bubble_frog",
+      "npc_dota_frog_melee_creep"
+    ],
+    "duration": 70,
+    "gameId": 15,
+    "stages": [
+      "关卡 1-1"
+    ],
+    "inRoundPool": true,
+    "family": "蛙群",
+    "eventId": null,
+    "minAscension": null,
+    "source": "https://github.com/SteamDatabase/GameTracking-Dota2/blob/c0aed141f65e851d1333414ff1fda9b103ec9d7d/game/dota/pak01_dir/scripts/dark_carnival_game_mode_encounters.vdata"
+  },
+  {
+    "id": "combat_2_stun_frogs",
+    "name": "坐地呱呱",
+    "en": "Ribbited in Place",
+    "category": "常规战斗",
+    "summary": "主要敌人：重装步兵、长鞭。",
+    "tip": "沿直线挥出触须，有宽度和最大距离。",
+    "monsterIds": [
+      "npc_dota_frog_melee_creep",
+      "npc_dota_dark_carnival_stun_frog"
+    ],
+    "duration": 75,
+    "gameId": 23,
+    "stages": [
+      "关卡 1-2"
+    ],
+    "inRoundPool": true,
+    "family": "蛙群",
+    "eventId": null,
+    "minAscension": null,
+    "source": "https://github.com/SteamDatabase/GameTracking-Dota2/blob/c0aed141f65e851d1333414ff1fda9b103ec9d7d/game/dota/pak01_dir/scripts/dark_carnival_game_mode_encounters.vdata"
+  },
+  {
+    "id": "combat_3_frog_shaman",
+    "name": "怪蛙乱神",
+    "en": "Hocus Croakus",
+    "category": "常规战斗",
+    "summary": "主要敌人：变形蝌蚪、重装步兵。",
+    "tip": "扫击周身，击退并降低移动和攻击速度。",
+    "monsterIds": [
+      "npc_dota_dark_carnival_frog_shaman",
+      "npc_dota_frog_melee_creep"
+    ],
+    "duration": 80,
+    "gameId": 25,
+    "stages": [
+      "关卡 1-3"
+    ],
+    "inRoundPool": true,
+    "family": "蛙群",
+    "eventId": null,
+    "minAscension": null,
+    "source": "https://github.com/SteamDatabase/GameTracking-Dota2/blob/c0aed141f65e851d1333414ff1fda9b103ec9d7d/game/dota/pak01_dir/scripts/dark_carnival_game_mode_encounters.vdata"
+  },
+  {
+    "id": "combat_4_tidehunter_automaton",
+    "name": "巨锚管理",
+    "en": "Anchor Management",
+    "category": "机关首领",
+    "summary": "主要敌人：麦尔朗恩的造物、重装步兵。",
+    "tip": "被船锚拴住时先拆锚，保留位移避开毁灭。正面水流会减甲，后排不要和前排站成一条线。",
+    "monsterIds": [
+      "npc_dota_tidehunter_automaton",
+      "npc_dota_frog_melee_creep"
+    ],
+    "duration": 120,
+    "gameId": 4,
+    "stages": [
+      "第 1 关：终章"
+    ],
+    "inRoundPool": true,
+    "family": "蛙群",
+    "eventId": null,
+    "minAscension": null,
+    "source": "https://github.com/SteamDatabase/GameTracking-Dota2/blob/c0aed141f65e851d1333414ff1fda9b103ec9d7d/game/dota/pak01_dir/scripts/dark_carnival_game_mode_encounters.vdata"
+  },
+  {
+    "id": "combat_6_submerge",
+    "name": "惊吓突袭",
+    "en": "Jump Scares",
+    "category": "常规战斗",
+    "summary": "主要敌人：重装步兵、泥潜蛙、两栖法师。",
+    "tip": "潜入地底加速移动，经过区域会令目标减速。",
+    "monsterIds": [
+      "npc_dota_frog_melee_creep",
+      "npc_dota_dark_carnival_submerge_frog",
+      "npc_dota_dark_carnival_bubble_frog"
+    ],
+    "duration": 85,
+    "gameId": 26,
+    "stages": [
+      "关卡 2-1"
+    ],
+    "inRoundPool": true,
+    "family": "蛙群",
+    "eventId": null,
+    "minAscension": null,
+    "source": "https://github.com/SteamDatabase/GameTracking-Dota2/blob/c0aed141f65e851d1333414ff1fda9b103ec9d7d/game/dota/pak01_dir/scripts/dark_carnival_game_mode_encounters.vdata"
+  },
+  {
+    "id": "combat_7_broodmother",
+    "name": "蛛丝与毁灭",
+    "en": "Silk And Destroy",
+    "category": "常规战斗",
+    "summary": "主要敌人：织丝者、两栖法师、重装步兵。",
+    "tip": "优先处理未孵化的卵。队友被掳走时集中火力打断，无需全队追着小蜘蛛跑。",
+    "monsterIds": [
+      "npc_dota_dark_carnival_broodmother",
+      "npc_dota_dark_carnival_bubble_frog",
+      "npc_dota_frog_melee_creep",
+      "npc_dota_dark_carnival_broodmother_egg",
+      "npc_dota_dark_carnival_broodmother_spiderling"
+    ],
+    "duration": 90,
+    "gameId": 32,
+    "stages": [
+      "关卡 2-2"
+    ],
+    "inRoundPool": true,
+    "family": "蛙群",
+    "eventId": null,
+    "minAscension": null,
+    "source": "https://github.com/SteamDatabase/GameTracking-Dota2/blob/c0aed141f65e851d1333414ff1fda9b103ec9d7d/game/dota/pak01_dir/scripts/dark_carnival_game_mode_encounters.vdata"
+  },
+  {
+    "id": "combat_8_frog_mystics",
+    "name": "黑蛙仪式",
+    "en": "Dark Ribbituals",
+    "category": "常规战斗",
+    "summary": "主要敌人：重装步兵、蛙灵术士、长须蛙。",
+    "tip": "蛙灵术士能给周围敌人加速并上盾，队伍集中攻击施法者，注意抛起的泡泡落点。",
+    "monsterIds": [
+      "npc_dota_frog_melee_creep",
+      "npc_dota_dark_carnival_frog_mystic",
+      "npc_dota_frog_melee_creep_medium"
+    ],
+    "duration": 95,
+    "gameId": 33,
+    "stages": [
+      "关卡 2-3"
+    ],
+    "inRoundPool": true,
+    "family": "蛙群",
+    "eventId": null,
+    "minAscension": null,
+    "source": "https://github.com/SteamDatabase/GameTracking-Dota2/blob/c0aed141f65e851d1333414ff1fda9b103ec9d7d/game/dota/pak01_dir/scripts/dark_carnival_game_mode_encounters.vdata"
+  },
+  {
+    "id": "combat_9_morphling_automaton",
+    "name": "液态金属",
+    "en": "Liquid Metal",
+    "category": "机关首领",
+    "summary": "主要敌人：元素模仿机、重装步兵。",
+    "tip": "注意变体打击和波浪形态交替，复制英雄技能时先辨认弹道或落点，再重新靠近。",
+    "monsterIds": [
+      "npc_dota_morphling_automaton",
+      "npc_dota_frog_melee_creep",
+      "npc_dota_dark_carnival_morphling_homing_missile",
+      "npc_dota_dark_carnival_morphling_aether_remnant",
+      "npc_dota_dark_carnival_morphling_venomancer_plague_ward",
+      "npc_dota_dark_carnival_morphling_mars_soldier"
+    ],
+    "duration": 120,
+    "gameId": 24,
+    "stages": [
+      "第 2 关：终章"
+    ],
+    "inRoundPool": true,
+    "family": "蛙群",
+    "eventId": null,
+    "minAscension": null,
+    "source": "https://github.com/SteamDatabase/GameTracking-Dota2/blob/c0aed141f65e851d1333414ff1fda9b103ec9d7d/game/dota/pak01_dir/scripts/dark_carnival_game_mode_encounters.vdata"
+  },
+  {
+    "id": "combat_11_snail_trebuchets",
+    "name": "动弹不得",
+    "en": "Shell Shock",
+    "category": "备用遭遇",
+    "summary": "主要敌人：鼻涕虫弹弓、重装步兵、长须蛙、变形蝌蚪、两栖法师。",
+    "tip": "第一块石头落地后仍有后续碎石，等最后一波过后再回到原位。",
+    "monsterIds": [
+      "npc_dota_snail_trebuchet",
+      "npc_dota_frog_melee_creep",
+      "npc_dota_frog_melee_creep_medium",
+      "npc_dota_dark_carnival_frog_shaman",
+      "npc_dota_dark_carnival_bubble_frog"
+    ],
+    "duration": 100,
+    "gameId": 34,
+    "stages": [],
+    "inRoundPool": false,
+    "family": "蛙群",
+    "eventId": null,
+    "minAscension": null,
+    "source": "https://github.com/SteamDatabase/GameTracking-Dota2/blob/c0aed141f65e851d1333414ff1fda9b103ec9d7d/game/dota/pak01_dir/scripts/dark_carnival_game_mode_encounters.vdata"
+  },
+  {
+    "id": "combat_1_cosmic_horrors",
+    "name": "来自大帐篷之外",
+    "en": "From Beyond the Big Top",
+    "category": "常规战斗",
+    "summary": "主要敌人：团块投掷机、宇宙恐怖。",
+    "tip": "击杀前给近战队友留退路，爆炸过后走出残留的酸池。",
+    "monsterIds": [
+      "npc_dota_dark_carnival_cosmic_jelly",
+      "npc_dota_dark_carnival_cosmic_horror"
+    ],
+    "duration": 70,
+    "gameId": 35,
+    "stages": [
+      "关卡 1-1"
+    ],
+    "inRoundPool": true,
+    "family": "宇宙",
+    "eventId": null,
+    "minAscension": 1,
+    "source": "https://github.com/SteamDatabase/GameTracking-Dota2/blob/c0aed141f65e851d1333414ff1fda9b103ec9d7d/game/dota/pak01_dir/scripts/dark_carnival_game_mode_encounters.vdata"
+  },
+  {
+    "id": "combat_2_cosmic_siphon",
+    "name": "迷失的灵魂",
+    "en": "Lost Souls",
+    "category": "常规战斗",
+    "summary": "主要敌人：灵魂幽灵、宇宙恐怖。",
+    "tip": "以吸魂连线持续伤害目标；集中伤害或控制可积累打断值。",
+    "monsterIds": [
+      "npc_dota_dark_carnival_death_prophet",
+      "npc_dota_dark_carnival_cosmic_horror"
+    ],
+    "duration": 75,
+    "gameId": 37,
+    "stages": [
+      "关卡 1-2"
+    ],
+    "inRoundPool": true,
+    "family": "宇宙",
+    "eventId": null,
+    "minAscension": 1,
+    "source": "https://github.com/SteamDatabase/GameTracking-Dota2/blob/c0aed141f65e851d1333414ff1fda9b103ec9d7d/game/dota/pak01_dir/scripts/dark_carnival_game_mode_encounters.vdata"
+  },
+  {
+    "id": "combat_3_cosmic_impale",
+    "name": "拼命表演",
+    "en": "Painstaking Performance",
+    "category": "常规战斗",
+    "summary": "主要敌人：宇宙恐怖、穿刺圣甲虫。",
+    "tip": "朝预判的方向发出地刺，命中造成伤害和控制。",
+    "monsterIds": [
+      "npc_dota_dark_carnival_cosmic_horror",
+      "npc_dota_dark_carnival_nyx_assassin",
+      "npc_dota_dark_carnival_zealot_scarab",
+      "npc_dota_dark_carnival_zealot_mound"
+    ],
+    "duration": 80,
+    "gameId": 38,
+    "stages": [
+      "关卡 1-3"
+    ],
+    "inRoundPool": true,
+    "family": "宇宙",
+    "eventId": null,
+    "minAscension": 1,
+    "source": "https://github.com/SteamDatabase/GameTracking-Dota2/blob/c0aed141f65e851d1333414ff1fda9b103ec9d7d/game/dota/pak01_dir/scripts/dark_carnival_game_mode_encounters.vdata"
+  },
+  {
+    "id": "combat_3_cosmic_tentacle_valley",
+    "name": "宇宙花园",
+    "en": "Garden of the Cosmos",
+    "category": "常规战斗",
+    "summary": "主要敌人：团块投掷机、彼岸触须、宇宙恐怖。",
+    "tip": "击杀前给近战队友留退路，爆炸过后走出残留的酸池。",
+    "monsterIds": [
+      "npc_dota_dark_carnival_cosmic_jelly",
+      "npc_dota_dark_carnival_tendril_of_beyond",
+      "npc_dota_dark_carnival_cosmic_horror"
+    ],
+    "duration": 80,
+    "gameId": 48,
+    "stages": [
+      "关卡 1-3"
+    ],
+    "inRoundPool": true,
+    "family": "宇宙",
+    "eventId": null,
+    "minAscension": 1,
+    "source": "https://github.com/SteamDatabase/GameTracking-Dota2/blob/c0aed141f65e851d1333414ff1fda9b103ec9d7d/game/dota/pak01_dir/scripts/dark_carnival_game_mode_encounters.vdata"
+  },
+  {
+    "id": "combat_4_pugna_automaton",
+    "name": "拯救你的灵魂",
+    "en": "Save Your Soul",
+    "category": "机关首领",
+    "summary": "主要敌人：机械弥赛亚、宇宙恐怖。",
+    "tip": "分散站位处理守卫。首领换位后重新找它，队友被持续汲取时转火打断。",
+    "monsterIds": [
+      "npc_dota_pugna_automaton",
+      "npc_dota_dark_carnival_cosmic_horror",
+      "npc_dota_pugna_nether_ward"
+    ],
+    "duration": 120,
+    "gameId": 14,
+    "stages": [
+      "第 1 关：终章"
+    ],
+    "inRoundPool": true,
+    "family": "宇宙",
+    "eventId": null,
+    "minAscension": null,
+    "source": "https://github.com/SteamDatabase/GameTracking-Dota2/blob/c0aed141f65e851d1333414ff1fda9b103ec9d7d/game/dota/pak01_dir/scripts/dark_carnival_game_mode_encounters.vdata"
+  },
+  {
+    "id": "combat_6_splitting_horrors",
+    "name": "疯狂倍增",
+    "en": "Multiplying Madness",
+    "category": "常规战斗",
+    "summary": "主要敌人：臃肿的恐怖、膨胀的恐怖、团块投掷机、宇宙恐怖。",
+    "tip": "预留范围伤害应对分裂；被牵引的英雄向外移动，其他人从侧面打本体。",
+    "monsterIds": [
+      "npc_dota_dark_carnival_splitting_horror_large",
+      "npc_dota_dark_carnival_splitting_horror_medium",
+      "npc_dota_dark_carnival_cosmic_jelly",
+      "npc_dota_dark_carnival_cosmic_horror"
+    ],
+    "duration": 85,
+    "gameId": 42,
+    "stages": [
+      "关卡 2-1"
+    ],
+    "inRoundPool": true,
+    "family": "宇宙",
+    "eventId": null,
+    "minAscension": null,
+    "source": "https://github.com/SteamDatabase/GameTracking-Dota2/blob/c0aed141f65e851d1333414ff1fda9b103ec9d7d/game/dota/pak01_dir/scripts/dark_carnival_game_mode_encounters.vdata"
+  },
+  {
+    "id": "combat_7_cosmic_ogre_seals",
+    "name": "扑腾客栈",
+    "en": "The Flop House",
+    "category": "常规战斗",
+    "summary": "主要敌人：宇宙恐怖、腐烂怪。",
+    "tip": "连续跳扑，在每个落点造成伤害和眩晕。",
+    "monsterIds": [
+      "npc_dota_dark_carnival_cosmic_horror",
+      "npc_dota_dark_carnival_undead_ogre_seal"
+    ],
+    "duration": 90,
+    "gameId": 43,
+    "stages": [
+      "关卡 2-2"
+    ],
+    "inRoundPool": true,
+    "family": "宇宙",
+    "eventId": null,
+    "minAscension": null,
+    "source": "https://github.com/SteamDatabase/GameTracking-Dota2/blob/c0aed141f65e851d1333414ff1fda9b103ec9d7d/game/dota/pak01_dir/scripts/dark_carnival_game_mode_encounters.vdata"
+  },
+  {
+    "id": "combat_8_cosmic_tusks",
+    "name": "滚动骨头",
+    "en": "Roll the Bones",
+    "category": "常规战斗",
+    "summary": "主要敌人：宇宙恐怖、翻滚幽魂。",
+    "tip": "骨球会越滚越大，提前向两侧散开。击退会打乱队形，留意身后是否有危险地面。",
+    "monsterIds": [
+      "npc_dota_dark_carnival_cosmic_horror",
+      "npc_dota_dark_carnival_undead_tusk"
+    ],
+    "duration": 95,
+    "gameId": 44,
+    "stages": [
+      "关卡 2-3"
+    ],
+    "inRoundPool": true,
+    "family": "宇宙",
+    "eventId": null,
+    "minAscension": null,
+    "source": "https://github.com/SteamDatabase/GameTracking-Dota2/blob/c0aed141f65e851d1333414ff1fda9b103ec9d7d/game/dota/pak01_dir/scripts/dark_carnival_game_mode_encounters.vdata"
+  },
+  {
+    "id": "combat_9_lich_automaton",
+    "name": "与死亡共舞",
+    "en": "Rimes with Death",
+    "category": "机关首领",
+    "summary": "主要敌人：艾斯瑞安构造体、宇宙恐怖。",
+    "tip": "冰柱会扩大连环霜冻的威胁范围。安排能快速普攻的队员清柱，其他人分散躲开直线冰弹。",
+    "monsterIds": [
+      "npc_dota_lich_automaton",
+      "npc_dota_dark_carnival_cosmic_horror"
+    ],
+    "duration": 120,
+    "gameId": 9,
+    "stages": [
+      "第 2 关：终章"
+    ],
+    "inRoundPool": true,
+    "family": "宇宙",
+    "eventId": null,
+    "minAscension": null,
+    "source": "https://github.com/SteamDatabase/GameTracking-Dota2/blob/c0aed141f65e851d1333414ff1fda9b103ec9d7d/game/dota/pak01_dir/scripts/dark_carnival_game_mode_encounters.vdata"
+  },
+  {
+    "id": "combat_11_undying",
+    "name": "墓中有人",
+    "en": "Grave Mistake",
+    "category": "常规战斗",
+    "summary": "主要敌人：腐烂小丑、宇宙恐怖、众包工人、团块投掷机、灵魂幽灵。",
+    "tip": "先处理墓碑抑制僵尸，再回到本体；移动输出可同时避开腐朽。",
+    "monsterIds": [
+      "npc_dota_dark_carnival_undying_clown",
+      "npc_dota_dark_carnival_cosmic_horror",
+      "npc_dota_ranged_clown",
+      "npc_dota_dark_carnival_cosmic_jelly",
+      "npc_dota_dark_carnival_death_prophet",
+      "npc_dota_dark_carnival_undying_clown_zombie",
+      "npc_dota_dark_carnival_undying_clown_tombstone"
+    ],
+    "duration": 100,
+    "gameId": 30,
+    "stages": [
+      "关卡 3-1"
+    ],
+    "inRoundPool": true,
+    "family": "宇宙",
+    "eventId": null,
+    "minAscension": null,
+    "source": "https://github.com/SteamDatabase/GameTracking-Dota2/blob/c0aed141f65e851d1333414ff1fda9b103ec9d7d/game/dota/pak01_dir/scripts/dark_carnival_game_mode_encounters.vdata"
+  },
+  {
+    "id": "combat_12_cosmic_voids",
+    "name": "杀戮时刻",
+    "en": "Killing Time",
+    "category": "常规战斗",
+    "summary": "主要敌人：宇宙恐怖、太空时光、团块投掷机。",
+    "tip": "快速向目标位移，及时转向观察它的新位置。",
+    "monsterIds": [
+      "npc_dota_dark_carnival_cosmic_horror",
+      "npc_dota_dark_carnival_faceless_void",
+      "npc_dota_dark_carnival_cosmic_jelly"
+    ],
+    "duration": 105,
+    "gameId": 45,
+    "stages": [
+      "关卡 3-2"
+    ],
+    "inRoundPool": true,
+    "family": "宇宙",
+    "eventId": null,
+    "minAscension": null,
+    "source": "https://github.com/SteamDatabase/GameTracking-Dota2/blob/c0aed141f65e851d1333414ff1fda9b103ec9d7d/game/dota/pak01_dir/scripts/dark_carnival_game_mode_encounters.vdata"
+  },
+  {
+    "id": "combat_1_slime_launchers",
+    "name": "烂泥发射阵",
+    "en": "Slime Launchers",
+    "category": "备用遭遇",
+    "summary": "主要敌人：烂泥发射器、甲壳爬行者、疾行虫。",
+    "tip": "投出烂泥，在地面持续造成伤害、减速和减甲。",
+    "monsterIds": [
+      "npc_dota_slime_launcher",
+      "npc_dota_bug_melee_creep",
+      "npc_dota_bug_swarm_creep"
+    ],
+    "duration": 70,
+    "gameId": 50,
+    "stages": [],
+    "inRoundPool": false,
+    "family": "虫群",
+    "eventId": null,
+    "minAscension": null,
+    "source": "https://github.com/SteamDatabase/GameTracking-Dota2/blob/c0aed141f65e851d1333414ff1fda9b103ec9d7d/game/dota/pak01_dir/scripts/dark_carnival_game_mode_encounters.vdata"
+  },
+  {
+    "id": "combat_3_nyx_bugs",
+    "name": "穿刺虫群",
+    "en": "Painstaking Performance",
+    "category": "备用遭遇",
+    "summary": "主要敌人：甲壳爬行者、疾行虫、穿刺圣甲虫。",
+    "tip": "朝预判的方向发出地刺，命中造成伤害和控制。",
+    "monsterIds": [
+      "npc_dota_bug_melee_creep",
+      "npc_dota_bug_swarm_creep",
+      "npc_dota_dark_carnival_nyx_assassin",
+      "npc_dota_dark_carnival_zealot_scarab",
+      "npc_dota_dark_carnival_zealot_mound"
+    ],
+    "duration": 80,
+    "gameId": 58,
+    "stages": [],
+    "inRoundPool": false,
+    "family": "虫群",
+    "eventId": null,
+    "minAscension": null,
+    "source": "https://github.com/SteamDatabase/GameTracking-Dota2/blob/c0aed141f65e851d1333414ff1fda9b103ec9d7d/game/dota/pak01_dir/scripts/dark_carnival_game_mode_encounters.vdata"
+  },
+  {
+    "id": "combat_2_exploding_bugs",
+    "name": "自爆虫群",
+    "en": "Crawl Space",
+    "category": "备用遭遇",
+    "summary": "主要敌人：巨型甲壳虫、甲壳爬行者、疾行虫、自爆甲虫。",
+    "tip": "延迟后对身边造成范围爆炸伤害。",
+    "monsterIds": [
+      "npc_dota_bug_melee_creep_giant",
+      "npc_dota_bug_melee_creep",
+      "npc_dota_bug_swarm_creep",
+      "npc_dota_exploding_swarm_beetle"
+    ],
+    "duration": 75,
+    "gameId": 51,
+    "stages": [],
+    "inRoundPool": false,
+    "family": "虫群",
+    "eventId": null,
+    "minAscension": null,
+    "source": "https://github.com/SteamDatabase/GameTracking-Dota2/blob/c0aed141f65e851d1333414ff1fda9b103ec9d7d/game/dota/pak01_dir/scripts/dark_carnival_game_mode_encounters.vdata"
+  },
+  {
+    "id": "combat_6_bug",
+    "name": "虫群第 6 遭遇",
+    "en": "Bug Encounter 6",
+    "category": "备用遭遇",
+    "summary": "主要敌人：甲壳爬行者、疾行虫。",
+    "tip": "先随队处理场上能控制或远程输出的敌人，范围伤害覆盖这些近战单位。",
+    "monsterIds": [
+      "npc_dota_bug_melee_creep",
+      "npc_dota_bug_swarm_creep"
+    ],
+    "duration": 85,
+    "gameId": 52,
+    "stages": [],
+    "inRoundPool": false,
+    "family": "虫群",
+    "eventId": null,
+    "minAscension": null,
+    "source": "https://github.com/SteamDatabase/GameTracking-Dota2/blob/c0aed141f65e851d1333414ff1fda9b103ec9d7d/game/dota/pak01_dir/scripts/dark_carnival_game_mode_encounters.vdata"
+  },
+  {
+    "id": "combat_7_bug",
+    "name": "虫群第 7 遭遇",
+    "en": "Bug Encounter 7",
+    "category": "备用遭遇",
+    "summary": "主要敌人：甲壳爬行者、疾行虫。",
+    "tip": "先随队处理场上能控制或远程输出的敌人，范围伤害覆盖这些近战单位。",
+    "monsterIds": [
+      "npc_dota_bug_melee_creep",
+      "npc_dota_bug_swarm_creep"
+    ],
+    "duration": 90,
+    "gameId": 53,
+    "stages": [],
+    "inRoundPool": false,
+    "family": "虫群",
+    "eventId": null,
+    "minAscension": null,
+    "source": "https://github.com/SteamDatabase/GameTracking-Dota2/blob/c0aed141f65e851d1333414ff1fda9b103ec9d7d/game/dota/pak01_dir/scripts/dark_carnival_game_mode_encounters.vdata"
+  },
+  {
+    "id": "combat_8_bug",
+    "name": "虫群第 8 遭遇",
+    "en": "Bug Encounter 8",
+    "category": "备用遭遇",
+    "summary": "主要敌人：甲壳爬行者、疾行虫。",
+    "tip": "先随队处理场上能控制或远程输出的敌人，范围伤害覆盖这些近战单位。",
+    "monsterIds": [
+      "npc_dota_bug_melee_creep",
+      "npc_dota_bug_swarm_creep"
+    ],
+    "duration": 95,
+    "gameId": 54,
+    "stages": [],
+    "inRoundPool": false,
+    "family": "虫群",
+    "eventId": null,
+    "minAscension": null,
+    "source": "https://github.com/SteamDatabase/GameTracking-Dota2/blob/c0aed141f65e851d1333414ff1fda9b103ec9d7d/game/dota/pak01_dir/scripts/dark_carnival_game_mode_encounters.vdata"
+  },
+  {
+    "id": "combat_11_bug",
+    "name": "虫群第 11 遭遇",
+    "en": "Bug Encounter 11",
+    "category": "备用遭遇",
+    "summary": "主要敌人：甲壳爬行者、疾行虫。",
+    "tip": "先随队处理场上能控制或远程输出的敌人，范围伤害覆盖这些近战单位。",
+    "monsterIds": [
+      "npc_dota_bug_melee_creep",
+      "npc_dota_bug_swarm_creep"
+    ],
+    "duration": 100,
+    "gameId": 55,
+    "stages": [],
+    "inRoundPool": false,
+    "family": "虫群",
+    "eventId": null,
+    "minAscension": null,
+    "source": "https://github.com/SteamDatabase/GameTracking-Dota2/blob/c0aed141f65e851d1333414ff1fda9b103ec9d7d/game/dota/pak01_dir/scripts/dark_carnival_game_mode_encounters.vdata"
+  },
+  {
+    "id": "combat_12_sandstinger",
+    "name": "沙刺蝎巢穴",
+    "en": "Sting Operation",
+    "category": "备用遭遇",
+    "summary": "主要敌人：沙刺蝎、甲壳爬行者、疾行虫、烂泥发射器、巨型甲壳虫、自爆甲虫。",
+    "tip": "沿直线钻地突进并在出土时眩晕附近目标。",
+    "monsterIds": [
+      "npc_dota_sandstinger",
+      "npc_dota_bug_melee_creep",
+      "npc_dota_bug_swarm_creep",
+      "npc_dota_slime_launcher",
+      "npc_dota_bug_melee_creep_giant",
+      "npc_dota_exploding_swarm_beetle"
+    ],
+    "duration": 105,
+    "gameId": 56,
+    "stages": [],
+    "inRoundPool": false,
+    "family": "虫群",
+    "eventId": null,
+    "minAscension": null,
+    "source": "https://github.com/SteamDatabase/GameTracking-Dota2/blob/c0aed141f65e851d1333414ff1fda9b103ec9d7d/game/dota/pak01_dir/scripts/dark_carnival_game_mode_encounters.vdata"
+  },
+  {
+    "id": "combat_12_smash_bashy",
+    "name": "斯小拉和斯小达",
+    "en": "Smashy and Bashy",
+    "category": "备用遭遇",
+    "summary": "主要敌人：斯小拉、重装步兵、斯小达、两栖法师、变形蝌蚪。",
+    "tip": "范围砸击并眩晕，留下水洼和减速。",
+    "monsterIds": [
+      "npc_dota_dark_carnival_smashy",
+      "npc_dota_frog_melee_creep",
+      "npc_dota_dark_carnival_bashy",
+      "npc_dota_dark_carnival_bubble_frog",
+      "npc_dota_dark_carnival_frog_shaman"
+    ],
+    "duration": 105,
+    "gameId": 49,
+    "stages": [],
+    "inRoundPool": false,
+    "family": "蛙群",
+    "eventId": null,
+    "minAscension": null,
+    "source": "https://github.com/SteamDatabase/GameTracking-Dota2/blob/c0aed141f65e851d1333414ff1fda9b103ec9d7d/game/dota/pak01_dir/scripts/dark_carnival_game_mode_encounters.vdata"
+  },
+  {
+    "id": "starting_room",
+    "name": "初始房间",
+    "en": "Starting Room",
+    "category": "准备区",
+    "summary": "起始后台，队伍在进入第一场战斗前做准备。",
+    "tip": "离开前确认四人的分工和第一场战斗的集合位置。",
+    "monsterIds": [],
+    "duration": 0,
+    "gameId": 0,
+    "stages": [
+      "后台"
+    ],
+    "inRoundPool": true,
+    "family": "",
+    "eventId": null,
+    "minAscension": null,
+    "source": "https://github.com/SteamDatabase/GameTracking-Dota2/blob/c0aed141f65e851d1333414ff1fda9b103ec9d7d/game/dota/pak01_dir/scripts/dark_carnival_game_mode_encounters.vdata"
+  },
+  {
+    "id": "combat_13_holdout_stadium",
+    "name": "奇境大屠杀",
+    "en": "Midway Massacre",
+    "category": "坚守战",
+    "summary": "在竞技场抵挡持续刷新的敌人。配置时限为 120 秒，重型敌人的刷新时间为 60 秒和 90 秒。",
+    "tip": "与队伍沿同一方向移动，把持续范围伤害放在怪物汇集处，留技能给两波重型单位。",
+    "monsterIds": [],
+    "duration": 120,
+    "gameId": 27,
+    "stages": [
+      "关卡 3-3"
+    ],
+    "inRoundPool": true,
+    "family": "",
+    "eventId": null,
+    "minAscension": null,
+    "source": "https://github.com/SteamDatabase/GameTracking-Dota2/blob/c0aed141f65e851d1333414ff1fda9b103ec9d7d/game/dota/pak01_dir/scripts/dark_carnival_game_mode_encounters.vdata"
+  },
+  {
+    "id": "combat_15_cogliacci",
+    "name": "木偶王",
+    "en": "The Puppet King",
+    "category": "最终首领",
+    "summary": "主要敌人：科里奥克奇 · 木偶王。",
+    "tip": "聚光灯移动时与队友沿同一方向跟灯。轮墙出现先找缝，队友被锁箱时及时转火救人。",
+    "monsterIds": [
+      "npc_dota_boss_cogliacci",
+      "npc_dota_cogliacci_box_clown",
+      "npc_dota_cogliacci_summon_box",
+      "npc_dota_cogliacci_bounce_ball",
+      "npc_dota_cogliacci_impalement_dagger",
+      "npc_dota_cogliacci_weak_man_tonic_vessel",
+      "npc_dota_cogliacci_howling_mass"
+    ],
+    "duration": null,
+    "gameId": 20,
+    "stages": [
+      "盛大终场"
+    ],
+    "inRoundPool": true,
+    "family": "",
+    "eventId": null,
+    "minAscension": null,
+    "source": "https://github.com/SteamDatabase/GameTracking-Dota2/blob/c0aed141f65e851d1333414ff1fda9b103ec9d7d/game/dota/pak01_dir/scripts/dark_carnival_game_mode_encounters.vdata"
+  },
+  {
+    "id": "combat_15_aghanim",
+    "name": "法师之巅",
+    "en": "The Apex Mage",
+    "category": "隐藏首领",
+    "summary": "主要敌人：阿哈利姆。",
+    "tip": "光束扫来时沿切线绕开，碎晶阶段停在两条弹道之间。出现可攻击的水晶与传送门时先辨认目标再交爆发。 拉比克的后台排程要求 D6 并已满足隐藏关条件；配置在第 1 轮作 25% 出现判定，回访间隔为 12 轮。触发隐藏关条件的完整操作顺序仍待实战复核。",
+    "monsterIds": [
+      "npc_dota_boss_aghanim",
+      "npc_dota_boss_aghanim_crystal",
+      "npc_dota_boss_aghanim_spear",
+      "npc_dota_creature_aghanim_minion"
+    ],
+    "duration": null,
+    "gameId": 22,
+    "stages": [
+      "隐藏首领"
+    ],
+    "inRoundPool": true,
+    "family": "",
+    "eventId": null,
+    "minAscension": null,
+    "source": "https://github.com/SteamDatabase/GameTracking-Dota2/blob/c0aed141f65e851d1333414ff1fda9b103ec9d7d/game/dota/pak01_dir/scripts/dark_carnival_game_mode_encounters.vdata",
+    "additionalSources": [
+      "https://github.com/SteamDatabase/GameTracking-Dota2/blob/c0aed141f65e851d1333414ff1fda9b103ec9d7d/game/dota/pak01_dir/scripts/dark_carnival_game_mode.vdata"
+    ]
+  },
+  {
+    "id": "combat_16_cogliacci_transformed",
+    "name": "安可",
+    "en": "The Encore",
+    "category": "最终首领",
+    "summary": "主要敌人：科里奥克奇 · 木偶王。",
+    "tip": "聚光灯移动时与队友沿同一方向跟灯。轮墙出现先找缝，队友被锁箱时及时转火救人。",
+    "monsterIds": [
+      "npc_dota_boss_cogliacci",
+      "npc_dota_cogliacci_box_clown",
+      "npc_dota_cogliacci_summon_box",
+      "npc_dota_cogliacci_bounce_ball",
+      "npc_dota_cogliacci_impalement_dagger",
+      "npc_dota_cogliacci_weak_man_tonic_vessel",
+      "npc_dota_cogliacci_howling_mass"
+    ],
+    "duration": null,
+    "gameId": 46,
+    "stages": [
+      "安可"
+    ],
+    "inRoundPool": true,
+    "family": "",
+    "eventId": null,
+    "minAscension": 3,
+    "source": "https://github.com/SteamDatabase/GameTracking-Dota2/blob/c0aed141f65e851d1333414ff1fda9b103ec9d7d/game/dota/pak01_dir/scripts/dark_carnival_game_mode_encounters.vdata"
+  },
+  {
+    "id": "bonus_unicycle_race",
+    "name": "独轮车大赛",
+    "en": "Unicycle Derby",
+    "category": "幕间小游戏",
+    "summary": "尽可能多骑几圈，沿途收集金币。躲开香蕉。",
+    "tip": "先认清弯道再加速，直线路段连吃金币。为一枚弯外金币掉头通常会损失整圈时间。 队员可分跑赛道内外侧，避免争抢同一串金币或撞在一起。",
+    "monsterIds": [],
+    "duration": 45,
+    "gameId": 5,
+    "stages": [
+      "杂耍表演 1"
+    ],
+    "inRoundPool": true,
+    "family": "",
+    "eventId": "bonus_unicycle_race",
+    "minAscension": null,
+    "source": "https://github.com/SteamDatabase/GameTracking-Dota2/blob/c0aed141f65e851d1333414ff1fda9b103ec9d7d/game/dota/pak01_dir/scripts/dark_carnival_game_mode_encounters.vdata"
+  },
+  {
+    "id": "bonus_player_battle",
+    "name": "马戏团大乱斗",
+    "en": "Big Top Brawl",
+    "category": "幕间小游戏",
+    "summary": "战斗至倒计时结束。",
+    "tip": "想刷存活成就时，保留保命技能应对最后一人；刷伤害时抓住对手技能空档再追击。 这是玩家间对战；需要最后存活成就的队员应优先保证存活，其他人仍可通过输出累计结算金钱。",
+    "monsterIds": [],
+    "duration": 45,
+    "gameId": 29,
+    "stages": [
+      "杂耍表演 2"
+    ],
+    "inRoundPool": true,
+    "family": "",
+    "eventId": "bonus_player_battle",
+    "minAscension": null,
+    "source": "https://github.com/SteamDatabase/GameTracking-Dota2/blob/c0aed141f65e851d1333414ff1fda9b103ec9d7d/game/dota/pak01_dir/scripts/dark_carnival_game_mode_encounters.vdata"
+  },
+  {
+    "id": "bonus_tight_rope",
+    "name": "平衡表演",
+    "en": "Balance Act",
+    "category": "幕间小游戏",
+    "summary": "走过钢丝绳，不要掉下去。",
+    "tip": "跳跃落点在相邻钢索上；前后夹击时把战盾留给无法避开的飞刀。 队员走相邻绳索，领先者报飞刀方向，给后方留出换绳落点。",
+    "monsterIds": [],
+    "duration": 60,
+    "gameId": 31,
+    "stages": [
+      "杂耍表演 1"
+    ],
+    "inRoundPool": true,
+    "family": "",
+    "eventId": "bonus_tight_rope",
+    "minAscension": null,
+    "source": "https://github.com/SteamDatabase/GameTracking-Dota2/blob/c0aed141f65e851d1333414ff1fda9b103ec9d7d/game/dota/pak01_dir/scripts/dark_carnival_game_mode_encounters.vdata"
+  },
+  {
+    "id": "bonus_rolling_globe",
+    "name": "环球旅行",
+    "en": "Globetrotting",
+    "category": "幕间小游戏",
+    "summary": "接住金币，躲开炸弹，小心大风",
+    "tip": "在场地中部预判金币落点，阵风来时提前向内侧调整，避免被推下边缘。 分别负责不同的落币区，给转向和刹球留出余地，不要为了同一枚金币互相碰撞。",
+    "monsterIds": [],
+    "duration": 60,
+    "gameId": 36,
+    "stages": [
+      "杂耍表演 1"
+    ],
+    "inRoundPool": true,
+    "family": "",
+    "eventId": "bonus_rolling_globe",
+    "minAscension": null,
+    "source": "https://github.com/SteamDatabase/GameTracking-Dota2/blob/c0aed141f65e851d1333414ff1fda9b103ec9d7d/game/dota/pak01_dir/scripts/dark_carnival_game_mode_encounters.vdata"
+  },
+  {
+    "id": "bonus_hero_cannonball",
+    "name": "英雄炮弹",
+    "en": "Hero Cannonball",
+    "category": "幕间小游戏",
+    "summary": "从大炮里把自己发射出去，击碎目标，但要避开红色的目标。",
+    "tip": "先看目标的移动方向，提前量瞄金靶；红靶即将切入射线时等其经过再发射。 不同炮位分别追踪不同金靶，避免两人同时瞄准一个将被打掉的靶。",
+    "monsterIds": [],
+    "duration": 45,
+    "gameId": 39,
+    "stages": [
+      "杂耍表演 2"
+    ],
+    "inRoundPool": true,
+    "family": "",
+    "eventId": "bonus_hero_cannonball",
+    "minAscension": null,
+    "source": "https://github.com/SteamDatabase/GameTracking-Dota2/blob/c0aed141f65e851d1333414ff1fda9b103ec9d7d/game/dota/pak01_dir/scripts/dark_carnival_game_mode_encounters.vdata"
+  },
+  {
+    "id": "bonus_mystery_box",
+    "name": "神秘洗牌",
+    "en": "Mystery Shuffle",
+    "category": "幕间小游戏",
+    "summary": "盯紧移动的箱子，打开其中三个可以获得里面的内容。",
+    "tip": "开局只追一两个确定有大金币的箱子，队员分别记住不同位置，洗牌结束再报点。 四人分别报自己盯住的箱子，先开已确认的金币箱，再处理未确定的位置。",
+    "monsterIds": [
+      "npc_dota_dark_carnival_mystery_box_landmine"
+    ],
+    "duration": 45,
+    "gameId": 41,
+    "stages": [
+      "杂耍表演 2"
+    ],
+    "inRoundPool": true,
+    "family": "",
+    "eventId": "bonus_mystery_box",
+    "minAscension": null,
+    "source": "https://github.com/SteamDatabase/GameTracking-Dota2/blob/c0aed141f65e851d1333414ff1fda9b103ec9d7d/game/dota/pak01_dir/scripts/dark_carnival_game_mode_encounters.vdata"
+  },
+  {
+    "id": "bonus_chicken",
+    "name": "咯咯鸡",
+    "en": "Cluckles",
+    "category": "奖励事件",
+    "summary": "追赶不会死亡的奖励鸡，靠造成伤害获取金袋。",
+    "tip": "安排一人沿鸡的移动方向捡袋，其余人持续输出。该独立配置未列入两轮常规杂耍的候选名单。",
+    "monsterIds": [
+      "npc_dota_creature_bonus_chicken"
+    ],
+    "duration": 30,
+    "gameId": 12,
+    "stages": [],
+    "inRoundPool": false,
+    "family": "",
+    "eventId": "bonus_chicken",
+    "minAscension": null,
+    "source": "https://github.com/SteamDatabase/GameTracking-Dota2/blob/c0aed141f65e851d1333414ff1fda9b103ec9d7d/game/dota/pak01_dir/scripts/dark_carnival_game_mode_encounters.vdata"
+  }
+]
