@@ -17,6 +17,8 @@ SITE_PATHS = [
 ]
 
 def run(*cmd, capture=False, check=True):
+    if cmd[0] == "git":
+        cmd = ("git", "-c", "safe.directory="+ROOT.as_posix(), *cmd[1:])
     result = subprocess.run(cmd, cwd=ROOT, capture_output=capture, text=True,
                             encoding="utf-8", errors="replace")
     if check and result.returncode:
