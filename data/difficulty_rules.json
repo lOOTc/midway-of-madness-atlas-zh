@@ -1,0 +1,2298 @@
+{
+  "version": 7023,
+  "build": 27279890,
+  "revision": "1a22075c2b5392332161d2ba95e0580f3cff2ca6",
+  "sources": [
+    {
+      "label": "模式与轮次配置",
+      "url": "https://github.com/SteamTracking/GameTracking-Dota2/blob/1a22075c2b5392332161d2ba95e0580f3cff2ca6/game/dota/pak01_dir/scripts/dark_carnival_game_mode.vdata"
+    },
+    {
+      "label": "遭遇门槛",
+      "url": "https://github.com/SteamTracking/GameTracking-Dota2/blob/1a22075c2b5392332161d2ba95e0580f3cff2ca6/game/dota/pak01_dir/scripts/dark_carnival_game_mode_encounters.vdata"
+    },
+    {
+      "label": "科里奥克奇变身条件",
+      "url": "https://github.com/SteamTracking/GameTracking-Dota2/blob/1a22075c2b5392332161d2ba95e0580f3cff2ca6/game/dota_addons/dark_carnival/scripts/npc/npc_abilities_cogliacci_boss.txt"
+    },
+    {
+      "label": "客户端难度说明",
+      "url": "https://github.com/SteamTracking/GameTracking-Dota2/blob/1a22075c2b5392332161d2ba95e0580f3cff2ca6/game/dota/pak01_dir/resource/localization/dark_carnival_game_mode_english.txt"
+    },
+    {
+      "label": "难度与强度字段定义",
+      "url": "https://github.com/SteamTracking/GameTracking-Dota2/blob/1a22075c2b5392332161d2ba95e0580f3cff2ca6/DumpSource2/schemas/client/CDOTADarkCarnivalGameModeDefinition.h"
+    },
+    {
+      "label": "轮次字段定义",
+      "url": "https://github.com/SteamTracking/GameTracking-Dota2/blob/1a22075c2b5392332161d2ba95e0580f3cff2ca6/DumpSource2/schemas/client/CDOTADarkCarnivalRoundDefinition.h"
+    }
+  ],
+  "levels": [
+    {
+      "index": 0,
+      "name": "小丑",
+      "intro": "首幕敌人较少，适合练习集合、闸门撤离和首领预警。",
+      "newRules": [
+        "前 3 场战斗的敌人数降低 10%。",
+        "开局保护期间，闸门增援间隔由 5 秒延长到 10 秒，暂免平常的 +1 怪物等级；追击肉山的基础移速为 200。"
+      ],
+      "activeRules": [
+        "前 3 场战斗的敌人数降低 10%。",
+        "开局保护期间，闸门增援间隔由 5 秒延长到 10 秒，暂免平常的 +1 怪物等级；追击肉山的基础移速为 200。"
+      ],
+      "healthBonusPct": 0.0,
+      "damageBonusPct": 0.0,
+      "bossHealthBonusPct": 0.0,
+      "bossDamageBonusPct": 0.0,
+      "lifePrice": 500,
+      "rolloverPct": 100,
+      "cogBonusPct": 0,
+      "meleeBlockAtLevelOne": 10,
+      "meleeBlockPerHeroLevel": 2
+    },
+    {
+      "index": 1,
+      "name": "王牌小丑",
+      "intro": "第一幕增加宇宙敌人，房间间开始考验恢复和冷却管理。",
+      "newRules": [
+        "过关后技能冷却不再刷新，圣坛无法将全队回满；进入下一个房间前分配治疗和爆发。",
+        "第一幕的四个宇宙遭遇开始进入候选。小丑难度的开场减怪和闸门增援宽限结束。"
+      ],
+      "activeRules": [
+        "过关后技能冷却不再刷新，圣坛无法将全队回满；进入下一个房间前分配治疗和爆发。",
+        "第一幕的四个宇宙遭遇开始进入候选。小丑难度的开场减怪和闸门增援宽限结束。"
+      ],
+      "healthBonusPct": 9.0,
+      "damageBonusPct": 6.0,
+      "bossHealthBonusPct": 0.0,
+      "bossDamageBonusPct": 0.0,
+      "lifePrice": 600,
+      "rolloverPct": 95,
+      "cogBonusPct": 10,
+      "meleeBlockAtLevelOne": 10,
+      "meleeBlockPerHeroLevel": 3
+    },
+    {
+      "index": 2,
+      "name": "宫廷小丑",
+      "intro": "关卡池沿用王牌小丑，邪异强化和纪念品开始改变队伍的打法。",
+      "newRules": [
+        "门奖与炸毛怪提供的纪念品可以携带邪异修正。商店开始为普通强化提供对应的邪异强化选项。"
+      ],
+      "activeRules": [
+        "过关后技能冷却不再刷新，圣坛无法将全队回满；进入下一个房间前分配治疗和爆发。",
+        "第一幕的四个宇宙遭遇开始进入候选。小丑难度的开场减怪和闸门增援宽限结束。",
+        "门奖与炸毛怪提供的纪念品可以携带邪异修正。商店开始为普通强化提供对应的邪异强化选项。"
+      ],
+      "healthBonusPct": 18.0,
+      "damageBonusPct": 12.0,
+      "bossHealthBonusPct": 0.0,
+      "bossDamageBonusPct": 0.0,
+      "lifePrice": 700,
+      "rolloverPct": 90,
+      "cogBonusPct": 20,
+      "meleeBlockAtLevelOne": 10,
+      "meleeBlockPerHeroLevel": 4
+    },
+    {
+      "index": 3,
+      "name": "花衣小丑",
+      "intro": "两幕机关首领半血强化，盛大终场后进入变身安可。",
+      "newRules": [
+        "第一、第二幕的机关首领降至 50% 生命时，从该单位自己的池中获得一项随机邪异词缀。",
+        "科里奥克奇进入变身后的安可战；在原房间直接续战，中间没有结算或闸门补给。"
+      ],
+      "activeRules": [
+        "过关后技能冷却不再刷新，圣坛无法将全队回满；进入下一个房间前分配治疗和爆发。",
+        "第一幕的四个宇宙遭遇开始进入候选。小丑难度的开场减怪和闸门增援宽限结束。",
+        "门奖与炸毛怪提供的纪念品可以携带邪异修正。商店开始为普通强化提供对应的邪异强化选项。",
+        "第一、第二幕的机关首领降至 50% 生命时，从该单位自己的池中获得一项随机邪异词缀。",
+        "科里奥克奇进入变身后的安可战；在原房间直接续战，中间没有结算或闸门补给。"
+      ],
+      "healthBonusPct": 27.0,
+      "damageBonusPct": 18.0,
+      "bossHealthBonusPct": 0.0,
+      "bossDamageBonusPct": 0.0,
+      "lifePrice": 800,
+      "rolloverPct": 85,
+      "cogBonusPct": 30,
+      "meleeBlockAtLevelOne": 10,
+      "meleeBlockPerHeroLevel": 5
+    },
+    {
+      "index": 4,
+      "name": "木偶王",
+      "intro": "邪异敌人更频繁，需同时应对强词缀、场地技能和增援。",
+      "newRules": [
+        "邪异敌人的生成量翻倍，并获得更难应付的修正。提前分配清场与单点集火，给下一只邪异敌人留冷却。"
+      ],
+      "activeRules": [
+        "过关后技能冷却不再刷新，圣坛无法将全队回满；进入下一个房间前分配治疗和爆发。",
+        "第一幕的四个宇宙遭遇开始进入候选。小丑难度的开场减怪和闸门增援宽限结束。",
+        "门奖与炸毛怪提供的纪念品可以携带邪异修正。商店开始为普通强化提供对应的邪异强化选项。",
+        "第一、第二幕的机关首领降至 50% 生命时，从该单位自己的池中获得一项随机邪异词缀。",
+        "科里奥克奇进入变身后的安可战；在原房间直接续战，中间没有结算或闸门补给。",
+        "邪异敌人的生成量翻倍，并获得更难应付的修正。提前分配清场与单点集火，给下一只邪异敌人留冷却。"
+      ],
+      "healthBonusPct": 36.0,
+      "damageBonusPct": 24.0,
+      "bossHealthBonusPct": 0.0,
+      "bossDamageBonusPct": 0.0,
+      "lifePrice": 800,
+      "rolloverPct": 80,
+      "cogBonusPct": 40,
+      "meleeBlockAtLevelOne": 10,
+      "meleeBlockPerHeroLevel": 6
+    },
+    {
+      "index": 5,
+      "name": "疯魔",
+      "intro": "五个固定难度后的无尽模式。表中数值为首次疯魔挑战，更高层使用递增公式。",
+      "newRules": [
+        "击败木偶王后开放疯魔。每次通关继续提高下次挑战难度，组队按队员中的最低进度确定可挑战层数。",
+        "从内部升阶 5 开始，每再进一阶，普通敌人与首领的难度加成均约增加 3 个生命百分点和 2 个基础攻击百分点。"
+      ],
+      "activeRules": [
+        "过关后技能冷却不再刷新，圣坛无法将全队回满；进入下一个房间前分配治疗和爆发。",
+        "第一幕的四个宇宙遭遇开始进入候选。小丑难度的开场减怪和闸门增援宽限结束。",
+        "门奖与炸毛怪提供的纪念品可以携带邪异修正。商店开始为普通强化提供对应的邪异强化选项。",
+        "第一、第二幕的机关首领降至 50% 生命时，从该单位自己的池中获得一项随机邪异词缀。",
+        "科里奥克奇进入变身后的安可战；在原房间直接续战，中间没有结算或闸门补给。",
+        "邪异敌人的生成量翻倍，并获得更难应付的修正。提前分配清场与单点集火，给下一只邪异敌人留冷却。",
+        "击败木偶王后开放疯魔。每次通关继续提高下次挑战难度，组队按队员中的最低进度确定可挑战层数。",
+        "从内部升阶 5 开始，每再进一阶，普通敌人与首领的难度加成均约增加 3 个生命百分点和 2 个基础攻击百分点。"
+      ],
+      "healthBonusPct": 39.0,
+      "damageBonusPct": 26.0,
+      "bossHealthBonusPct": 3.0,
+      "bossDamageBonusPct": 2.0,
+      "lifePrice": 800,
+      "rolloverPct": 75,
+      "cogBonusPct": 50,
+      "meleeBlockAtLevelOne": 10,
+      "meleeBlockPerHeroLevel": 7
+    }
+  ],
+  "scaling": {
+    "healthStepPct": 9.0,
+    "damageStepPct": 6.0,
+    "reducedFromAscension": 5,
+    "reducedFactor": 0.333333,
+    "insanityNote": "以首次疯魔挑战为第 1 阶（内部升阶 5）。从第 n 阶算，普通敌人生命约 +（36＋3n）%，基础攻击约 +（24＋2n）%；首领只取减幅段，生命约 +3n%，基础攻击约 +2n%。",
+    "scope": "难度修正只作用于最大生命和基础攻击。怪物等级成长、技能伤害、魔抗以及邪异词缀另算。首领只享受从内部升阶 5 开始的减幅段。",
+    "rolloverNote": "结转比例指上一战未领取的击杀和星级金币转入下一战的比例。生命价格为减价效果生效前的单条价格。",
+    "eldritchNote": "客户端期待值按幕设定，实际遇到的邪异敌人数取决于抽取和难度规则。",
+    "eldritchBaseByAct": [
+      0.0,
+      1.0,
+      2.0
+    ],
+    "eldritchGainByAct": [
+      0.4,
+      0.5,
+      0.6
+    ],
+    "bossEliteAtHpPct": 50,
+    "bossEliteFrom": 3,
+    "holdoutNote": "坚守按小丑等效数量维持 80 个杂兵，按本局已见的单位种类与比例折算。重型敌人在第 60、90 秒加入，所有已见重型种类都出过后才重复。闸门增援每次分为 8 组，共 40 个等效杂兵，每组另抽 1 名已见队长。"
+  },
+  "rounds": [
+    {
+      "index": 0,
+      "name": "后台",
+      "kind": "准备区",
+      "encounterIds": [
+        "starting_room"
+      ],
+      "bossElite": false,
+      "eliteTrashHealthFloor": null,
+      "continuesPreviousRoom": false,
+      "shrine": false,
+      "goldPool": 0,
+      "xpPool": 0,
+      "suppressesCombatRewards": false,
+      "crateChickenGold": null,
+      "firstPlaceGold": null
+    },
+    {
+      "index": 1,
+      "name": "关卡 1-1",
+      "kind": "战斗",
+      "encounterIds": [
+        "combat_1_melee_clowns",
+        "combat_1_bubble_frogs",
+        "combat_1_cosmic_horrors"
+      ],
+      "bossElite": false,
+      "eliteTrashHealthFloor": null,
+      "continuesPreviousRoom": false,
+      "shrine": true,
+      "goldPool": 800,
+      "xpPool": 760,
+      "suppressesCombatRewards": false,
+      "crateChickenGold": 500,
+      "firstPlaceGold": null
+    },
+    {
+      "index": 2,
+      "name": "关卡 1-2",
+      "kind": "战斗",
+      "encounterIds": [
+        "combat_2_ranged_clowns",
+        "combat_2_stun_frogs",
+        "combat_2_cosmic_siphon"
+      ],
+      "bossElite": false,
+      "eliteTrashHealthFloor": 2450.0,
+      "continuesPreviousRoom": false,
+      "shrine": true,
+      "goldPool": 1100,
+      "xpPool": 1000,
+      "suppressesCombatRewards": false,
+      "crateChickenGold": 750,
+      "firstPlaceGold": null
+    },
+    {
+      "index": 3,
+      "name": "关卡 1-3",
+      "kind": "战斗",
+      "encounterIds": [
+        "combat_3_giant_clowns",
+        "combat_3_frog_shaman",
+        "combat_3_cosmic_impale",
+        "combat_3_cosmic_tentacle_valley"
+      ],
+      "bossElite": false,
+      "eliteTrashHealthFloor": 3900.0,
+      "continuesPreviousRoom": false,
+      "shrine": true,
+      "goldPool": 1500,
+      "xpPool": 1600,
+      "suppressesCombatRewards": false,
+      "crateChickenGold": 1050,
+      "firstPlaceGold": null
+    },
+    {
+      "index": 4,
+      "name": "第 1 关：终章",
+      "kind": "机关首领",
+      "encounterIds": [
+        "combat_4_pugna_automaton",
+        "combat_4_tidehunter_automaton",
+        "combat_4_life_stealer_automaton"
+      ],
+      "bossElite": true,
+      "eliteTrashHealthFloor": null,
+      "continuesPreviousRoom": false,
+      "shrine": true,
+      "goldPool": 2000,
+      "xpPool": 2100,
+      "suppressesCombatRewards": false,
+      "crateChickenGold": 1300,
+      "firstPlaceGold": null
+    },
+    {
+      "index": 5,
+      "name": "杂耍表演 1",
+      "kind": "小游戏",
+      "encounterIds": [
+        "bonus_unicycle_race",
+        "bonus_tight_rope",
+        "bonus_rolling_globe"
+      ],
+      "bossElite": false,
+      "eliteTrashHealthFloor": null,
+      "continuesPreviousRoom": false,
+      "shrine": false,
+      "goldPool": 0,
+      "xpPool": 0,
+      "suppressesCombatRewards": false,
+      "crateChickenGold": null,
+      "firstPlaceGold": 200
+    },
+    {
+      "index": 6,
+      "name": "关卡 2-1",
+      "kind": "战斗",
+      "encounterIds": [
+        "combat_6_acrobat",
+        "combat_6_submerge",
+        "combat_6_splitting_horrors"
+      ],
+      "bossElite": false,
+      "eliteTrashHealthFloor": 6925.0,
+      "continuesPreviousRoom": false,
+      "shrine": true,
+      "goldPool": 2000,
+      "xpPool": 2200,
+      "suppressesCombatRewards": false,
+      "crateChickenGold": 1850,
+      "firstPlaceGold": null
+    },
+    {
+      "index": 7,
+      "name": "关卡 2-2",
+      "kind": "战斗",
+      "encounterIds": [
+        "combat_7_pie_catapults",
+        "combat_7_broodmother",
+        "combat_7_cosmic_ogre_seals"
+      ],
+      "bossElite": false,
+      "eliteTrashHealthFloor": 9175.0,
+      "continuesPreviousRoom": false,
+      "shrine": true,
+      "goldPool": 2250,
+      "xpPool": 2600,
+      "suppressesCombatRewards": false,
+      "crateChickenGold": 2100,
+      "firstPlaceGold": null
+    },
+    {
+      "index": 8,
+      "name": "关卡 2-3",
+      "kind": "战斗",
+      "encounterIds": [
+        "combat_8_jester_archers",
+        "combat_8_frog_mystics",
+        "combat_8_cosmic_tusks"
+      ],
+      "bossElite": false,
+      "eliteTrashHealthFloor": 10725.0,
+      "continuesPreviousRoom": false,
+      "shrine": true,
+      "goldPool": 2500,
+      "xpPool": 3000,
+      "suppressesCombatRewards": false,
+      "crateChickenGold": 2400,
+      "firstPlaceGold": null
+    },
+    {
+      "index": 9,
+      "name": "第 2 关：终章",
+      "kind": "机关首领",
+      "encounterIds": [
+        "combat_9_lich_automaton",
+        "combat_9_sven_automaton",
+        "combat_9_morphling_automaton"
+      ],
+      "bossElite": true,
+      "eliteTrashHealthFloor": null,
+      "continuesPreviousRoom": false,
+      "shrine": true,
+      "goldPool": 3000,
+      "xpPool": 3400,
+      "suppressesCombatRewards": false,
+      "crateChickenGold": 2650,
+      "firstPlaceGold": null
+    },
+    {
+      "index": 10,
+      "name": "杂耍表演 2",
+      "kind": "小游戏",
+      "encounterIds": [
+        "bonus_player_battle",
+        "bonus_hero_cannonball",
+        "bonus_mystery_box"
+      ],
+      "bossElite": false,
+      "eliteTrashHealthFloor": null,
+      "continuesPreviousRoom": false,
+      "shrine": false,
+      "goldPool": 0,
+      "xpPool": 0,
+      "suppressesCombatRewards": false,
+      "crateChickenGold": null,
+      "firstPlaceGold": 400
+    },
+    {
+      "index": 11,
+      "name": "关卡 3-1",
+      "kind": "战斗",
+      "encounterIds": [
+        "combat_11_undying",
+        "combat_11_primal_beast",
+        "combat_11_giga_frog"
+      ],
+      "bossElite": false,
+      "eliteTrashHealthFloor": 21450.0,
+      "continuesPreviousRoom": false,
+      "shrine": true,
+      "goldPool": 3000,
+      "xpPool": 5600,
+      "suppressesCombatRewards": false,
+      "crateChickenGold": 3200,
+      "firstPlaceGold": null
+    },
+    {
+      "index": 12,
+      "name": "关卡 3-2",
+      "kind": "战斗",
+      "encounterIds": [
+        "combat_12_clown_confluence",
+        "combat_12_cosmic_voids",
+        "combat_12_gaolers"
+      ],
+      "bossElite": false,
+      "eliteTrashHealthFloor": 30750.0,
+      "continuesPreviousRoom": false,
+      "shrine": true,
+      "goldPool": 3500,
+      "xpPool": 6500,
+      "suppressesCombatRewards": false,
+      "crateChickenGold": 3450,
+      "firstPlaceGold": null
+    },
+    {
+      "index": 13,
+      "name": "关卡 3-3",
+      "kind": "坚守战",
+      "encounterIds": [
+        "combat_13_holdout_stadium"
+      ],
+      "bossElite": false,
+      "eliteTrashHealthFloor": null,
+      "continuesPreviousRoom": false,
+      "shrine": true,
+      "goldPool": 4000,
+      "xpPool": 7500,
+      "suppressesCombatRewards": false,
+      "crateChickenGold": 3750,
+      "firstPlaceGold": null
+    },
+    {
+      "index": 14,
+      "name": "盛大终场",
+      "kind": "终场首领",
+      "encounterIds": [
+        "combat_15_cogliacci"
+      ],
+      "bossElite": false,
+      "eliteTrashHealthFloor": null,
+      "continuesPreviousRoom": false,
+      "shrine": false,
+      "goldPool": 0,
+      "xpPool": 0,
+      "suppressesCombatRewards": true,
+      "crateChickenGold": 4000,
+      "firstPlaceGold": null
+    },
+    {
+      "index": 15,
+      "name": "安可",
+      "kind": "终场第二形态",
+      "encounterIds": [
+        "combat_16_cogliacci_transformed"
+      ],
+      "bossElite": false,
+      "eliteTrashHealthFloor": null,
+      "continuesPreviousRoom": true,
+      "shrine": false,
+      "goldPool": 0,
+      "xpPool": 0,
+      "suppressesCombatRewards": true,
+      "crateChickenGold": null,
+      "firstPlaceGold": null
+    },
+    {
+      "index": 16,
+      "name": "隐藏首领",
+      "kind": "隐藏首领",
+      "encounterIds": [
+        "combat_15_aghanim"
+      ],
+      "bossElite": false,
+      "eliteTrashHealthFloor": null,
+      "continuesPreviousRoom": false,
+      "shrine": false,
+      "goldPool": 0,
+      "xpPool": 0,
+      "suppressesCombatRewards": true,
+      "crateChickenGold": null,
+      "firstPlaceGold": null
+    }
+  ],
+  "encounters": {
+    "combat_1_melee_clowns": {
+      "roundIndices": [
+        1
+      ],
+      "minLevel": 0,
+      "maxLevel": null,
+      "status": "rotation",
+      "byLevel": [
+        {
+          "available": true,
+          "note": "本房间可出现，小丑难度前三场的敌人数额外减少 10%。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        }
+      ]
+    },
+    "combat_2_ranged_clowns": {
+      "roundIndices": [
+        2
+      ],
+      "minLevel": 0,
+      "maxLevel": null,
+      "status": "rotation",
+      "byLevel": [
+        {
+          "available": true,
+          "note": "本房间可出现，小丑难度前三场的敌人数额外减少 10%。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        }
+      ]
+    },
+    "combat_3_giant_clowns": {
+      "roundIndices": [
+        3
+      ],
+      "minLevel": 0,
+      "maxLevel": null,
+      "status": "rotation",
+      "byLevel": [
+        {
+          "available": true,
+          "note": "本房间可出现，小丑难度前三场的敌人数额外减少 10%。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        }
+      ]
+    },
+    "combat_4_life_stealer_automaton": {
+      "roundIndices": [
+        4
+      ],
+      "minLevel": 0,
+      "maxLevel": null,
+      "status": "rotation",
+      "byLevel": [
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "机关首领半血时获得一项本体可用的随机邪异词缀。"
+        },
+        {
+          "available": true,
+          "note": "机关首领半血时获得一项本体可用的随机邪异词缀。"
+        },
+        {
+          "available": true,
+          "note": "机关首领半血时获得一项本体可用的随机邪异词缀。"
+        }
+      ]
+    },
+    "combat_6_acrobat": {
+      "roundIndices": [
+        6
+      ],
+      "minLevel": 0,
+      "maxLevel": null,
+      "status": "rotation",
+      "byLevel": [
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        }
+      ]
+    },
+    "combat_7_pie_catapults": {
+      "roundIndices": [
+        7
+      ],
+      "minLevel": 0,
+      "maxLevel": null,
+      "status": "rotation",
+      "byLevel": [
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        }
+      ]
+    },
+    "combat_8_jester_archers": {
+      "roundIndices": [
+        8
+      ],
+      "minLevel": 0,
+      "maxLevel": null,
+      "status": "rotation",
+      "byLevel": [
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        }
+      ]
+    },
+    "combat_9_sven_automaton": {
+      "roundIndices": [
+        9
+      ],
+      "minLevel": 0,
+      "maxLevel": null,
+      "status": "rotation",
+      "byLevel": [
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "机关首领半血时获得一项本体可用的随机邪异词缀。"
+        },
+        {
+          "available": true,
+          "note": "机关首领半血时获得一项本体可用的随机邪异词缀。"
+        },
+        {
+          "available": true,
+          "note": "机关首领半血时获得一项本体可用的随机邪异词缀。"
+        }
+      ]
+    },
+    "combat_11_primal_beast": {
+      "roundIndices": [
+        11
+      ],
+      "minLevel": 0,
+      "maxLevel": null,
+      "status": "rotation",
+      "byLevel": [
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        }
+      ]
+    },
+    "combat_12_clown_confluence": {
+      "roundIndices": [
+        12
+      ],
+      "minLevel": 0,
+      "maxLevel": null,
+      "status": "rotation",
+      "byLevel": [
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        }
+      ]
+    },
+    "combat_11_giga_frog": {
+      "roundIndices": [
+        11
+      ],
+      "minLevel": 0,
+      "maxLevel": null,
+      "status": "rotation",
+      "byLevel": [
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        }
+      ]
+    },
+    "combat_12_gaolers": {
+      "roundIndices": [
+        12
+      ],
+      "minLevel": 0,
+      "maxLevel": null,
+      "status": "rotation",
+      "byLevel": [
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        }
+      ]
+    },
+    "combat_1_bubble_frogs": {
+      "roundIndices": [
+        1
+      ],
+      "minLevel": 0,
+      "maxLevel": null,
+      "status": "rotation",
+      "byLevel": [
+        {
+          "available": true,
+          "note": "本房间可出现，小丑难度前三场的敌人数额外减少 10%。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        }
+      ]
+    },
+    "combat_2_stun_frogs": {
+      "roundIndices": [
+        2
+      ],
+      "minLevel": 0,
+      "maxLevel": null,
+      "status": "rotation",
+      "byLevel": [
+        {
+          "available": true,
+          "note": "本房间可出现，小丑难度前三场的敌人数额外减少 10%。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        }
+      ]
+    },
+    "combat_3_frog_shaman": {
+      "roundIndices": [
+        3
+      ],
+      "minLevel": 0,
+      "maxLevel": null,
+      "status": "rotation",
+      "byLevel": [
+        {
+          "available": true,
+          "note": "本房间可出现，小丑难度前三场的敌人数额外减少 10%。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        }
+      ]
+    },
+    "combat_4_tidehunter_automaton": {
+      "roundIndices": [
+        4
+      ],
+      "minLevel": 0,
+      "maxLevel": null,
+      "status": "rotation",
+      "byLevel": [
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "机关首领半血时获得一项本体可用的随机邪异词缀。"
+        },
+        {
+          "available": true,
+          "note": "机关首领半血时获得一项本体可用的随机邪异词缀。"
+        },
+        {
+          "available": true,
+          "note": "机关首领半血时获得一项本体可用的随机邪异词缀。"
+        }
+      ]
+    },
+    "combat_6_submerge": {
+      "roundIndices": [
+        6
+      ],
+      "minLevel": 0,
+      "maxLevel": null,
+      "status": "rotation",
+      "byLevel": [
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        }
+      ]
+    },
+    "combat_7_broodmother": {
+      "roundIndices": [
+        7
+      ],
+      "minLevel": 0,
+      "maxLevel": null,
+      "status": "rotation",
+      "byLevel": [
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        }
+      ]
+    },
+    "combat_8_frog_mystics": {
+      "roundIndices": [
+        8
+      ],
+      "minLevel": 0,
+      "maxLevel": null,
+      "status": "rotation",
+      "byLevel": [
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        }
+      ]
+    },
+    "combat_9_morphling_automaton": {
+      "roundIndices": [
+        9
+      ],
+      "minLevel": 0,
+      "maxLevel": null,
+      "status": "rotation",
+      "byLevel": [
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "机关首领半血时获得一项本体可用的随机邪异词缀。"
+        },
+        {
+          "available": true,
+          "note": "机关首领半血时获得一项本体可用的随机邪异词缀。"
+        },
+        {
+          "available": true,
+          "note": "机关首领半血时获得一项本体可用的随机邪异词缀。"
+        }
+      ]
+    },
+    "combat_11_snail_trebuchets": {
+      "roundIndices": [],
+      "minLevel": null,
+      "maxLevel": null,
+      "status": "unlisted",
+      "byLevel": [
+        {
+          "available": null,
+          "note": "有独立配置，当前 17 个轮次的候选名单没有引用该遭遇。"
+        },
+        {
+          "available": null,
+          "note": "有独立配置，当前 17 个轮次的候选名单没有引用该遭遇。"
+        },
+        {
+          "available": null,
+          "note": "有独立配置，当前 17 个轮次的候选名单没有引用该遭遇。"
+        },
+        {
+          "available": null,
+          "note": "有独立配置，当前 17 个轮次的候选名单没有引用该遭遇。"
+        },
+        {
+          "available": null,
+          "note": "有独立配置，当前 17 个轮次的候选名单没有引用该遭遇。"
+        },
+        {
+          "available": null,
+          "note": "有独立配置，当前 17 个轮次的候选名单没有引用该遭遇。"
+        }
+      ]
+    },
+    "combat_1_cosmic_horrors": {
+      "roundIndices": [
+        1
+      ],
+      "minLevel": 1,
+      "maxLevel": null,
+      "status": "rotation",
+      "byLevel": [
+        {
+          "available": false,
+          "note": "需要 D2 王牌小丑或更高。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        }
+      ]
+    },
+    "combat_2_cosmic_siphon": {
+      "roundIndices": [
+        2
+      ],
+      "minLevel": 1,
+      "maxLevel": null,
+      "status": "rotation",
+      "byLevel": [
+        {
+          "available": false,
+          "note": "需要 D2 王牌小丑或更高。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        }
+      ]
+    },
+    "combat_3_cosmic_impale": {
+      "roundIndices": [
+        3
+      ],
+      "minLevel": 1,
+      "maxLevel": null,
+      "status": "rotation",
+      "byLevel": [
+        {
+          "available": false,
+          "note": "需要 D2 王牌小丑或更高。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        }
+      ]
+    },
+    "combat_3_cosmic_tentacle_valley": {
+      "roundIndices": [
+        3
+      ],
+      "minLevel": 1,
+      "maxLevel": null,
+      "status": "rotation",
+      "byLevel": [
+        {
+          "available": false,
+          "note": "需要 D2 王牌小丑或更高。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        }
+      ]
+    },
+    "combat_4_pugna_automaton": {
+      "roundIndices": [
+        4
+      ],
+      "minLevel": 0,
+      "maxLevel": null,
+      "status": "rotation",
+      "byLevel": [
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "机关首领半血时获得一项本体可用的随机邪异词缀。"
+        },
+        {
+          "available": true,
+          "note": "机关首领半血时获得一项本体可用的随机邪异词缀。"
+        },
+        {
+          "available": true,
+          "note": "机关首领半血时获得一项本体可用的随机邪异词缀。"
+        }
+      ]
+    },
+    "combat_6_splitting_horrors": {
+      "roundIndices": [
+        6
+      ],
+      "minLevel": 0,
+      "maxLevel": null,
+      "status": "rotation",
+      "byLevel": [
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        }
+      ]
+    },
+    "combat_7_cosmic_ogre_seals": {
+      "roundIndices": [
+        7
+      ],
+      "minLevel": 0,
+      "maxLevel": null,
+      "status": "rotation",
+      "byLevel": [
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        }
+      ]
+    },
+    "combat_8_cosmic_tusks": {
+      "roundIndices": [
+        8
+      ],
+      "minLevel": 0,
+      "maxLevel": null,
+      "status": "rotation",
+      "byLevel": [
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        }
+      ]
+    },
+    "combat_9_lich_automaton": {
+      "roundIndices": [
+        9
+      ],
+      "minLevel": 0,
+      "maxLevel": null,
+      "status": "rotation",
+      "byLevel": [
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "机关首领半血时获得一项本体可用的随机邪异词缀。"
+        },
+        {
+          "available": true,
+          "note": "机关首领半血时获得一项本体可用的随机邪异词缀。"
+        },
+        {
+          "available": true,
+          "note": "机关首领半血时获得一项本体可用的随机邪异词缀。"
+        }
+      ]
+    },
+    "combat_11_undying": {
+      "roundIndices": [
+        11
+      ],
+      "minLevel": 0,
+      "maxLevel": null,
+      "status": "rotation",
+      "byLevel": [
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        }
+      ]
+    },
+    "combat_12_cosmic_voids": {
+      "roundIndices": [
+        12
+      ],
+      "minLevel": 0,
+      "maxLevel": null,
+      "status": "rotation",
+      "byLevel": [
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        }
+      ]
+    },
+    "combat_1_slime_launchers": {
+      "roundIndices": [],
+      "minLevel": null,
+      "maxLevel": null,
+      "status": "unlisted",
+      "byLevel": [
+        {
+          "available": null,
+          "note": "有独立配置，当前 17 个轮次的候选名单没有引用该遭遇。"
+        },
+        {
+          "available": null,
+          "note": "有独立配置，当前 17 个轮次的候选名单没有引用该遭遇。"
+        },
+        {
+          "available": null,
+          "note": "有独立配置，当前 17 个轮次的候选名单没有引用该遭遇。"
+        },
+        {
+          "available": null,
+          "note": "有独立配置，当前 17 个轮次的候选名单没有引用该遭遇。"
+        },
+        {
+          "available": null,
+          "note": "有独立配置，当前 17 个轮次的候选名单没有引用该遭遇。"
+        },
+        {
+          "available": null,
+          "note": "有独立配置，当前 17 个轮次的候选名单没有引用该遭遇。"
+        }
+      ]
+    },
+    "combat_3_nyx_bugs": {
+      "roundIndices": [],
+      "minLevel": null,
+      "maxLevel": null,
+      "status": "unlisted",
+      "byLevel": [
+        {
+          "available": null,
+          "note": "有独立配置，当前 17 个轮次的候选名单没有引用该遭遇。"
+        },
+        {
+          "available": null,
+          "note": "有独立配置，当前 17 个轮次的候选名单没有引用该遭遇。"
+        },
+        {
+          "available": null,
+          "note": "有独立配置，当前 17 个轮次的候选名单没有引用该遭遇。"
+        },
+        {
+          "available": null,
+          "note": "有独立配置，当前 17 个轮次的候选名单没有引用该遭遇。"
+        },
+        {
+          "available": null,
+          "note": "有独立配置，当前 17 个轮次的候选名单没有引用该遭遇。"
+        },
+        {
+          "available": null,
+          "note": "有独立配置，当前 17 个轮次的候选名单没有引用该遭遇。"
+        }
+      ]
+    },
+    "combat_2_exploding_bugs": {
+      "roundIndices": [],
+      "minLevel": null,
+      "maxLevel": null,
+      "status": "unlisted",
+      "byLevel": [
+        {
+          "available": null,
+          "note": "有独立配置，当前 17 个轮次的候选名单没有引用该遭遇。"
+        },
+        {
+          "available": null,
+          "note": "有独立配置，当前 17 个轮次的候选名单没有引用该遭遇。"
+        },
+        {
+          "available": null,
+          "note": "有独立配置，当前 17 个轮次的候选名单没有引用该遭遇。"
+        },
+        {
+          "available": null,
+          "note": "有独立配置，当前 17 个轮次的候选名单没有引用该遭遇。"
+        },
+        {
+          "available": null,
+          "note": "有独立配置，当前 17 个轮次的候选名单没有引用该遭遇。"
+        },
+        {
+          "available": null,
+          "note": "有独立配置，当前 17 个轮次的候选名单没有引用该遭遇。"
+        }
+      ]
+    },
+    "combat_6_bug": {
+      "roundIndices": [],
+      "minLevel": null,
+      "maxLevel": null,
+      "status": "unlisted",
+      "byLevel": [
+        {
+          "available": null,
+          "note": "有独立配置，当前 17 个轮次的候选名单没有引用该遭遇。"
+        },
+        {
+          "available": null,
+          "note": "有独立配置，当前 17 个轮次的候选名单没有引用该遭遇。"
+        },
+        {
+          "available": null,
+          "note": "有独立配置，当前 17 个轮次的候选名单没有引用该遭遇。"
+        },
+        {
+          "available": null,
+          "note": "有独立配置，当前 17 个轮次的候选名单没有引用该遭遇。"
+        },
+        {
+          "available": null,
+          "note": "有独立配置，当前 17 个轮次的候选名单没有引用该遭遇。"
+        },
+        {
+          "available": null,
+          "note": "有独立配置，当前 17 个轮次的候选名单没有引用该遭遇。"
+        }
+      ]
+    },
+    "combat_7_bug": {
+      "roundIndices": [],
+      "minLevel": null,
+      "maxLevel": null,
+      "status": "unlisted",
+      "byLevel": [
+        {
+          "available": null,
+          "note": "有独立配置，当前 17 个轮次的候选名单没有引用该遭遇。"
+        },
+        {
+          "available": null,
+          "note": "有独立配置，当前 17 个轮次的候选名单没有引用该遭遇。"
+        },
+        {
+          "available": null,
+          "note": "有独立配置，当前 17 个轮次的候选名单没有引用该遭遇。"
+        },
+        {
+          "available": null,
+          "note": "有独立配置，当前 17 个轮次的候选名单没有引用该遭遇。"
+        },
+        {
+          "available": null,
+          "note": "有独立配置，当前 17 个轮次的候选名单没有引用该遭遇。"
+        },
+        {
+          "available": null,
+          "note": "有独立配置，当前 17 个轮次的候选名单没有引用该遭遇。"
+        }
+      ]
+    },
+    "combat_8_bug": {
+      "roundIndices": [],
+      "minLevel": null,
+      "maxLevel": null,
+      "status": "unlisted",
+      "byLevel": [
+        {
+          "available": null,
+          "note": "有独立配置，当前 17 个轮次的候选名单没有引用该遭遇。"
+        },
+        {
+          "available": null,
+          "note": "有独立配置，当前 17 个轮次的候选名单没有引用该遭遇。"
+        },
+        {
+          "available": null,
+          "note": "有独立配置，当前 17 个轮次的候选名单没有引用该遭遇。"
+        },
+        {
+          "available": null,
+          "note": "有独立配置，当前 17 个轮次的候选名单没有引用该遭遇。"
+        },
+        {
+          "available": null,
+          "note": "有独立配置，当前 17 个轮次的候选名单没有引用该遭遇。"
+        },
+        {
+          "available": null,
+          "note": "有独立配置，当前 17 个轮次的候选名单没有引用该遭遇。"
+        }
+      ]
+    },
+    "combat_11_bug": {
+      "roundIndices": [],
+      "minLevel": null,
+      "maxLevel": null,
+      "status": "unlisted",
+      "byLevel": [
+        {
+          "available": null,
+          "note": "有独立配置，当前 17 个轮次的候选名单没有引用该遭遇。"
+        },
+        {
+          "available": null,
+          "note": "有独立配置，当前 17 个轮次的候选名单没有引用该遭遇。"
+        },
+        {
+          "available": null,
+          "note": "有独立配置，当前 17 个轮次的候选名单没有引用该遭遇。"
+        },
+        {
+          "available": null,
+          "note": "有独立配置，当前 17 个轮次的候选名单没有引用该遭遇。"
+        },
+        {
+          "available": null,
+          "note": "有独立配置，当前 17 个轮次的候选名单没有引用该遭遇。"
+        },
+        {
+          "available": null,
+          "note": "有独立配置，当前 17 个轮次的候选名单没有引用该遭遇。"
+        }
+      ]
+    },
+    "combat_12_sandstinger": {
+      "roundIndices": [],
+      "minLevel": null,
+      "maxLevel": null,
+      "status": "unlisted",
+      "byLevel": [
+        {
+          "available": null,
+          "note": "有独立配置，当前 17 个轮次的候选名单没有引用该遭遇。"
+        },
+        {
+          "available": null,
+          "note": "有独立配置，当前 17 个轮次的候选名单没有引用该遭遇。"
+        },
+        {
+          "available": null,
+          "note": "有独立配置，当前 17 个轮次的候选名单没有引用该遭遇。"
+        },
+        {
+          "available": null,
+          "note": "有独立配置，当前 17 个轮次的候选名单没有引用该遭遇。"
+        },
+        {
+          "available": null,
+          "note": "有独立配置，当前 17 个轮次的候选名单没有引用该遭遇。"
+        },
+        {
+          "available": null,
+          "note": "有独立配置，当前 17 个轮次的候选名单没有引用该遭遇。"
+        }
+      ]
+    },
+    "combat_12_smash_bashy": {
+      "roundIndices": [],
+      "minLevel": null,
+      "maxLevel": null,
+      "status": "unlisted",
+      "byLevel": [
+        {
+          "available": null,
+          "note": "有独立配置，当前 17 个轮次的候选名单没有引用该遭遇。"
+        },
+        {
+          "available": null,
+          "note": "有独立配置，当前 17 个轮次的候选名单没有引用该遭遇。"
+        },
+        {
+          "available": null,
+          "note": "有独立配置，当前 17 个轮次的候选名单没有引用该遭遇。"
+        },
+        {
+          "available": null,
+          "note": "有独立配置，当前 17 个轮次的候选名单没有引用该遭遇。"
+        },
+        {
+          "available": null,
+          "note": "有独立配置，当前 17 个轮次的候选名单没有引用该遭遇。"
+        },
+        {
+          "available": null,
+          "note": "有独立配置，当前 17 个轮次的候选名单没有引用该遭遇。"
+        }
+      ]
+    },
+    "starting_room": {
+      "roundIndices": [
+        0
+      ],
+      "minLevel": 0,
+      "maxLevel": null,
+      "status": "rotation",
+      "byLevel": [
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        }
+      ]
+    },
+    "combat_13_holdout_stadium": {
+      "roundIndices": [
+        13
+      ],
+      "minLevel": 0,
+      "maxLevel": null,
+      "status": "rotation",
+      "byLevel": [
+        {
+          "available": true,
+          "note": "坚守敌群从本局已经遇过的种类中选取，重型敌人按定时点加入。"
+        },
+        {
+          "available": true,
+          "note": "坚守敌群从本局已经遇过的种类中选取，重型敌人按定时点加入。"
+        },
+        {
+          "available": true,
+          "note": "坚守敌群从本局已经遇过的种类中选取，重型敌人按定时点加入。"
+        },
+        {
+          "available": true,
+          "note": "坚守敌群从本局已经遇过的种类中选取，重型敌人按定时点加入。"
+        },
+        {
+          "available": true,
+          "note": "坚守敌群从本局已经遇过的种类中选取，重型敌人按定时点加入。"
+        },
+        {
+          "available": true,
+          "note": "坚守敌群从本局已经遇过的种类中选取，重型敌人按定时点加入。"
+        }
+      ]
+    },
+    "combat_15_cogliacci": {
+      "roundIndices": [
+        14
+      ],
+      "minLevel": 0,
+      "maxLevel": null,
+      "status": "rotation",
+      "byLevel": [
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        }
+      ]
+    },
+    "combat_15_aghanim": {
+      "roundIndices": [
+        16
+      ],
+      "minLevel": null,
+      "maxLevel": null,
+      "status": "hidden",
+      "byLevel": [
+        {
+          "available": null,
+          "note": "隐藏首领房间。只有满足隐藏路线条件才可能登场，完整开启条件待核实。"
+        },
+        {
+          "available": null,
+          "note": "隐藏首领房间。只有满足隐藏路线条件才可能登场，完整开启条件待核实。"
+        },
+        {
+          "available": null,
+          "note": "隐藏首领房间。只有满足隐藏路线条件才可能登场，完整开启条件待核实。"
+        },
+        {
+          "available": null,
+          "note": "隐藏首领房间。只有满足隐藏路线条件才可能登场，完整开启条件待核实。"
+        },
+        {
+          "available": null,
+          "note": "隐藏首领房间。只有满足隐藏路线条件才可能登场，完整开启条件待核实。"
+        },
+        {
+          "available": null,
+          "note": "隐藏首领房间。只有满足隐藏路线条件才可能登场，完整开启条件待核实。"
+        }
+      ]
+    },
+    "combat_16_cogliacci_transformed": {
+      "roundIndices": [
+        15
+      ],
+      "minLevel": 3,
+      "maxLevel": null,
+      "status": "rotation",
+      "byLevel": [
+        {
+          "available": false,
+          "note": "需要 D4 花衣小丑或更高。"
+        },
+        {
+          "available": false,
+          "note": "需要 D4 花衣小丑或更高。"
+        },
+        {
+          "available": false,
+          "note": "需要 D4 花衣小丑或更高。"
+        },
+        {
+          "available": true,
+          "note": "在盛大终场后接续同一房间，直接挑战变身科里奥克奇。"
+        },
+        {
+          "available": true,
+          "note": "在盛大终场后接续同一房间，直接挑战变身科里奥克奇。"
+        },
+        {
+          "available": true,
+          "note": "在盛大终场后接续同一房间，直接挑战变身科里奥克奇。"
+        }
+      ]
+    },
+    "bonus_unicycle_race": {
+      "roundIndices": [
+        5
+      ],
+      "minLevel": 0,
+      "maxLevel": null,
+      "status": "rotation",
+      "byLevel": [
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        }
+      ]
+    },
+    "bonus_player_battle": {
+      "roundIndices": [
+        10
+      ],
+      "minLevel": 0,
+      "maxLevel": null,
+      "status": "rotation",
+      "byLevel": [
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        }
+      ]
+    },
+    "bonus_tight_rope": {
+      "roundIndices": [
+        5
+      ],
+      "minLevel": 0,
+      "maxLevel": null,
+      "status": "rotation",
+      "byLevel": [
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        }
+      ]
+    },
+    "bonus_rolling_globe": {
+      "roundIndices": [
+        5
+      ],
+      "minLevel": 0,
+      "maxLevel": null,
+      "status": "rotation",
+      "byLevel": [
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        }
+      ]
+    },
+    "bonus_hero_cannonball": {
+      "roundIndices": [
+        10
+      ],
+      "minLevel": 0,
+      "maxLevel": null,
+      "status": "rotation",
+      "byLevel": [
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        }
+      ]
+    },
+    "bonus_mystery_box": {
+      "roundIndices": [
+        10
+      ],
+      "minLevel": 0,
+      "maxLevel": null,
+      "status": "rotation",
+      "byLevel": [
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        },
+        {
+          "available": true,
+          "note": "列入当前难度的轮次候选。"
+        }
+      ]
+    },
+    "bonus_chicken": {
+      "roundIndices": [],
+      "minLevel": null,
+      "maxLevel": null,
+      "status": "unlisted",
+      "byLevel": [
+        {
+          "available": null,
+          "note": "有独立配置，当前 17 个轮次的候选名单没有引用该遭遇。战斗开箱遇到奖励鸡另有独立触发配置。"
+        },
+        {
+          "available": null,
+          "note": "有独立配置，当前 17 个轮次的候选名单没有引用该遭遇。战斗开箱遇到奖励鸡另有独立触发配置。"
+        },
+        {
+          "available": null,
+          "note": "有独立配置，当前 17 个轮次的候选名单没有引用该遭遇。战斗开箱遇到奖励鸡另有独立触发配置。"
+        },
+        {
+          "available": null,
+          "note": "有独立配置，当前 17 个轮次的候选名单没有引用该遭遇。战斗开箱遇到奖励鸡另有独立触发配置。"
+        },
+        {
+          "available": null,
+          "note": "有独立配置，当前 17 个轮次的候选名单没有引用该遭遇。战斗开箱遇到奖励鸡另有独立触发配置。"
+        },
+        {
+          "available": null,
+          "note": "有独立配置，当前 17 个轮次的候选名单没有引用该遭遇。战斗开箱遇到奖励鸡另有独立触发配置。"
+        }
+      ]
+    }
+  }
+}

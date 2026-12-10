@@ -4,10 +4,13 @@
 
 [查英雄](https://lootc.github.io/midway-of-madness-atlas-zh/#/heroes) · [配四人阵容](https://lootc.github.io/midway-of-madness-atlas-zh/#/teams) · [刷成就](https://lootc.github.io/midway-of-madness-atlas-zh/#/achievements)
 
+[关卡与难度](https://lootc.github.io/midway-of-madness-atlas-zh/#/difficulties) · [精英与队长](https://lootc.github.io/midway-of-madness-atlas-zh/#/monsters?tab=captains) · [首领图鉴](https://lootc.github.io/midway-of-madness-atlas-zh/#/monsters?tab=bosses)
+
 简体中文玩家图鉴，基线为北京时间 2026 年 12 月 10 日的客户端 7022。电脑和手机均可浏览。离线使用时，下载并解压整个项目，再用浏览器打开 `index.html`。
 
 ## 查阅与记进度
 
+- 关卡与难度已复核至客户端 7023。选择难度或疯魔阶数，逐轮查看候选遭遇、打法、刷怪时间、单位强度与首领半血词缀。各怪物详情保留技能原始配置档，并注明已核实的挑战难度条件。
 - 在英雄强度榜切换六档难度，打开英雄查看技能改动、推荐装备及四类随机池。物品详情支持反查英雄、多路线合成树和材料反查。
 - 四人阵容页默认展示本次更新后、样本至少 30 场的组合。可指定最多三名英雄筛选队伍。公开样本未提供难度，分难度的推荐来自打法分析。
 - 车队档案在当前浏览器保存队员昵称、各英雄的难度通关与疯魔层数、成就勾选。换设备、切换浏览器或从本地文件迁移到公网前，可先导出 JSON，再在新位置导入。

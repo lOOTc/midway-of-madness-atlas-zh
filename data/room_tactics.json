@@ -1,0 +1,417 @@
+{
+  "combat_1_melee_clowns": {
+    "priority": "先让前排接住俏皮话大王，硬核段子手围上来后用同一轮范围技能清掉。两者的单位栏均没有独立施法技能。",
+    "position": "后排向前排身后收，不要朝不同方向各拉一群。怪群围住前排时，在外圈留一条后撤路线。",
+    "levelTips": [
+      {
+        "minLevel": 0,
+        "text": "小丑难度首三战减怪 10%，可趁包围较松时练习聚怪；大怪接近前先确定后排退路。",
+        "maxLevel": 0
+      }
+    ],
+    "unitIds": [
+      "npc_dota_clown_melee_creep_medium",
+      "npc_dota_clown_melee_creep"
+    ]
+  },
+  "combat_1_bubble_frogs": {
+    "priority": "先点杀正在释放泡泡炮的两栖法师，再收近身的重装步兵。旋转泡泡一旦减速，会妨碍下一次躲弹。",
+    "position": "不要贴着法师绕圈。站在能看清两条泡泡轨迹的位置横移，让前排把步兵挡在侧面。",
+    "levelTips": [
+      {
+        "minLevel": 0,
+        "text": "本档首三战的敌人数减少 10%，泡泡炮仍会旋转扫射，不要用前排人数判断安全方向。",
+        "maxLevel": 0
+      }
+    ],
+    "unitIds": [
+      "npc_dota_dark_carnival_bubble_frog",
+      "npc_dota_frog_melee_creep"
+    ]
+  },
+  "combat_1_cosmic_horrors": {
+    "priority": "把团块投掷机拉离近战队员再击杀；它的酸液爆发会造成伤害并留下酸池。用范围伤害顺带处理宇宙恐怖。",
+    "position": "从已出现的酸池向同一侧撤，等怪群走出残留地面再接下一轮输出。",
+    "levelTips": [
+      {
+        "minLevel": 1,
+        "text": "首次进入王牌小丑后才可能抽到这间首幕房，提前约好把酸池留在哪一侧。",
+        "maxLevel": 1
+      }
+    ],
+    "unitIds": [
+      "npc_dota_dark_carnival_cosmic_jelly",
+      "npc_dota_dark_carnival_cosmic_horror"
+    ]
+  },
+  "combat_2_ranged_clowns": {
+    "priority": "前排接住硬核段子手，让后排把伤害投向正在直线抛射的众包工人。",
+    "position": "被瞄准时横移，别沿弹道一直后退。其他队员从侧面输出，避免同一发贯穿队形。",
+    "levelTips": [],
+    "unitIds": [
+      "npc_dota_ranged_clown",
+      "npc_dota_clown_melee_creep"
+    ]
+  },
+  "combat_2_stun_frogs": {
+    "priority": "优先处理能使用深水触须的长鞭。让重装步兵跟着前排移动，把范围技能留在长鞭附近。",
+    "position": "看到长鞭朝队伍转身时向两侧散开。远程队员和前排错开一条线，避免一鞭同时扫过。",
+    "levelTips": [],
+    "unitIds": [
+      "npc_dota_dark_carnival_stun_frog",
+      "npc_dota_frog_melee_creep"
+    ]
+  },
+  "combat_2_cosmic_siphon": {
+    "priority": "灵魂幽灵开始吸魂连线后，队友对施法者集中伤害或控制，积累打断值。先救连线目标，再清宇宙恐怖。",
+    "position": "被吸魂者沿空地移动，其余人保留对幽灵的攻击角度。避免全队追着普通怪离开连线现场。",
+    "levelTips": [
+      {
+        "minLevel": 1,
+        "text": "此房从王牌小丑起进入轮换；过关后技能不再全刷，清完最后一个幽灵后可以留一次救援技能。",
+        "maxLevel": 1
+      }
+    ],
+    "unitIds": [
+      "npc_dota_dark_carnival_death_prophet",
+      "npc_dota_dark_carnival_cosmic_horror"
+    ]
+  },
+  "combat_3_giant_clowns": {
+    "priority": "前排把大群段子手带到滑稽小丑旁，但不要硬吃重槌。重槌落地后再贴回去集火大怪。",
+    "position": "近战分在小丑的侧面，抬槌时一起退出近身范围。远程保持间距，别堵住近战的退路。",
+    "levelTips": [
+      {
+        "minLevel": 0,
+        "text": "此房仍处在小丑难度的前三战减怪范围内。怪群较稀时也要先躲重槌。",
+        "maxLevel": 0
+      }
+    ],
+    "unitIds": [
+      "npc_dota_giant_melee_clown",
+      "npc_dota_clown_melee_creep"
+    ]
+  },
+  "combat_3_frog_shaman": {
+    "priority": "优先集火变形蝌蚪。鱼形妖术弹命中会让一名队员暂时失去正常操作，近身横扫还会击退、减速。",
+    "position": "分开进入射程，变鱼的队友身边留一名保护位。近战不在蝌蚪抬手时同时贴过去。",
+    "levelTips": [],
+    "unitIds": [
+      "npc_dota_dark_carnival_frog_shaman",
+      "npc_dota_frog_melee_creep"
+    ]
+  },
+  "combat_3_cosmic_impale": {
+    "priority": "穿刺圣甲虫施放召唤后先打可攻击的虫蛹，限制后续小虫；没有虫蛹时回头集火本体。",
+    "position": "接近虫蛹时斜向走，先让开圣甲虫正面的穿刺方向，再停下来连续普攻。",
+    "levelTips": [
+      {
+        "minLevel": 1,
+        "text": "穿刺房从王牌小丑起进入第一幕候选。留一轮快速普攻清虫蛹，避免进首领房前耗尽冷却。",
+        "maxLevel": 1
+      }
+    ],
+    "unitIds": [
+      "npc_dota_dark_carnival_nyx_assassin",
+      "npc_dota_dark_carnival_zealot_mound"
+    ]
+  },
+  "combat_3_cosmic_tentacle_valley": {
+    "priority": "先清威胁走位路线的彼岸触须，再从远处击杀团块投掷机。触须猛击的落点会眩晕，酸池则会持续封路。",
+    "position": "不要把残血团块留在预定退路上。横向绕开猛击落点，选一侧干净地面连续推进。",
+    "levelTips": [
+      {
+        "minLevel": 1,
+        "text": "从本档起第一幕可抽到宇宙花园。绕酸池时给下个触须落点留一条侧向出口。",
+        "maxLevel": 1
+      }
+    ],
+    "unitIds": [
+      "npc_dota_dark_carnival_tendril_of_beyond",
+      "npc_dota_dark_carnival_cosmic_jelly"
+    ]
+  },
+  "combat_4_pugna_automaton": {
+    "priority": "幽冥守卫能协助首领回复和换位，留一人拆守卫。有人被生命汲取时，其他人先集火首领积累打断值。",
+    "position": "四人从不同方向接近，避开连续幽冥爆轰。首领换位后先确认本体与守卫的新位置，再交高伤技能。",
+    "levelTips": [
+      {
+        "minLevel": 3,
+        "text": "半血后可能抽到雷击、冰冻或陨石。拆守卫的人与打断汲取的人分开站，以免两项任务同时中断。"
+      }
+    ],
+    "unitIds": [
+      "npc_dota_pugna_automaton",
+      "npc_dota_pugna_nether_ward"
+    ]
+  },
+  "combat_4_tidehunter_automaton": {
+    "priority": "抛锚限制队友移动时先攻击船锚解链，避免目标在原地接毁灭。其余窗口从侧面输出本体。",
+    "position": "巨浪会减甲，后排不要站在前排正后方。观察仰泳穿场路线，留一条横向撤离通道。",
+    "levelTips": [
+      {
+        "minLevel": 3,
+        "text": "半血会额外取得邪异词缀；如场地同时有词缀技能和毁灭，先帮被船锚束缚的队友解链。"
+      }
+    ],
+    "unitIds": [
+      "npc_dota_tidehunter_automaton"
+    ]
+  },
+  "combat_4_life_stealer_automaton": {
+    "priority": "按狂暴与寄生窗口分段输出。生命降到约 50% 和 30% 时留位移应对两次寄生，宿主离体时有范围爆炸。",
+    "position": "平时站在横扫的侧后方，首领狂暴时拉开扇形范围。寄生期间散开，别围着宿主等它现身。",
+    "levelTips": [
+      {
+        "minLevel": 3,
+        "text": "半血时既要处理寄生，又进入随机邪异强化阶段。保留一次团队位移或自保应对连续机制。"
+      }
+    ],
+    "unitIds": [
+      "npc_dota_life_stealer_automaton"
+    ]
+  },
+  "combat_6_acrobat": {
+    "priority": "先盯住会在树间换位的小丑猴。乾坤之跃落地后集中火力，同时留意气袋小丑喷射留下的减速气云。",
+    "position": "不要同时穿过气云回头追猴。树上有敌人准备跳下时，往没有气云的一侧分开，留意落点及后续棒击。",
+    "levelTips": [],
+    "unitIds": [
+      "npc_dota_dark_carnival_monkey_king",
+      "npc_dota_dark_carnival_whoopie_clown"
+    ]
+  },
+  "combat_6_submerge": {
+    "priority": "泥潜蛙消失时队伍转打两栖法师。追踪地下移动路线，现身的范围眩晕结束后再转火泥潜蛙。",
+    "position": "后排持续走侧线，避开泡泡炮旋转方向；泥潜蛙经过的减速区域会让下一次落点更难躲。",
+    "levelTips": [],
+    "unitIds": [
+      "npc_dota_dark_carnival_submerge_frog",
+      "npc_dota_dark_carnival_bubble_frog"
+    ]
+  },
+  "combat_6_splitting_horrors": {
+    "priority": "先约定击杀哪只大恐怖，再用范围伤害清分裂体。被邪异之握牵住的人报位置，其他人集中对付连线来源。",
+    "position": "把分裂点留在队伍正面，避开团块投掷机的酸池。近战向外拉而非追着分裂体踩进池子。",
+    "levelTips": [
+      {
+        "minLevel": 4,
+        "text": "木偶王及以上的邪异敌人更常见。一旦词缀与恐怖分裂同场，先清已分裂的小怪，再击杀下一只大恐怖。"
+      }
+    ],
+    "unitIds": [
+      "npc_dota_dark_carnival_splitting_horror_large",
+      "npc_dota_dark_carnival_splitting_horror_medium",
+      "npc_dota_dark_carnival_cosmic_jelly"
+    ]
+  },
+  "combat_7_pie_catapults": {
+    "priority": "先拆投挞机以停止持续投掷。俏皮话大王等近战敌人交给前排牵走，留出后排攻击器械的角度。",
+    "position": "被馅饼瞄准时横向走出落点，不沿着队友的输出位置移动。减速后先保持移动，再重新站定。",
+    "levelTips": [],
+    "unitIds": [
+      "npc_dota_pie_catapult",
+      "npc_dota_clown_melee_creep_medium"
+    ]
+  },
+  "combat_7_broodmother": {
+    "priority": "蛛卵出现先分一人清卵；织丝者掳走队友时全队转向本体，伤害和控制可帮助打断拖拽。",
+    "position": "别在蛛网中背对本体追幼蛛。留中距离输出看守卵区，前排把本体带离被泡泡炮覆盖的路线。",
+    "levelTips": [],
+    "unitIds": [
+      "npc_dota_dark_carnival_broodmother",
+      "npc_dota_dark_carnival_broodmother_egg"
+    ]
+  },
+  "combat_7_cosmic_ogre_seals": {
+    "priority": "优先处理连续腹部扑打的腐烂怪。它落地后还会继续跳，等连扑路径清楚再投入需要站定的技能。",
+    "position": "连续横移离开落点，不沿它的前进方向后退。另一名队员把宇宙恐怖带去侧面，免得堵住躲扑的路线。",
+    "levelTips": [],
+    "unitIds": [
+      "npc_dota_dark_carnival_undead_ogre_seal",
+      "npc_dota_dark_carnival_cosmic_horror"
+    ]
+  },
+  "combat_8_jester_archers": {
+    "priority": "优先打弓击人。小丑魔盒落地会留下减速区并唤出攻击单位，挡住撤离路线时分人清理。",
+    "position": "连发箭阵从正面穿过，先找箭线间的空隙再横移，避免从一处减速区直接走进下一波。",
+    "levelTips": [],
+    "unitIds": [
+      "npc_dota_jester_archer",
+      "npc_dota_jester_jack_in_the_box"
+    ]
+  },
+  "combat_8_frog_mystics": {
+    "priority": "优先处理能用嗜血术给周围敌人加盾、提攻速和移速的蛙灵术士，避免先把全队技能打进被强化的蛙群。",
+    "position": "盯住远距离抛射泡泡的落点。被蛙群追赶者绕侧边移动，让队友仍能瞄准术士。",
+    "levelTips": [
+      {
+        "minLevel": 4,
+        "text": "邪异敌人出现更频繁。遇到邪异敌人被嗜血术加盾时，让远程转火给盾的术士，近战避开抛射泡泡。"
+      }
+    ],
+    "unitIds": [
+      "npc_dota_dark_carnival_frog_mystic",
+      "npc_dota_frog_melee_creep_medium"
+    ]
+  },
+  "combat_8_cosmic_tusks": {
+    "priority": "看到翻滚幽魂蓄骨球先让开滚动路线，别为打最后一发钻到球前。等球滚过再夹击幽魂。",
+    "position": "后排站侧面，不与被追目标处在同一条走廊。留意海象飞踢的击退方向，在身后预留空地。",
+    "levelTips": [],
+    "unitIds": [
+      "npc_dota_dark_carnival_undead_tusk",
+      "npc_dota_dark_carnival_cosmic_horror"
+    ]
+  },
+  "combat_9_lich_automaton": {
+    "priority": "把拆寒冰尖柱的任务给高攻速队员，减少直线连环霜冻的弹跳点。首领施放冰盾时，近战先让出护盾脉冲范围。",
+    "position": "冰柱与队友间保持间距。冰锥炸弹落地后仍会向外发射冰锥，横移离开第一圈后继续看外围弹道。",
+    "levelTips": [
+      {
+        "minLevel": 3,
+        "text": "半血后首领还可能带雷击、燃烧、冰冻或陨石。拆冰柱的队员留意脚下预警，再回原位输出。"
+      }
+    ],
+    "unitIds": [
+      "npc_dota_lich_automaton"
+    ]
+  },
+  "combat_9_sven_automaton": {
+    "priority": "被风暴之锤锁定的队员先和队友拉开间距。首领强化后的横扫和战吼环盾会覆盖近身位置，先保住远程的攻击空间。",
+    "position": "朝劈砍波侧面移动，别沿着波的方向拉距离。近战从环盾之间短暂进入，神之力量冲击时先撤。",
+    "levelTips": [
+      {
+        "minLevel": 3,
+        "text": "半血强化后重新辨认额外词缀。若词缀要求移动，被风暴之锤瞄准的人仍要绕开队友，避免多人同时被眩晕。"
+      }
+    ],
+    "unitIds": [
+      "npc_dota_sven_automaton"
+    ]
+  },
+  "combat_9_morphling_automaton": {
+    "priority": "先辨认当前力量、敏捷或模仿形态。力量形态的魔抗更高，可把法术爆发留到安全且更容易生效的窗口。",
+    "position": "分散面对本体，波浪穿场和潮汐波出现时向侧面移动。进入模仿形态时，按当前复制技能调整间距。",
+    "levelTips": [
+      {
+        "minLevel": 3,
+        "text": "进入半血后记住首领抽到的邪异词缀，再判断当下模仿形态的弹道、范围或召唤物。"
+      }
+    ],
+    "unitIds": [
+      "npc_dota_morphling_automaton"
+    ]
+  },
+  "combat_11_undying": {
+    "priority": "墓碑出现就转火，压住僵尸补充后再处理腐烂小丑。灵魂幽灵施放吸魂巫术时，留一组人给连线来源打断值。",
+    "position": "清墓碑的人避开腐朽预警，其他人把僵尸拉到侧面。团块投掷机死亡后，别沿酸池绕回墓碑。",
+    "levelTips": [],
+    "unitIds": [
+      "npc_dota_dark_carnival_undying_clown",
+      "npc_dota_dark_carnival_undying_clown_tombstone",
+      "npc_dota_dark_carnival_death_prophet"
+    ]
+  },
+  "combat_11_giga_frog": {
+    "priority": "先清提供护盾和加速的蛙灵术士，再找牛蛙每次重砸后的输出窗口。有人被变鱼时，其他人留意远程巨石落点。",
+    "position": "近战看重砸，远程看投石，不要全部绕到牛蛙正后方重叠。给泥潜蛙现身和泡泡落点留间隔。",
+    "levelTips": [],
+    "unitIds": [
+      "npc_dota_giga_melee_frog",
+      "npc_dota_dark_carnival_frog_mystic",
+      "npc_dota_dark_carnival_frog_shaman"
+    ]
+  },
+  "combat_11_primal_beast": {
+    "priority": "远程先处理正在持续喷火的吐槽大师；压轴大毛兽开始冲撞或践踏时，让被追队员拉到空地。",
+    "position": "侧移躲开直冲，践踏时边撤边打。队友被抓住后其余人远离砸地点，别把喷火路线引过来。",
+    "levelTips": [],
+    "unitIds": [
+      "npc_dota_creature_primal_beast",
+      "npc_dota_ranged_clown_flamethrower"
+    ]
+  },
+  "combat_12_clown_confluence": {
+    "priority": "先清妨碍走位的吐槽大师与气袋小丑，再打爆笑小丑。看到大怪跃击时保留位移，落地后还要防重槌。",
+    "position": "给跃击落点和旋转火线各留出侧向空间，不要退到气袋留下的减速区域或其他小丑的重槌范围。",
+    "levelTips": [],
+    "unitIds": [
+      "npc_dota_giga_melee_clown",
+      "npc_dota_ranged_clown_flamethrower",
+      "npc_dota_dark_carnival_whoopie_clown"
+    ]
+  },
+  "combat_12_gaolers": {
+    "priority": "先处理能诱捕的海妖束缚者，让队友有机会躲开狱卒的连续震荡。遇到给敌方加盾的术士，可由远程先点掉。",
+    "position": "不要全队挤在同一扇出口。重砸之后的冲击会分段扩大，观察下一圈边缘再进场。",
+    "levelTips": [
+      {
+        "minLevel": 4,
+        "text": "高频邪异敌人与诱捕、震荡同场时，优先保住移动空间。被网者报点，其他人不要同时去贴狱卒。"
+      }
+    ],
+    "unitIds": [
+      "npc_dota_dark_carnival_naga_siren",
+      "npc_dota_dark_carnival_gaoler",
+      "npc_dota_dark_carnival_frog_mystic"
+    ]
+  },
+  "combat_12_cosmic_voids": {
+    "priority": "太空时光时间漫游后先重新定位本体。逆转时空区域会拖慢多种动作，先离开区域再追击，避免在酸池边缘接战。",
+    "position": "让队友从另一侧保持火力，别全员一起穿过时间区域。团块在身边时从远处补最后一击，留出酸池空位。",
+    "levelTips": [],
+    "unitIds": [
+      "npc_dota_dark_carnival_faceless_void",
+      "npc_dota_dark_carnival_cosmic_jelly"
+    ]
+  },
+  "combat_13_holdout_stadium": {
+    "priority": "这场坚守按本局已出现的种类补充敌人。进入前回想前面最危险的控制单位，指定人处理；把一轮爆发留给 60 秒和 90 秒的重型敌人。",
+    "position": "四人沿同一方向轮转，让补进来的杂兵集中到队伍一侧。前排绕开刚入场的重型，后排保持可打到它的角度。",
+    "levelTips": [],
+    "unitIds": []
+  },
+  "combat_15_cogliacci": {
+    "priority": "惊喜魔盒锁住队友后转火救援；聚光灯移动时全队先跟灯，再找空当攻击本体。",
+    "position": "连环鞭打横向穿出攻击轴线。奇观之轮到来时先找相邻车轮间的空档，不朝队友的躲避路线逆行。",
+    "levelTips": [
+      {
+        "minLevel": 3,
+        "text": "花衣小丑起接续安可，无闸门补给。第一形态收尾时先聚队，保留下一形态需要的治疗与位移。"
+      }
+    ],
+    "unitIds": [
+      "npc_dota_boss_cogliacci",
+      "npc_dota_cogliacci_summon_box"
+    ]
+  },
+  "combat_16_cogliacci_transformed": {
+    "priority": "安可战延续上一房间。弹跳球会反复落地，飞刀成波外扩；先在聚光灯内找到能持续移动的路线，再安排主要输出。",
+    "position": "移动时看下一次球落点，并从相邻飞刀的轨迹间穿过。变身聚光灯会削减治疗，队伍尽量避免同时承伤。",
+    "levelTips": [
+      {
+        "minLevel": 5,
+        "text": "疯魔开始，首领额外获得随阶数增长的生命与基础攻击修正。长时间跟灯时，治疗与保命技能分轮使用。"
+      }
+    ],
+    "unitIds": [
+      "npc_dota_boss_cogliacci",
+      "npc_dota_cogliacci_bounce_ball",
+      "npc_dota_cogliacci_impalement_dagger"
+    ]
+  },
+  "combat_15_aghanim": {
+    "priority": "队员被结晶时优先用高速普攻打碎水晶。传送门出现后指定一个目标集中处理，避免同时分散火力。",
+    "position": "远离长矛正面与光束扫过后的残留地面。碎晶弹幕期间沿环形弹道的空隙移动，闪现后重新确认首领的位置。",
+    "levelTips": [
+      {
+        "minLevel": 5,
+        "text": "若疯魔局进入隐藏房，首领另获疯魔段的生命和基础攻击加成。把救水晶的任务留给能持续普攻的人。"
+      }
+    ],
+    "unitIds": [
+      "npc_dota_boss_aghanim",
+      "npc_dota_boss_aghanim_crystal"
+    ]
+  }
+}

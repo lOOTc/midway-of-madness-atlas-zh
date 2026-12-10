@@ -7,10 +7,10 @@
   const nav = [
     ['home','图鉴总览','compass-fill','导航'],
     ['heroes','英雄强度榜','shield-shaded','通关图鉴'],['teams','四人阵容','people-fill'],['items','装备与古董','gem'],
-    ['monsters','怪物与首领','fire'],['events','小游戏与事件','dice-5-fill'],['achievements','成就攻略','trophy-fill'],
+    ['difficulties','关卡与难度','map-fill'],['monsters','怪物与首领','fire'],['events','小游戏与事件','dice-5-fill'],['achievements','成就攻略','trophy-fill'],
     ['profiles','车队档案','journal-bookmark-fill','我的车队'],['sources','数据与版本','layers-fill']
   ];
-  const uniquePage = {hero:'heroes',item:'items',monster:'monsters',encounter:'monsters',event:'events',achievement:'achievements'};
+  const uniquePage = {hero:'heroes',item:'items',monster:'monsters',encounter:'difficulties',affix:'monsters',event:'events',achievement:'achievements'};
   const types = [
     ['heroes','hero','英雄'],['items','item','物品'],['monsters','monster','怪物'],['encounters','encounter','遭遇'],
     ['events','event','事件'],['achievements','achievement','成就']
@@ -54,6 +54,7 @@
     const query=q.value.trim();
     if(!query){results.innerHTML='<p class="hint">搜索所有英雄、装备、怪物、遭遇、小游戏与成就。</p>';return;}
     const found=types.flatMap(([key,type,label])=>data[key].filter(x=>matches(x,query)).map(x=>({x,type,label})));
+    for(const x of data.captains.affixes)if(matches(x,query,'邪异词缀'))found.push({x,type:'affix',label:'精英词缀'});
     found.sort((a,b)=>Number(!norm(a.x.name).startsWith(norm(query)))-Number(!norm(b.x.name).startsWith(norm(query))));
     results.innerHTML=`<p class="hint">${found.length?`找到 ${found.length} 个条目${found.length>60?'，显示前 60 个':''}`:'没有找到对应条目，请试试其他名称。'}</p>`+found.slice(0,60).map(({x,type,label})=>`<a class="result" href="${path(type,x.id)}"><span>${escape(x.name)} <small>${escape(x.en||'')}</small></span><small>${label}</small></a>`).join('');
   }
@@ -72,10 +73,10 @@
     <section class="quick" aria-label="快速入口">${quick.map(([k,i,n,s,c])=>`<a href="#/${k}"><span class="qicon ${c}">${icon(i)}</span><span><b>${n}</b><small>${s}</small></span><em>${icon('arrow-right')}</em></a>`).join('')}</section>
     <div class="homegrid"><section class="panel"><div class="panelhead"><h2><span class="section-icon">${icon('bar-chart-fill')}</span>英雄强度榜</h2><a class="more" href="#/heroes?level=4">完整榜单 ${icon('chevron-right')}</a></div><p class="hint">木偶王难度 · 四人稳定通关机制评级</p>${ranked.slice(0,4).map(h=>`<a class="previewrow" href="${path('hero',h.id)}?level=4">${img(h,'avatar')}<b>${escape(h.name)}</b><small>${escape(h.role||'')}</small>${grade(getTier(h,4).grade)}</a>`).join('')}</section>
     <section class="panel"><div class="panelhead"><h2><span class="section-icon">${icon('gem')}</span>隐藏古董配方</h2><a class="more" href="#/items?tab=antiques">全部古董 ${icon('chevron-right')}</a></div>${feature?`<a class="featureitem" href="${path('item',feature.id)}">${img(feature)}<span><b>${escape(feature.name)}</b><small>${escape(feature.en||'')} · ${feature.recipes.length} 条合成路线</small></span></a><p class="hint">其中一条路线</p><div class="recipeline">${(feature.recipes[0]?.ingredients||[]).map(id=>chip(id)).join('<span>+</span>')}</div><p class="gap"><a class="more" href="${path('item',feature.id)}">展开材料与卷轴费用 ${icon('arrow-right')}</a></p>`:''}</section></div>
-    <section class="homeextras"><h2 class="sectiontitle">探索图鉴</h2><div class="grid">${[['monsters','fire','怪物与首领',data.monsters.length+' 种单位 · 按遭遇查看应对方法'],['events','dice-5-fill','小游戏与事件','查看操作、计分与组队分工'],['profiles','journal-bookmark-fill','车队档案','核对队友的英雄通关和成就进度']].map(([k,i,n,s])=>`<a class="tile" href="#/${k}"><i class="tile-icon bi bi-${i}"></i><h3>${n}</h3><p>${s}</p></a>`).join('')}</div></section>`;
+    <section class="homeextras"><h2 class="sectiontitle">探索图鉴</h2><div class="grid">${[['difficulties','map-fill','关卡与难度','六档敌人强度、关卡轮次与首领机制'],['monsters','fire','怪物与首领',data.monsters.length+' 种单位 · 查队长、词缀和技能'],['events','dice-5-fill','小游戏与事件','查看操作、计分与组队分工'],['profiles','journal-bookmark-fill','车队档案','核对队友的英雄通关和成就进度']].map(([k,i,n,s])=>`<a class="tile" href="#/${k}"><i class="tile-icon bi bi-${i}"></i><h3>${n}</h3><p>${s}</p></a>`).join('')}</div></section>`;
   }
   function sources(){
-    main.innerHTML=title('数据与版本','2026 年 12 月 10 日 · 客户端 7022 · Steam Build 27275492')+group('游戏资料',`<p>英雄名单、技能覆盖、商店与物品池、遭遇、奖励轮次及成就按同一客户端提交整理。名称使用官方简体中文，个别缺少译文的条目保留英文或标注译名来源。</p><div class="sources">${src(gameSources.official,'官方更新公告')}${src(gameSources.configuration,'7022 模式配置')}${src(gameSources.npc,'单位、技能与装备')}</div>`)+group('评级与对局统计','<p>英雄 S–D 为四人通关机制评级，各难度分别评估清怪、首领输出、生存救场及成型依赖。实测阵容来自有胜负结果的公开对局；查询窗口、样本规模与归属见阵容页。</p><div class="sources">'+src('https://www.opendota.com/explorer','OpenDota Explorer')+'<a href="#/teams">查看实测榜</a></div>')+group('图片与图标','游戏宣传画、英雄和物品图像来自 Valve。界面使用 Bootstrap Icons。<div class="sources">'+src('https://www.dota2.com/cosmicchaos?l=schinese','活动官网')+src('https://icons.getbootstrap.com/','Bootstrap Icons')+'</div>');
+    main.innerHTML=title('数据与版本','2026 年 12 月 10 日 · 图鉴基线 7022 · 关卡与难度复核至 7023')+group('游戏资料',`<p>英雄名单、技能覆盖、商店与物品池、遭遇、奖励轮次及成就按同一客户端提交整理。名称使用官方简体中文，个别缺少译文的条目保留英文或标注译名来源。</p><div class="sources">${src(gameSources.official,'官方更新公告')}${src(gameSources.configuration,'7022 模式配置')}${src(gameSources.npc,'单位、技能与装备')}</div>`)+group('评级与对局统计','<p>英雄 S–D 为四人通关机制评级，各难度分别评估清怪、首领输出、生存救场及成型依赖。实测阵容来自有胜负结果的公开对局；查询窗口、样本规模与归属见阵容页。</p><div class="sources">'+src('https://www.opendota.com/explorer','OpenDota Explorer')+'<a href="#/teams">查看实测榜</a></div>')+group('关卡、队长与首领',`<p>客户端 7023（Steam Build 27279890）与 7022 的相关模式、刷怪与单位配置已核对。技能的多列数值依原配置保留；按挑战难度触发的条件在对应单位页列出。</p><div class="sources">${data.difficulty_rules.sources.map(r=>src(r.url,r.label)).join('')}</div>`)+group('图片与图标','游戏宣传画、英雄和物品图像来自 Valve。界面使用 Bootstrap Icons。<div class="sources">'+src('https://www.dota2.com/cosmicchaos?l=schinese','活动官网')+src('https://icons.getbootstrap.com/','Bootstrap Icons')+'</div>');
   }
   function render(){
     const raw=location.hash.replace(/^#\/?/,'')||'home', [parts,query='']=raw.split('?'), [page,encoded='']=parts.split('/');
@@ -89,7 +90,8 @@
     else if(page==='teams')window.renderTeams(main,ctx);
     else if(page==='profiles')window.renderProfiles(main,ctx,params);
     else if(['heroes','hero','items','item'].includes(page))window.renderCatalog(main,ctx,page,id,params);
-    else if(['monsters','monster','encounter','events','event','achievements','achievement'].includes(page))window.renderWorld(main,ctx,page,id,params);
+    else if(['difficulties','monsters','monster','encounter','affix'].includes(page))window.renderBattle(main,ctx,page,id,params);
+    else if(['events','event','achievements','achievement'].includes(page))window.renderWorld(main,ctx,page,id,params);
     else main.innerHTML=title('页面未找到')+back('home','返回图鉴总览');
     const heading=main.querySelector('h1');if(heading)document.title=page==='home'?'迷乱奇境图鉴 · Dota 2':heading.textContent+' · 迷乱奇境图鉴';
   }

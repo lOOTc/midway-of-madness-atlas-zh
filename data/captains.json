@@ -1,0 +1,4787 @@
+{
+  "version": 7022,
+  "source": "https://github.com/SteamDatabase/GameTracking-Dota2/blob/c0aed141f65e851d1333414ff1fda9b103ec9d7d/game/dota/pak01_dir/scripts/dark_carnival_game_mode_modifiers.vdata",
+  "sources": [
+    "https://github.com/SteamDatabase/GameTracking-Dota2/blob/c0aed141f65e851d1333414ff1fda9b103ec9d7d/game/dota/pak01_dir/scripts/dark_carnival_game_mode_modifiers.vdata",
+    "https://github.com/SteamDatabase/GameTracking-Dota2/blob/c0aed141f65e851d1333414ff1fda9b103ec9d7d/game/dota/pak01_dir/scripts/dark_carnival_game_mode.vdata",
+    "https://github.com/SteamDatabase/GameTracking-Dota2/blob/c0aed141f65e851d1333414ff1fda9b103ec9d7d/game/dota/pak01_dir/scripts/dark_carnival_game_mode_encounters.vdata",
+    "https://github.com/SteamDatabase/GameTracking-Dota2/blob/c0aed141f65e851d1333414ff1fda9b103ec9d7d/game/dota_addons/dark_carnival/scripts/npc/npc_units_custom.txt",
+    "https://github.com/SteamDatabase/GameTracking-Dota2/blob/c0aed141f65e851d1333414ff1fda9b103ec9d7d/game/dota/pak01_dir/resource/localization/dark_carnival_game_mode_english.txt"
+  ],
+  "tiers": [
+    {
+      "level": 0,
+      "label": "小丑",
+      "affixIds": [
+        "elite_extra_strong",
+        "elite_extra_fast",
+        "elite_shock",
+        "elite_burning",
+        "elite_freezing",
+        "elite_meteoric",
+        "elite_flicker",
+        "elite_bulwark",
+        "elite_shell",
+        "elite_swarm"
+      ],
+      "expectedByAct": [
+        0.0,
+        1.0,
+        2.0
+      ],
+      "bossTrigger": null,
+      "doubleFrequency": false,
+      "note": "本档没有半血机关首领邪异词缀机制。"
+    },
+    {
+      "level": 1,
+      "label": "王牌小丑",
+      "affixIds": [
+        "elite_extra_strong",
+        "elite_extra_fast",
+        "elite_shock",
+        "elite_burning",
+        "elite_freezing",
+        "elite_meteoric",
+        "elite_flicker",
+        "elite_bulwark",
+        "elite_shell",
+        "elite_swarm"
+      ],
+      "expectedByAct": [
+        0.4,
+        1.5,
+        2.6
+      ],
+      "bossTrigger": null,
+      "doubleFrequency": false,
+      "note": "本档没有半血机关首领邪异词缀机制。"
+    },
+    {
+      "level": 2,
+      "label": "宫廷小丑",
+      "affixIds": [
+        "elite_extra_strong",
+        "elite_extra_fast",
+        "elite_shock",
+        "elite_burning",
+        "elite_freezing",
+        "elite_meteoric",
+        "elite_flicker",
+        "elite_bulwark",
+        "elite_shell",
+        "elite_swarm"
+      ],
+      "expectedByAct": [
+        0.8,
+        2.0,
+        3.2
+      ],
+      "bossTrigger": null,
+      "doubleFrequency": false,
+      "note": "本档没有半血机关首领邪异词缀机制。"
+    },
+    {
+      "level": 3,
+      "label": "花衣小丑",
+      "affixIds": [
+        "elite_extra_strong",
+        "elite_extra_fast",
+        "elite_shock",
+        "elite_burning",
+        "elite_freezing",
+        "elite_meteoric",
+        "elite_flicker",
+        "elite_bulwark",
+        "elite_shell",
+        "elite_swarm"
+      ],
+      "expectedByAct": [
+        1.2,
+        2.5,
+        3.8
+      ],
+      "bossTrigger": 50,
+      "doubleFrequency": false,
+      "note": "两轮机关首领达到半血后获得本体允许的词缀。"
+    },
+    {
+      "level": 4,
+      "label": "木偶王",
+      "affixIds": [
+        "elite_extra_strong",
+        "elite_extra_fast",
+        "elite_shock",
+        "elite_burning",
+        "elite_freezing",
+        "elite_meteoric",
+        "elite_flicker",
+        "elite_bulwark",
+        "elite_shell",
+        "elite_swarm",
+        "elite_disable",
+        "elite_frenzy",
+        "elite_revival",
+        "elite_decay",
+        "elite_glimmer",
+        "elite_clumsy",
+        "elite_explosive",
+        "elite_drunk",
+        "elite_stone",
+        "elite_unstable"
+      ],
+      "expectedByAct": [
+        1.6,
+        3.0,
+        4.4
+      ],
+      "bossTrigger": 50,
+      "doubleFrequency": true,
+      "note": "两轮机关首领达到半血后获得本体允许的词缀。 邪异敌人出现频率翻倍，并开放十种更高威胁的词缀。"
+    },
+    {
+      "level": 5,
+      "label": "疯魔",
+      "affixIds": [
+        "elite_extra_strong",
+        "elite_extra_fast",
+        "elite_shock",
+        "elite_burning",
+        "elite_freezing",
+        "elite_meteoric",
+        "elite_flicker",
+        "elite_bulwark",
+        "elite_shell",
+        "elite_swarm",
+        "elite_disable",
+        "elite_frenzy",
+        "elite_revival",
+        "elite_decay",
+        "elite_glimmer",
+        "elite_clumsy",
+        "elite_explosive",
+        "elite_drunk",
+        "elite_stone",
+        "elite_unstable"
+      ],
+      "expectedByAct": [
+        2.0,
+        3.5,
+        5.0
+      ],
+      "bossTrigger": 50,
+      "doubleFrequency": true,
+      "note": "两轮机关首领达到半血后获得本体允许的词缀。 邪异敌人出现频率翻倍，并开放十种更高威胁的词缀。"
+    }
+  ],
+  "rules": [
+    {
+      "name": "队长与具名邪异敌人",
+      "description": "结算分别统计队长和邪异敌人的击杀数。战斗房按有效刷怪模板和单位上的类英雄标志识别队长判定型；首领优先单列。具名邪异敌人另有额外属性和特殊能力。"
+    },
+    {
+      "name": "基础邪异加成",
+      "description": "基础额外生命 500，每轮额外生命系数 400，模型放大 20%。普通精英等级加成配置为 4，每层难度额外等级 0；杂兵精英另有 10 级加成参数。"
+    },
+    {
+      "name": "杂兵邪异的生命下限",
+      "description": "各轮仅在配置给出下限时列出。第2轮 2450、第3轮 3900、第6轮 6925、第7轮 9175、第8轮 10725、第11轮 21450、第12轮 30750。"
+    },
+    {
+      "name": "按幕计算的生成参考",
+      "description": "三幕基础期望分别为 0／1／2，每个内部难度等级的系数为 0.4／0.5／0.6。表中仅列基础值加系数，不代表单局固定数量；木偶王起的倍频另按官方难度说明标示，疯魔表取入门档。"
+    },
+    {
+      "name": "坚守战中的队长",
+      "description": "本关由场景逻辑生成敌人。重型单位在第 60、90 秒生成；撤离增援配置为 8 组，每组 1 名队长。队长种类未在该房间的固定刷怪表中指定。"
+    },
+    {
+      "name": "结算与宝箱",
+      "description": "邪异宝箱的配置权重为纯金币 55、属性书 15、金币加强化 15、金币加生命 15，单独强化或单独生命权重为 0。掉落强化与怪物本身携带的战斗词缀分别判定。"
+    },
+    {
+      "name": "与装备、房间效果的区别",
+      "description": "宫廷小丑起出现的邪异强化与纪念品改变玩家的养成。塔罗牌或房间规则可以改变全队、敌人数量及收益。此词缀表只列赋予敌方单位的战斗效果。"
+    }
+  ],
+  "affixes": [
+    {
+      "id": "elite_extra_strong",
+      "name": "致命",
+      "en": "Deadly",
+      "minLevel": 0,
+      "allowedOnTrash": true,
+      "type": "EEnemyEliteType_ExtraStrong",
+      "description": "全部输出伤害提高 25%。",
+      "tactic": "前排接第一击时留好减伤，远程成员从侧后输出。",
+      "translation": "客户端简中",
+      "values": [
+        {
+          "key": "MODIFIER_PROPERTY_TOTALDAMAGEOUTGOING_PERCENTAGE",
+          "label": "全部输出伤害（%）",
+          "value": 25
+        }
+      ]
+    },
+    {
+      "id": "elite_extra_fast",
+      "name": "迅捷",
+      "en": "Quick",
+      "minLevel": 0,
+      "allowedOnTrash": false,
+      "type": "EEnemyEliteType_ExtraFast",
+      "description": "提高移速和施法速度，具备不可减速及无单位碰撞状态。",
+      "tactic": "提前与它拉开距离，留位移躲招；仅靠减速或用身体堵路很难保护后排。",
+      "translation": "客户端简中",
+      "values": [
+        {
+          "key": "MODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE",
+          "label": "移动速度加成（%）",
+          "value": 35
+        },
+        {
+          "key": "MODIFIER_PROPERTY_SLOW_RESISTANCE_STACKING",
+          "label": "减速抗性（%）",
+          "value": 35
+        },
+        {
+          "key": "MODIFIER_PROPERTY_CASTTIME_PERCENTAGE",
+          "label": "施法速度参数（%）",
+          "value": 35
+        },
+        {
+          "key": "MODIFIER_STATE_UNSLOWABLE",
+          "label": "不可减速",
+          "value": "是"
+        },
+        {
+          "key": "MODIFIER_STATE_NO_UNIT_COLLISION",
+          "label": "无单位碰撞",
+          "value": "是"
+        }
+      ]
+    },
+    {
+      "id": "elite_shock",
+      "name": "电击",
+      "en": "Shock",
+      "minLevel": 0,
+      "allowedOnTrash": true,
+      "type": "EEnemyEliteType_Shock",
+      "description": "电波附带减速，周期性的落雷带有预警并造成短暂眩晕。",
+      "tactic": "躲电波时要同时留意脚下落点。队员适当分散，让落雷少覆盖一个人。",
+      "translation": "客户端简中",
+      "values": [
+        {
+          "key": "windup_time",
+          "label": "预备时间（秒）",
+          "value": 1
+        },
+        {
+          "key": "radius",
+          "label": "半径",
+          "value": 550
+        },
+        {
+          "key": "speed",
+          "label": "速度",
+          "value": 467
+        },
+        {
+          "key": "damage_min",
+          "label": "最低伤害",
+          "value": 17
+        },
+        {
+          "key": "damage_max",
+          "label": "最高伤害",
+          "value": 34
+        },
+        {
+          "key": "slow_min",
+          "label": "最低减速（%）",
+          "value": 5
+        },
+        {
+          "key": "slow_max",
+          "label": "最高减速（%）",
+          "value": 15
+        },
+        {
+          "key": "slow_duration",
+          "label": "减速持续（秒）",
+          "value": 1
+        },
+        {
+          "key": "bolt_interval",
+          "label": "落雷间隔（秒）",
+          "value": 2
+        },
+        {
+          "key": "bolt_spawn_radius",
+          "label": "落雷生成半径",
+          "value": 450
+        },
+        {
+          "key": "bolt_radius",
+          "label": "落雷作用半径",
+          "value": 250
+        },
+        {
+          "key": "bolt_telegraph_time",
+          "label": "落雷预警（秒）",
+          "value": 1
+        },
+        {
+          "key": "bolt_damage",
+          "label": "落雷伤害",
+          "value": 140
+        },
+        {
+          "key": "bolt_stun_duration",
+          "label": "落雷眩晕（秒）",
+          "value": 0.35
+        }
+      ]
+    },
+    {
+      "id": "elite_burning",
+      "name": "燃烧的",
+      "en": "Burning",
+      "minLevel": 0,
+      "allowedOnTrash": true,
+      "type": "EEnemyEliteType_Burning",
+      "description": "行动会留下持续的火池，近身还会受到灼烧光环伤害。",
+      "tactic": "沿房间边缘引开，在火池以外重新集合。近战短进短出，以免连续站在火上。",
+      "translation": "客户端简中",
+      "values": [
+        {
+          "key": "radius",
+          "label": "半径",
+          "value": 110
+        },
+        {
+          "key": "tree_radius",
+          "label": "树木作用半径",
+          "value": 110
+        },
+        {
+          "key": "pool_duration",
+          "label": "火池持续（秒）",
+          "value": 6
+        },
+        {
+          "key": "damage_pct_per_second",
+          "label": "每秒伤害比例（%）",
+          "value": 6.6
+        },
+        {
+          "key": "damage_per_level_per_second",
+          "label": "每等级每秒伤害",
+          "value": 5.5
+        },
+        {
+          "key": "tick_interval",
+          "label": "结算间隔（秒）",
+          "value": 0.5
+        },
+        {
+          "key": "burn_linger_duration",
+          "label": "灼烧残留（秒）",
+          "value": 0.5
+        },
+        {
+          "key": "burn_movement_speed",
+          "label": "灼烧移速参数",
+          "value": 20
+        },
+        {
+          "key": "movement_speed",
+          "label": "移速参数",
+          "value": 10
+        },
+        {
+          "key": "aura_radius",
+          "label": "光环半径",
+          "value": 350
+        },
+        {
+          "key": "aura_damage_per_second",
+          "label": "光环每秒伤害",
+          "value": 20
+        },
+        {
+          "key": "aura_tick_interval",
+          "label": "光环结算间隔（秒）",
+          "value": 0.5
+        }
+      ]
+    },
+    {
+      "id": "elite_freezing",
+      "name": "冻人",
+      "en": "Freezing",
+      "minLevel": 0,
+      "allowedOnTrash": true,
+      "type": "EEnemyEliteType_Freezing",
+      "description": "冰冻效果降低移动、攻击速度与恢复，死亡时会在身边留下冰区。",
+      "tactic": "残血时让近战先后撤，留位移出冰区，再治疗或救队友。",
+      "translation": "客户端简中",
+      "values": [
+        {
+          "key": "slow_duration",
+          "label": "减速持续（秒）",
+          "value": 4
+        },
+        {
+          "key": "movement_slow",
+          "label": "移动减速（%）",
+          "value": 25
+        },
+        {
+          "key": "attack_slow",
+          "label": "攻击减速",
+          "value": 50
+        },
+        {
+          "key": "restoration_reduction",
+          "label": "恢复削减（%）",
+          "value": 50
+        },
+        {
+          "key": "death_radius",
+          "label": "死亡影响半径",
+          "value": 500
+        },
+        {
+          "key": "death_duration",
+          "label": "死亡区域持续（秒）",
+          "value": 10
+        },
+        {
+          "key": "death_damage_pct_per_second",
+          "label": "死亡区域每秒伤害比例（%）",
+          "value": 2
+        },
+        {
+          "key": "death_tick_interval",
+          "label": "死亡区域结算间隔（秒）",
+          "value": 1
+        },
+        {
+          "key": "death_stun_duration",
+          "label": "死亡区域眩晕（秒）",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "elite_meteoric",
+      "name": "大步流星",
+      "en": "Meteoric",
+      "minLevel": 0,
+      "allowedOnTrash": false,
+      "type": "EEnemyEliteType_Meteoric",
+      "description": "引导后落下陨石，对落点周围目标造成伤害与眩晕。",
+      "tactic": "观察引导起手与地面落点，横移离开半径后再恢复输出。",
+      "translation": "客户端简中",
+      "values": [
+        {
+          "key": "cooldown",
+          "label": "冷却（秒）",
+          "value": 10
+        },
+        {
+          "key": "search_radius",
+          "label": "寻敌半径",
+          "value": 1500
+        },
+        {
+          "key": "impact_radius",
+          "label": "落点半径",
+          "value": 275
+        },
+        {
+          "key": "channel_duration",
+          "label": "引导时间（秒）",
+          "value": 2.5
+        },
+        {
+          "key": "land_time",
+          "label": "落地时间（秒）",
+          "value": 0.5
+        },
+        {
+          "key": "stun_duration",
+          "label": "眩晕（秒）",
+          "value": 1
+        },
+        {
+          "key": "impact_damage_pct",
+          "label": "冲击伤害比例（%）",
+          "value": 50
+        }
+      ]
+    },
+    {
+      "id": "elite_flicker",
+      "name": "闪亮",
+      "en": "Flickering",
+      "minLevel": 0,
+      "allowedOnTrash": false,
+      "type": "EEnemyEliteType_Flicker",
+      "description": "目标接近触发距离时可以闪烁，能力受冷却限制。",
+      "tactic": "远程输出给身后留路，等它闪现后再投入需要预判位置的技能。",
+      "translation": "客户端简中",
+      "values": [
+        {
+          "key": "cooldown",
+          "label": "冷却（秒）",
+          "value": 8
+        },
+        {
+          "key": "trigger_range",
+          "label": "触发距离",
+          "value": 500
+        },
+        {
+          "key": "blink_range",
+          "label": "闪烁距离",
+          "value": 450
+        },
+        {
+          "key": "think_interval",
+          "label": "检查间隔（秒）",
+          "value": 0.25
+        }
+      ]
+    },
+    {
+      "id": "elite_bulwark",
+      "name": "护身甲盾",
+      "en": "Bulwark",
+      "minLevel": 0,
+      "allowedOnTrash": false,
+      "type": "EEnemyEliteType_Bulwark",
+      "description": "前方扇区的物理减伤为 75%，侧面减伤参数为 0%。",
+      "tactic": "一人正面牵制，其余物理输出绕侧后方攻击。",
+      "translation": "客户端简中",
+      "values": [
+        {
+          "key": "physical_damage_reduction",
+          "label": "正面物理减伤（%）",
+          "value": 75
+        },
+        {
+          "key": "physical_damage_reduction_side",
+          "label": "侧面物理减伤（%）",
+          "value": 0
+        },
+        {
+          "key": "forward_angle",
+          "label": "正面角度（度）",
+          "value": 120
+        },
+        {
+          "key": "side_angle",
+          "label": "侧面角度（度）",
+          "value": 120
+        }
+      ]
+    },
+    {
+      "id": "elite_shell",
+      "name": "外壳",
+      "en": "Shell",
+      "minLevel": 0,
+      "allowedOnTrash": false,
+      "type": "EEnemyEliteType_Shell",
+      "description": "获得按最大生命计算的屏障，并能周期性触发法术反制。",
+      "tactic": "留意反制窗口，反制结束再交关键指向法术，队友同时消耗屏障。",
+      "translation": "客户端简中",
+      "values": [
+        {
+          "key": "barrier_max_health_pct",
+          "label": "屏障占最大生命（%）",
+          "value": 50
+        },
+        {
+          "key": "counterspell_interval",
+          "label": "法术反制间隔（秒）",
+          "value": 10
+        },
+        {
+          "key": "counterspell_duration",
+          "label": "反制持续（秒）",
+          "value": 1.2
+        },
+        {
+          "key": "counterspell_trigger_range",
+          "label": "反制触发距离",
+          "value": 900
+        },
+        {
+          "key": "think_interval",
+          "label": "检查间隔（秒）",
+          "value": 0.25
+        }
+      ]
+    },
+    {
+      "id": "elite_swarm",
+      "name": "虫群",
+      "en": "Swarm",
+      "minLevel": 0,
+      "allowedOnTrash": false,
+      "type": "EEnemyEliteType_Swarm",
+      "description": "周期性在周围生成缩小的复制体，复制体有独立的属性比例和数量上限。",
+      "tactic": "给本体做标记，范围伤害兼顾复制体，避免四人各打一个目标。",
+      "translation": "客户端简中",
+      "values": [
+        {
+          "key": "model_scale_pct",
+          "label": "模型缩放变化（%）",
+          "value": -40
+        },
+        {
+          "key": "spawn_interval",
+          "label": "生成间隔（秒）",
+          "value": 5
+        },
+        {
+          "key": "spawn_radius",
+          "label": "生成半径",
+          "value": 150
+        },
+        {
+          "key": "max_copies",
+          "label": "复制体上限",
+          "value": 6
+        },
+        {
+          "key": "copy_stat_pct",
+          "label": "复制体属性比例（%）",
+          "value": 25
+        }
+      ]
+    },
+    {
+      "id": "elite_disable",
+      "name": "封禁",
+      "en": "Disabling",
+      "minLevel": 4,
+      "allowedOnTrash": false,
+      "type": "EEnemyEliteType_Disable",
+      "description": "向附近目标发射控制波。命中后施加控制并造成伤害。",
+      "tactic": "横移离开波的行进路线，队员分开站位，避免一条直线多人被控。",
+      "translation": "攻略译名",
+      "values": [
+        {
+          "key": "interval",
+          "label": "间隔（秒）",
+          "value": 4
+        },
+        {
+          "key": "search_radius",
+          "label": "寻敌半径",
+          "value": 700
+        },
+        {
+          "key": "wave_speed",
+          "label": "波速",
+          "value": 1100
+        },
+        {
+          "key": "wave_distance",
+          "label": "波行进距离",
+          "value": 1000
+        },
+        {
+          "key": "wave_radius",
+          "label": "波作用半径",
+          "value": 175
+        },
+        {
+          "key": "disable_duration",
+          "label": "控制时间（秒）",
+          "value": 3
+        },
+        {
+          "key": "damage_pct",
+          "label": "伤害比例（%）",
+          "value": 25
+        }
+      ]
+    },
+    {
+      "id": "elite_frenzy",
+      "name": "狂热",
+      "en": "Frenzied",
+      "minLevel": 4,
+      "allowedOnTrash": false,
+      "type": "EEnemyEliteType_Frenzy",
+      "description": "提供攻击速度、移动速度和吸血光环，使周围怪群的持续输出与回复增强。",
+      "tactic": "拉开带光环的本体与其余怪物，优先集火光环来源。",
+      "translation": "攻略译名",
+      "values": [
+        {
+          "key": "aura_radius",
+          "label": "光环半径",
+          "value": 600
+        },
+        {
+          "key": "attack_speed",
+          "label": "攻击速度",
+          "value": 60
+        },
+        {
+          "key": "move_speed_pct",
+          "label": "移速比例（%）",
+          "value": 20
+        },
+        {
+          "key": "lifesteal_pct",
+          "label": "吸血（%）",
+          "value": 30
+        }
+      ]
+    },
+    {
+      "id": "elite_revival",
+      "name": "复生",
+      "en": "Reviving",
+      "minLevel": 4,
+      "allowedOnTrash": false,
+      "type": "EEnemyEliteType_Revival",
+      "description": "死亡触发复生相关效果，带有延迟及一组骷髅参数，骷髅数量随难度提高。",
+      "tactic": "击倒后先留一次范围技能处理骷髅，观察复生窗口再转火。",
+      "translation": "攻略译名",
+      "values": [
+        {
+          "key": "revive_time",
+          "label": "复生时间（秒）",
+          "value": 3
+        },
+        {
+          "key": "skeleton_count",
+          "label": "基础骷髅数",
+          "value": 8
+        },
+        {
+          "key": "skeleton_count_per_ascension",
+          "label": "每档额外骷髅",
+          "value": 2
+        },
+        {
+          "key": "skeleton_base_ascension",
+          "label": "骷髅数起算的内部难度",
+          "value": 4
+        },
+        {
+          "key": "skeleton_radius",
+          "label": "骷髅生成半径",
+          "value": 300
+        },
+        {
+          "key": "skeleton_health_pct",
+          "label": "骷髅生命比例（%）",
+          "value": 10
+        },
+        {
+          "key": "skeleton_damage_pct",
+          "label": "骷髅伤害比例（%）",
+          "value": 30
+        }
+      ]
+    },
+    {
+      "id": "elite_decay",
+      "name": "衰败",
+      "en": "Decaying",
+      "minLevel": 4,
+      "allowedOnTrash": false,
+      "type": "EEnemyEliteType_Decay",
+      "description": "在光环范围内持续抽取力量，配置限制了最低剩余比例，并设有力量恢复速度。",
+      "tactic": "近战轮流进出光环；前排血量下降时拉出范围，再组织下一轮集火。",
+      "translation": "攻略译名",
+      "values": [
+        {
+          "key": "aura_radius",
+          "label": "光环半径",
+          "value": 600
+        },
+        {
+          "key": "strength_drain_per_second",
+          "label": "每秒抽取力量",
+          "value": 10
+        },
+        {
+          "key": "min_strength_pct",
+          "label": "最低剩余力量（%）",
+          "value": 40
+        },
+        {
+          "key": "strength_recovery_per_second",
+          "label": "每秒恢复力量",
+          "value": 20
+        }
+      ]
+    },
+    {
+      "id": "elite_glimmer",
+      "name": "隐光",
+      "en": "Glimmering",
+      "minLevel": 4,
+      "allowedOnTrash": false,
+      "type": "EEnemyEliteType_Glimmer",
+      "description": "周期性进入隐身，含渐隐起手时间。",
+      "tactic": "在渐隐前标记其位置，隐身阶段保留范围技能，重新显形时集中爆发。",
+      "translation": "攻略译名",
+      "values": [
+        {
+          "key": "interval",
+          "label": "间隔（秒）",
+          "value": 8
+        },
+        {
+          "key": "invis_duration",
+          "label": "隐身时间（秒）",
+          "value": 3
+        },
+        {
+          "key": "fade_time",
+          "label": "渐隐时间（秒）",
+          "value": 0.5
+        }
+      ]
+    },
+    {
+      "id": "elite_clumsy",
+      "name": "绊足",
+      "en": "Clumsy",
+      "minLevel": 4,
+      "allowedOnTrash": false,
+      "type": "EEnemyEliteType_Clumsy",
+      "description": "周期性投掷束缚网，命中后缠绕并造成伤害。",
+      "tactic": "留意网的弹道，避开地面持续伤害区，给被缠住的队友留下救援空间。",
+      "translation": "攻略译名",
+      "values": [
+        {
+          "key": "interval",
+          "label": "间隔（秒）",
+          "value": 4
+        },
+        {
+          "key": "radius",
+          "label": "半径",
+          "value": 600
+        },
+        {
+          "key": "net_speed",
+          "label": "网投射速度",
+          "value": 900
+        },
+        {
+          "key": "root_duration",
+          "label": "缠绕（秒）",
+          "value": 2
+        },
+        {
+          "key": "damage_pct",
+          "label": "伤害比例（%）",
+          "value": 50
+        }
+      ]
+    },
+    {
+      "id": "elite_explosive",
+      "name": "爆裂",
+      "en": "Explosive",
+      "minLevel": 4,
+      "allowedOnTrash": false,
+      "type": "EEnemyEliteType_Explosive",
+      "description": "攻击带范围溅射，死亡后一段延迟会产生范围爆炸。",
+      "tactic": "被攻击者与后排分开。残血时改为远程收尾，近战及时撤出死爆范围。",
+      "translation": "攻略译名",
+      "values": [
+        {
+          "key": "splash_radius",
+          "label": "溅射半径",
+          "value": 250
+        },
+        {
+          "key": "splash_damage_pct",
+          "label": "溅射伤害比例（%）",
+          "value": 50
+        },
+        {
+          "key": "death_delay",
+          "label": "死亡爆炸延迟（秒）",
+          "value": 1.5
+        },
+        {
+          "key": "death_radius",
+          "label": "死亡影响半径",
+          "value": 400
+        },
+        {
+          "key": "death_damage_pct",
+          "label": "死亡爆炸伤害比例（%）",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "id": "elite_drunk",
+      "name": "酩酊",
+      "en": "Drunk",
+      "minLevel": 4,
+      "allowedOnTrash": false,
+      "type": "EEnemyEliteType_Drunk",
+      "description": "移动速度提高 50%，获得 40% 闪避。",
+      "tactic": "物理队注意普攻落空，给队友的法术输出留安全站位。",
+      "translation": "攻略译名",
+      "values": [
+        {
+          "key": "MODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE",
+          "label": "移动速度加成（%）",
+          "value": 50
+        },
+        {
+          "key": "MODIFIER_PROPERTY_EVASION_CONSTANT",
+          "label": "闪避（%）",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "id": "elite_stone",
+      "name": "石化凝视",
+      "en": "Petrifying",
+      "minLevel": 4,
+      "allowedOnTrash": false,
+      "type": "EEnemyEliteType_Stone",
+      "description": "近距离触发朝向判定，持续面向施法者可能被石化，石化时承受额外物理伤害。",
+      "tactic": "进入凝视阶段后转身背对目标，等凝视结束再转身输出。",
+      "translation": "攻略译名",
+      "values": [
+        {
+          "key": "interval",
+          "label": "间隔（秒）",
+          "value": 10
+        },
+        {
+          "key": "initial_cooldown",
+          "label": "初始冷却（秒）",
+          "value": 2
+        },
+        {
+          "key": "trigger_radius",
+          "label": "触发半径",
+          "value": 400
+        },
+        {
+          "key": "gaze_duration",
+          "label": "凝视持续（秒）",
+          "value": 4
+        },
+        {
+          "key": "gaze_radius",
+          "label": "凝视半径",
+          "value": 1200
+        },
+        {
+          "key": "vision_cone",
+          "label": "朝向阈值（原始系数）",
+          "value": 0.08715
+        },
+        {
+          "key": "face_duration",
+          "label": "朝向累计（秒）",
+          "value": 1.5
+        },
+        {
+          "key": "stone_duration",
+          "label": "石化持续（秒）",
+          "value": 3
+        },
+        {
+          "key": "bonus_physical_damage",
+          "label": "额外物理伤害（%）",
+          "value": 30
+        }
+      ]
+    },
+    {
+      "id": "elite_unstable",
+      "name": "不稳定",
+      "en": "Unstable",
+      "minLevel": 4,
+      "allowedOnTrash": false,
+      "type": "EEnemyEliteType_Unstable",
+      "description": "近距离触发引信，倒计时后产生范围爆炸和眩晕。",
+      "tactic": "有人触发引信后散开，别把爆炸带到正在引导或救人的队友身边。",
+      "translation": "攻略译名",
+      "values": [
+        {
+          "key": "initial_delay",
+          "label": "初始延迟（秒）",
+          "value": 3
+        },
+        {
+          "key": "interval",
+          "label": "间隔（秒）",
+          "value": 8
+        },
+        {
+          "key": "trigger_radius",
+          "label": "触发半径",
+          "value": 400
+        },
+        {
+          "key": "fuse_time",
+          "label": "引信时间（秒）",
+          "value": 5.5
+        },
+        {
+          "key": "radius",
+          "label": "半径",
+          "value": 300
+        },
+        {
+          "key": "stun_duration",
+          "label": "眩晕（秒）",
+          "value": 2.5
+        },
+        {
+          "key": "damage_pct",
+          "label": "伤害比例（%）",
+          "value": 200
+        }
+      ]
+    }
+  ],
+  "units": {
+    "npc_dota_axe_automaton": {
+      "classification": "boss",
+      "label": "首领",
+      "notes": [
+        "首领身份按单位与遭遇标记核对，邪异词缀还取决于首领轮和单位白名单。"
+      ],
+      "encounterIds": [],
+      "captainEncounterIds": [],
+      "soldierEncounterIds": [],
+      "bossAffixIds": [],
+      "cannotBeElite": false,
+      "trashAffixIds": []
+    },
+    "npc_dota_boss_aghanim": {
+      "classification": "boss",
+      "label": "首领",
+      "notes": [
+        "首领身份按单位与遭遇标记核对，邪异词缀还取决于首领轮和单位白名单。"
+      ],
+      "encounterIds": [
+        "combat_15_aghanim"
+      ],
+      "captainEncounterIds": [],
+      "soldierEncounterIds": [],
+      "bossAffixIds": [],
+      "cannotBeElite": false,
+      "trashAffixIds": []
+    },
+    "npc_dota_boss_aghanim_crystal": {
+      "classification": "summon",
+      "label": "召唤物／机关",
+      "notes": [
+        "在首领或怪物机制中登场，未按常规房间的队长刷怪统计。"
+      ],
+      "encounterIds": [],
+      "captainEncounterIds": [],
+      "soldierEncounterIds": [],
+      "bossAffixIds": [],
+      "cannotBeElite": false,
+      "trashAffixIds": []
+    },
+    "npc_dota_boss_aghanim_spear": {
+      "classification": "summon",
+      "label": "召唤物／机关",
+      "notes": [
+        "在首领或怪物机制中登场，未按常规房间的队长刷怪统计。"
+      ],
+      "encounterIds": [],
+      "captainEncounterIds": [],
+      "soldierEncounterIds": [],
+      "bossAffixIds": [],
+      "cannotBeElite": false,
+      "trashAffixIds": []
+    },
+    "npc_dota_boss_cogliacci": {
+      "classification": "boss",
+      "label": "首领",
+      "notes": [
+        "首领身份按单位与遭遇标记核对，邪异词缀还取决于首领轮和单位白名单。"
+      ],
+      "encounterIds": [
+        "combat_15_cogliacci",
+        "combat_16_cogliacci_transformed"
+      ],
+      "captainEncounterIds": [],
+      "soldierEncounterIds": [],
+      "bossAffixIds": [],
+      "cannotBeElite": false,
+      "trashAffixIds": []
+    },
+    "npc_dota_bug_melee_creep": {
+      "classification": "soldier",
+      "label": "普通刷怪",
+      "notes": [
+        "此单位的直接刷怪组及单位配置均未标记为首领或类英雄。",
+        "普通杂兵形态只有明确允许施加在杂兵上的邪异词缀可供参考。"
+      ],
+      "encounterIds": [
+        "combat_11_bug",
+        "combat_12_sandstinger",
+        "combat_1_slime_launchers",
+        "combat_2_exploding_bugs",
+        "combat_3_nyx_bugs",
+        "combat_6_bug",
+        "combat_7_bug",
+        "combat_8_bug"
+      ],
+      "captainEncounterIds": [],
+      "soldierEncounterIds": [
+        "combat_11_bug",
+        "combat_12_sandstinger",
+        "combat_1_slime_launchers",
+        "combat_2_exploding_bugs",
+        "combat_3_nyx_bugs",
+        "combat_6_bug",
+        "combat_7_bug",
+        "combat_8_bug"
+      ],
+      "bossAffixIds": [],
+      "cannotBeElite": false,
+      "trashAffixIds": [
+        "elite_extra_strong",
+        "elite_shock",
+        "elite_burning",
+        "elite_freezing"
+      ]
+    },
+    "npc_dota_bug_melee_creep_giant": {
+      "classification": "captain",
+      "label": "队长判定型",
+      "notes": [
+        "按战斗刷怪组或单位的类英雄标志归入队长类。具体的技能触发仍取决于该技能的目标条件。"
+      ],
+      "encounterIds": [
+        "combat_12_sandstinger",
+        "combat_2_exploding_bugs"
+      ],
+      "captainEncounterIds": [
+        "combat_12_sandstinger",
+        "combat_2_exploding_bugs"
+      ],
+      "soldierEncounterIds": [],
+      "bossAffixIds": [],
+      "cannotBeElite": false,
+      "trashAffixIds": []
+    },
+    "npc_dota_bug_swarm_creep": {
+      "classification": "soldier",
+      "label": "普通刷怪",
+      "notes": [
+        "此单位的直接刷怪组及单位配置均未标记为首领或类英雄。",
+        "普通杂兵形态只有明确允许施加在杂兵上的邪异词缀可供参考。"
+      ],
+      "encounterIds": [
+        "combat_11_bug",
+        "combat_12_sandstinger",
+        "combat_1_slime_launchers",
+        "combat_2_exploding_bugs",
+        "combat_3_nyx_bugs",
+        "combat_6_bug",
+        "combat_7_bug",
+        "combat_8_bug"
+      ],
+      "captainEncounterIds": [],
+      "soldierEncounterIds": [
+        "combat_11_bug",
+        "combat_12_sandstinger",
+        "combat_1_slime_launchers",
+        "combat_2_exploding_bugs",
+        "combat_3_nyx_bugs",
+        "combat_6_bug",
+        "combat_7_bug",
+        "combat_8_bug"
+      ],
+      "bossAffixIds": [],
+      "cannotBeElite": false,
+      "trashAffixIds": [
+        "elite_extra_strong",
+        "elite_shock",
+        "elite_burning",
+        "elite_freezing"
+      ]
+    },
+    "npc_dota_clown_melee_creep": {
+      "classification": "soldier",
+      "label": "普通刷怪",
+      "notes": [
+        "此单位的直接刷怪组及单位配置均未标记为首领或类英雄。",
+        "普通杂兵形态只有明确允许施加在杂兵上的邪异词缀可供参考。"
+      ],
+      "encounterIds": [
+        "combat_11_primal_beast",
+        "combat_12_clown_confluence",
+        "combat_1_melee_clowns",
+        "combat_2_ranged_clowns",
+        "combat_3_giant_clowns",
+        "combat_4_life_stealer_automaton",
+        "combat_6_acrobat",
+        "combat_7_pie_catapults",
+        "combat_8_jester_archers",
+        "combat_9_sven_automaton"
+      ],
+      "captainEncounterIds": [],
+      "soldierEncounterIds": [
+        "combat_11_primal_beast",
+        "combat_12_clown_confluence",
+        "combat_1_melee_clowns",
+        "combat_2_ranged_clowns",
+        "combat_3_giant_clowns",
+        "combat_4_life_stealer_automaton",
+        "combat_6_acrobat",
+        "combat_7_pie_catapults",
+        "combat_8_jester_archers",
+        "combat_9_sven_automaton"
+      ],
+      "bossAffixIds": [],
+      "cannotBeElite": false,
+      "trashAffixIds": [
+        "elite_extra_strong",
+        "elite_shock",
+        "elite_burning",
+        "elite_freezing"
+      ]
+    },
+    "npc_dota_clown_melee_creep_medium": {
+      "classification": "mixed",
+      "label": "普通／队长两种刷法",
+      "notes": [
+        "同一单位有普通编队，也有遭遇脚本单独标记为类英雄的队长编队。",
+        "普通杂兵形态只有明确允许施加在杂兵上的邪异词缀可供参考。"
+      ],
+      "encounterIds": [
+        "combat_11_primal_beast",
+        "combat_1_melee_clowns",
+        "combat_6_acrobat",
+        "combat_7_pie_catapults"
+      ],
+      "captainEncounterIds": [
+        "combat_1_melee_clowns",
+        "combat_7_pie_catapults"
+      ],
+      "soldierEncounterIds": [
+        "combat_11_primal_beast",
+        "combat_6_acrobat",
+        "combat_7_pie_catapults"
+      ],
+      "bossAffixIds": [],
+      "cannotBeElite": false,
+      "trashAffixIds": [
+        "elite_extra_strong",
+        "elite_shock",
+        "elite_burning",
+        "elite_freezing"
+      ]
+    },
+    "npc_dota_clown_melee_creep_resistant": {
+      "classification": "special",
+      "label": "特殊单位",
+      "notes": [
+        "启用的遭遇刷怪模板没有常规队长出场记录。"
+      ],
+      "encounterIds": [],
+      "captainEncounterIds": [],
+      "soldierEncounterIds": [],
+      "bossAffixIds": [],
+      "cannotBeElite": false,
+      "trashAffixIds": []
+    },
+    "npc_dota_cogliacci_bounce_ball": {
+      "classification": "summon",
+      "label": "召唤物／机关",
+      "notes": [
+        "在首领或怪物机制中登场，未按常规房间的队长刷怪统计。"
+      ],
+      "encounterIds": [],
+      "captainEncounterIds": [],
+      "soldierEncounterIds": [],
+      "bossAffixIds": [],
+      "cannotBeElite": false,
+      "trashAffixIds": []
+    },
+    "npc_dota_cogliacci_box_clown": {
+      "classification": "summon",
+      "label": "召唤物／机关",
+      "notes": [
+        "在首领或怪物机制中登场，未按常规房间的队长刷怪统计。"
+      ],
+      "encounterIds": [],
+      "captainEncounterIds": [],
+      "soldierEncounterIds": [],
+      "bossAffixIds": [],
+      "cannotBeElite": false,
+      "trashAffixIds": []
+    },
+    "npc_dota_cogliacci_howling_mass": {
+      "classification": "summon",
+      "label": "召唤物／机关",
+      "notes": [
+        "在首领或怪物机制中登场，未按常规房间的队长刷怪统计。"
+      ],
+      "encounterIds": [],
+      "captainEncounterIds": [],
+      "soldierEncounterIds": [],
+      "bossAffixIds": [],
+      "cannotBeElite": false,
+      "trashAffixIds": []
+    },
+    "npc_dota_cogliacci_impalement_dagger": {
+      "classification": "summon",
+      "label": "召唤物／机关",
+      "notes": [
+        "在首领或怪物机制中登场，未按常规房间的队长刷怪统计。"
+      ],
+      "encounterIds": [],
+      "captainEncounterIds": [],
+      "soldierEncounterIds": [],
+      "bossAffixIds": [],
+      "cannotBeElite": false,
+      "trashAffixIds": []
+    },
+    "npc_dota_cogliacci_summon_box": {
+      "classification": "summon",
+      "label": "召唤物／机关",
+      "notes": [
+        "在首领或怪物机制中登场，未按常规房间的队长刷怪统计。"
+      ],
+      "encounterIds": [],
+      "captainEncounterIds": [],
+      "soldierEncounterIds": [],
+      "bossAffixIds": [],
+      "cannotBeElite": false,
+      "trashAffixIds": []
+    },
+    "npc_dota_cogliacci_weak_man_tonic_vessel": {
+      "classification": "summon",
+      "label": "召唤物／机关",
+      "notes": [
+        "在首领或怪物机制中登场，未按常规房间的队长刷怪统计。"
+      ],
+      "encounterIds": [],
+      "captainEncounterIds": [],
+      "soldierEncounterIds": [],
+      "bossAffixIds": [],
+      "cannotBeElite": false,
+      "trashAffixIds": []
+    },
+    "npc_dota_cosmic_roshan": {
+      "classification": "special",
+      "label": "特殊单位",
+      "notes": [
+        "启用的遭遇刷怪模板没有常规队长出场记录。"
+      ],
+      "encounterIds": [],
+      "captainEncounterIds": [],
+      "soldierEncounterIds": [],
+      "bossAffixIds": [],
+      "cannotBeElite": false,
+      "trashAffixIds": []
+    },
+    "npc_dota_creature_aghanim_minion": {
+      "classification": "summon",
+      "label": "召唤物／机关",
+      "notes": [
+        "在首领或怪物机制中登场，未按常规房间的队长刷怪统计。"
+      ],
+      "encounterIds": [],
+      "captainEncounterIds": [],
+      "soldierEncounterIds": [],
+      "bossAffixIds": [],
+      "cannotBeElite": false,
+      "trashAffixIds": []
+    },
+    "npc_dota_creature_bonus_chicken": {
+      "classification": "special",
+      "label": "特殊单位",
+      "notes": [
+        "启用的遭遇刷怪模板没有常规队长出场记录。"
+      ],
+      "encounterIds": [],
+      "captainEncounterIds": [],
+      "soldierEncounterIds": [],
+      "bossAffixIds": [],
+      "cannotBeElite": false,
+      "trashAffixIds": []
+    },
+    "npc_dota_creature_primal_beast": {
+      "classification": "captain",
+      "label": "队长判定型",
+      "notes": [
+        "按战斗刷怪组或单位的类英雄标志归入队长类。具体的技能触发仍取决于该技能的目标条件。"
+      ],
+      "encounterIds": [
+        "combat_11_primal_beast"
+      ],
+      "captainEncounterIds": [
+        "combat_11_primal_beast"
+      ],
+      "soldierEncounterIds": [],
+      "bossAffixIds": [],
+      "cannotBeElite": false,
+      "trashAffixIds": []
+    },
+    "npc_dota_dark_carnival_bashy": {
+      "classification": "captain",
+      "label": "队长判定型",
+      "notes": [
+        "按战斗刷怪组或单位的类英雄标志归入队长类。具体的技能触发仍取决于该技能的目标条件。"
+      ],
+      "encounterIds": [
+        "combat_12_smash_bashy"
+      ],
+      "captainEncounterIds": [
+        "combat_12_smash_bashy"
+      ],
+      "soldierEncounterIds": [],
+      "bossAffixIds": [],
+      "cannotBeElite": false,
+      "trashAffixIds": []
+    },
+    "npc_dota_dark_carnival_broodmother": {
+      "classification": "captain",
+      "label": "队长判定型",
+      "notes": [
+        "按战斗刷怪组或单位的类英雄标志归入队长类。具体的技能触发仍取决于该技能的目标条件。"
+      ],
+      "encounterIds": [
+        "combat_7_broodmother"
+      ],
+      "captainEncounterIds": [
+        "combat_7_broodmother"
+      ],
+      "soldierEncounterIds": [],
+      "bossAffixIds": [],
+      "cannotBeElite": false,
+      "trashAffixIds": []
+    },
+    "npc_dota_dark_carnival_broodmother_egg": {
+      "classification": "summon",
+      "label": "召唤物／机关",
+      "notes": [
+        "在首领或怪物机制中登场，未按常规房间的队长刷怪统计。"
+      ],
+      "encounterIds": [],
+      "captainEncounterIds": [],
+      "soldierEncounterIds": [],
+      "bossAffixIds": [],
+      "cannotBeElite": false,
+      "trashAffixIds": []
+    },
+    "npc_dota_dark_carnival_broodmother_spiderling": {
+      "classification": "summon",
+      "label": "召唤物／机关",
+      "notes": [
+        "在首领或怪物机制中登场，未按常规房间的队长刷怪统计。"
+      ],
+      "encounterIds": [],
+      "captainEncounterIds": [],
+      "soldierEncounterIds": [],
+      "bossAffixIds": [],
+      "cannotBeElite": false,
+      "trashAffixIds": []
+    },
+    "npc_dota_dark_carnival_bubble_frog": {
+      "classification": "captain",
+      "label": "队长判定型",
+      "notes": [
+        "按战斗刷怪组或单位的类英雄标志归入队长类。具体的技能触发仍取决于该技能的目标条件。"
+      ],
+      "encounterIds": [
+        "combat_11_giga_frog",
+        "combat_11_snail_trebuchets",
+        "combat_12_gaolers",
+        "combat_12_smash_bashy",
+        "combat_1_bubble_frogs",
+        "combat_6_submerge",
+        "combat_7_broodmother"
+      ],
+      "captainEncounterIds": [
+        "combat_11_giga_frog",
+        "combat_11_snail_trebuchets",
+        "combat_12_gaolers",
+        "combat_12_smash_bashy",
+        "combat_1_bubble_frogs",
+        "combat_6_submerge",
+        "combat_7_broodmother"
+      ],
+      "soldierEncounterIds": [],
+      "bossAffixIds": [],
+      "cannotBeElite": false,
+      "trashAffixIds": []
+    },
+    "npc_dota_dark_carnival_cosmic_horror": {
+      "classification": "soldier",
+      "label": "普通刷怪",
+      "notes": [
+        "此单位的直接刷怪组及单位配置均未标记为首领或类英雄。",
+        "普通杂兵形态只有明确允许施加在杂兵上的邪异词缀可供参考。"
+      ],
+      "encounterIds": [
+        "combat_11_undying",
+        "combat_12_cosmic_voids",
+        "combat_1_cosmic_horrors",
+        "combat_2_cosmic_siphon",
+        "combat_3_cosmic_impale",
+        "combat_3_cosmic_tentacle_valley",
+        "combat_4_pugna_automaton",
+        "combat_6_splitting_horrors",
+        "combat_7_cosmic_ogre_seals",
+        "combat_8_cosmic_tusks",
+        "combat_9_lich_automaton"
+      ],
+      "captainEncounterIds": [],
+      "soldierEncounterIds": [
+        "combat_11_undying",
+        "combat_12_cosmic_voids",
+        "combat_1_cosmic_horrors",
+        "combat_2_cosmic_siphon",
+        "combat_3_cosmic_impale",
+        "combat_3_cosmic_tentacle_valley",
+        "combat_4_pugna_automaton",
+        "combat_6_splitting_horrors",
+        "combat_7_cosmic_ogre_seals",
+        "combat_8_cosmic_tusks",
+        "combat_9_lich_automaton"
+      ],
+      "bossAffixIds": [],
+      "cannotBeElite": false,
+      "trashAffixIds": [
+        "elite_extra_strong",
+        "elite_shock",
+        "elite_burning",
+        "elite_freezing"
+      ]
+    },
+    "npc_dota_dark_carnival_cosmic_jelly": {
+      "classification": "captain",
+      "label": "队长判定型",
+      "notes": [
+        "按战斗刷怪组或单位的类英雄标志归入队长类。具体的技能触发仍取决于该技能的目标条件。"
+      ],
+      "encounterIds": [
+        "combat_11_undying",
+        "combat_12_cosmic_voids",
+        "combat_1_cosmic_horrors",
+        "combat_3_cosmic_tentacle_valley",
+        "combat_6_splitting_horrors"
+      ],
+      "captainEncounterIds": [
+        "combat_11_undying",
+        "combat_12_cosmic_voids",
+        "combat_1_cosmic_horrors",
+        "combat_3_cosmic_tentacle_valley",
+        "combat_6_splitting_horrors"
+      ],
+      "soldierEncounterIds": [],
+      "bossAffixIds": [],
+      "cannotBeElite": false,
+      "trashAffixIds": []
+    },
+    "npc_dota_dark_carnival_death_prophet": {
+      "classification": "captain",
+      "label": "队长判定型",
+      "notes": [
+        "按战斗刷怪组或单位的类英雄标志归入队长类。具体的技能触发仍取决于该技能的目标条件。"
+      ],
+      "encounterIds": [
+        "combat_11_undying",
+        "combat_2_cosmic_siphon"
+      ],
+      "captainEncounterIds": [
+        "combat_11_undying",
+        "combat_2_cosmic_siphon"
+      ],
+      "soldierEncounterIds": [],
+      "bossAffixIds": [],
+      "cannotBeElite": false,
+      "trashAffixIds": []
+    },
+    "npc_dota_dark_carnival_faceless_void": {
+      "classification": "captain",
+      "label": "队长判定型",
+      "notes": [
+        "按战斗刷怪组或单位的类英雄标志归入队长类。具体的技能触发仍取决于该技能的目标条件。"
+      ],
+      "encounterIds": [
+        "combat_12_cosmic_voids"
+      ],
+      "captainEncounterIds": [
+        "combat_12_cosmic_voids"
+      ],
+      "soldierEncounterIds": [],
+      "bossAffixIds": [],
+      "cannotBeElite": false,
+      "trashAffixIds": []
+    },
+    "npc_dota_dark_carnival_frog_mystic": {
+      "classification": "captain",
+      "label": "队长判定型",
+      "notes": [
+        "按战斗刷怪组或单位的类英雄标志归入队长类。具体的技能触发仍取决于该技能的目标条件。"
+      ],
+      "encounterIds": [
+        "combat_11_giga_frog",
+        "combat_12_gaolers",
+        "combat_8_frog_mystics"
+      ],
+      "captainEncounterIds": [
+        "combat_11_giga_frog",
+        "combat_12_gaolers",
+        "combat_8_frog_mystics"
+      ],
+      "soldierEncounterIds": [],
+      "bossAffixIds": [],
+      "cannotBeElite": false,
+      "trashAffixIds": []
+    },
+    "npc_dota_dark_carnival_frog_shaman": {
+      "classification": "captain",
+      "label": "队长判定型",
+      "notes": [
+        "按战斗刷怪组或单位的类英雄标志归入队长类。具体的技能触发仍取决于该技能的目标条件。"
+      ],
+      "encounterIds": [
+        "combat_11_giga_frog",
+        "combat_11_snail_trebuchets",
+        "combat_12_gaolers",
+        "combat_12_smash_bashy",
+        "combat_3_frog_shaman"
+      ],
+      "captainEncounterIds": [
+        "combat_11_giga_frog",
+        "combat_11_snail_trebuchets",
+        "combat_12_gaolers",
+        "combat_12_smash_bashy",
+        "combat_3_frog_shaman"
+      ],
+      "soldierEncounterIds": [],
+      "bossAffixIds": [],
+      "cannotBeElite": false,
+      "trashAffixIds": []
+    },
+    "npc_dota_dark_carnival_gaoler": {
+      "classification": "captain",
+      "label": "队长判定型",
+      "notes": [
+        "按战斗刷怪组或单位的类英雄标志归入队长类。具体的技能触发仍取决于该技能的目标条件。"
+      ],
+      "encounterIds": [
+        "combat_12_gaolers"
+      ],
+      "captainEncounterIds": [
+        "combat_12_gaolers"
+      ],
+      "soldierEncounterIds": [],
+      "bossAffixIds": [],
+      "cannotBeElite": false,
+      "trashAffixIds": []
+    },
+    "npc_dota_dark_carnival_gaoler_lamp": {
+      "classification": "summon",
+      "label": "召唤物／机关",
+      "notes": [
+        "在首领或怪物机制中登场，未按常规房间的队长刷怪统计。"
+      ],
+      "encounterIds": [],
+      "captainEncounterIds": [],
+      "soldierEncounterIds": [],
+      "bossAffixIds": [],
+      "cannotBeElite": false,
+      "trashAffixIds": []
+    },
+    "npc_dota_dark_carnival_monkey_king": {
+      "classification": "captain",
+      "label": "队长判定型",
+      "notes": [
+        "按战斗刷怪组或单位的类英雄标志归入队长类。具体的技能触发仍取决于该技能的目标条件。"
+      ],
+      "encounterIds": [
+        "combat_6_acrobat"
+      ],
+      "captainEncounterIds": [
+        "combat_6_acrobat"
+      ],
+      "soldierEncounterIds": [],
+      "bossAffixIds": [],
+      "cannotBeElite": false,
+      "trashAffixIds": []
+    },
+    "npc_dota_dark_carnival_morphling_aether_remnant": {
+      "classification": "summon",
+      "label": "召唤物／机关",
+      "notes": [
+        "在首领或怪物机制中登场，未按常规房间的队长刷怪统计。"
+      ],
+      "encounterIds": [],
+      "captainEncounterIds": [],
+      "soldierEncounterIds": [],
+      "bossAffixIds": [],
+      "cannotBeElite": false,
+      "trashAffixIds": []
+    },
+    "npc_dota_dark_carnival_morphling_homing_missile": {
+      "classification": "summon",
+      "label": "召唤物／机关",
+      "notes": [
+        "在首领或怪物机制中登场，未按常规房间的队长刷怪统计。"
+      ],
+      "encounterIds": [],
+      "captainEncounterIds": [],
+      "soldierEncounterIds": [],
+      "bossAffixIds": [],
+      "cannotBeElite": false,
+      "trashAffixIds": []
+    },
+    "npc_dota_dark_carnival_morphling_mars_soldier": {
+      "classification": "summon",
+      "label": "召唤物／机关",
+      "notes": [
+        "在首领或怪物机制中登场，未按常规房间的队长刷怪统计。"
+      ],
+      "encounterIds": [],
+      "captainEncounterIds": [],
+      "soldierEncounterIds": [],
+      "bossAffixIds": [],
+      "cannotBeElite": false,
+      "trashAffixIds": []
+    },
+    "npc_dota_dark_carnival_morphling_venomancer_plague_ward": {
+      "classification": "summon",
+      "label": "召唤物／机关",
+      "notes": [
+        "在首领或怪物机制中登场，未按常规房间的队长刷怪统计。"
+      ],
+      "encounterIds": [],
+      "captainEncounterIds": [],
+      "soldierEncounterIds": [],
+      "bossAffixIds": [],
+      "cannotBeElite": false,
+      "trashAffixIds": []
+    },
+    "npc_dota_dark_carnival_mystery_box_landmine": {
+      "classification": "special",
+      "label": "特殊单位",
+      "notes": [
+        "启用的遭遇刷怪模板没有常规队长出场记录。"
+      ],
+      "encounterIds": [],
+      "captainEncounterIds": [],
+      "soldierEncounterIds": [],
+      "bossAffixIds": [],
+      "cannotBeElite": false,
+      "trashAffixIds": []
+    },
+    "npc_dota_dark_carnival_naga_siren": {
+      "classification": "captain",
+      "label": "队长判定型",
+      "notes": [
+        "按战斗刷怪组或单位的类英雄标志归入队长类。具体的技能触发仍取决于该技能的目标条件。"
+      ],
+      "encounterIds": [
+        "combat_12_gaolers"
+      ],
+      "captainEncounterIds": [
+        "combat_12_gaolers"
+      ],
+      "soldierEncounterIds": [],
+      "bossAffixIds": [],
+      "cannotBeElite": false,
+      "trashAffixIds": []
+    },
+    "npc_dota_dark_carnival_nyx_assassin": {
+      "classification": "captain",
+      "label": "队长判定型",
+      "notes": [
+        "按战斗刷怪组或单位的类英雄标志归入队长类。具体的技能触发仍取决于该技能的目标条件。"
+      ],
+      "encounterIds": [
+        "combat_3_cosmic_impale",
+        "combat_3_nyx_bugs"
+      ],
+      "captainEncounterIds": [
+        "combat_3_cosmic_impale",
+        "combat_3_nyx_bugs"
+      ],
+      "soldierEncounterIds": [],
+      "bossAffixIds": [],
+      "cannotBeElite": false,
+      "trashAffixIds": []
+    },
+    "npc_dota_dark_carnival_smashy": {
+      "classification": "captain",
+      "label": "队长判定型",
+      "notes": [
+        "按战斗刷怪组或单位的类英雄标志归入队长类。具体的技能触发仍取决于该技能的目标条件。"
+      ],
+      "encounterIds": [
+        "combat_12_smash_bashy"
+      ],
+      "captainEncounterIds": [
+        "combat_12_smash_bashy"
+      ],
+      "soldierEncounterIds": [],
+      "bossAffixIds": [],
+      "cannotBeElite": false,
+      "trashAffixIds": []
+    },
+    "npc_dota_dark_carnival_splitting_horror_large": {
+      "classification": "captain",
+      "label": "队长判定型",
+      "notes": [
+        "按战斗刷怪组或单位的类英雄标志归入队长类。具体的技能触发仍取决于该技能的目标条件。"
+      ],
+      "encounterIds": [
+        "combat_6_splitting_horrors"
+      ],
+      "captainEncounterIds": [
+        "combat_6_splitting_horrors"
+      ],
+      "soldierEncounterIds": [],
+      "bossAffixIds": [],
+      "cannotBeElite": false,
+      "trashAffixIds": []
+    },
+    "npc_dota_dark_carnival_splitting_horror_medium": {
+      "classification": "soldier",
+      "label": "普通刷怪",
+      "notes": [
+        "此单位的直接刷怪组及单位配置均未标记为首领或类英雄。",
+        "普通杂兵形态只有明确允许施加在杂兵上的邪异词缀可供参考。"
+      ],
+      "encounterIds": [
+        "combat_6_splitting_horrors"
+      ],
+      "captainEncounterIds": [],
+      "soldierEncounterIds": [
+        "combat_6_splitting_horrors"
+      ],
+      "bossAffixIds": [],
+      "cannotBeElite": false,
+      "trashAffixIds": [
+        "elite_extra_strong",
+        "elite_shock",
+        "elite_burning",
+        "elite_freezing"
+      ]
+    },
+    "npc_dota_dark_carnival_stun_frog": {
+      "classification": "captain",
+      "label": "队长判定型",
+      "notes": [
+        "按战斗刷怪组或单位的类英雄标志归入队长类。具体的技能触发仍取决于该技能的目标条件。"
+      ],
+      "encounterIds": [
+        "combat_11_giga_frog",
+        "combat_12_gaolers",
+        "combat_2_stun_frogs"
+      ],
+      "captainEncounterIds": [
+        "combat_11_giga_frog",
+        "combat_12_gaolers",
+        "combat_2_stun_frogs"
+      ],
+      "soldierEncounterIds": [],
+      "bossAffixIds": [],
+      "cannotBeElite": false,
+      "trashAffixIds": []
+    },
+    "npc_dota_dark_carnival_submerge_frog": {
+      "classification": "captain",
+      "label": "队长判定型",
+      "notes": [
+        "按战斗刷怪组或单位的类英雄标志归入队长类。具体的技能触发仍取决于该技能的目标条件。"
+      ],
+      "encounterIds": [
+        "combat_11_giga_frog",
+        "combat_12_gaolers",
+        "combat_6_submerge"
+      ],
+      "captainEncounterIds": [
+        "combat_11_giga_frog",
+        "combat_12_gaolers",
+        "combat_6_submerge"
+      ],
+      "soldierEncounterIds": [],
+      "bossAffixIds": [],
+      "cannotBeElite": false,
+      "trashAffixIds": []
+    },
+    "npc_dota_dark_carnival_sven_automaton_warcry_orbit_shield": {
+      "classification": "summon",
+      "label": "召唤物／机关",
+      "notes": [
+        "在首领或怪物机制中登场，未按常规房间的队长刷怪统计。"
+      ],
+      "encounterIds": [],
+      "captainEncounterIds": [],
+      "soldierEncounterIds": [],
+      "bossAffixIds": [],
+      "cannotBeElite": false,
+      "trashAffixIds": []
+    },
+    "npc_dota_dark_carnival_tendril_of_beyond": {
+      "classification": "captain",
+      "label": "队长判定型",
+      "notes": [
+        "按战斗刷怪组或单位的类英雄标志归入队长类。具体的技能触发仍取决于该技能的目标条件。"
+      ],
+      "encounterIds": [
+        "combat_3_cosmic_tentacle_valley"
+      ],
+      "captainEncounterIds": [
+        "combat_3_cosmic_tentacle_valley"
+      ],
+      "soldierEncounterIds": [],
+      "bossAffixIds": [],
+      "cannotBeElite": false,
+      "trashAffixIds": []
+    },
+    "npc_dota_dark_carnival_undead_ogre_seal": {
+      "classification": "captain",
+      "label": "队长判定型",
+      "notes": [
+        "按战斗刷怪组或单位的类英雄标志归入队长类。具体的技能触发仍取决于该技能的目标条件。"
+      ],
+      "encounterIds": [
+        "combat_7_cosmic_ogre_seals"
+      ],
+      "captainEncounterIds": [
+        "combat_7_cosmic_ogre_seals"
+      ],
+      "soldierEncounterIds": [],
+      "bossAffixIds": [],
+      "cannotBeElite": false,
+      "trashAffixIds": []
+    },
+    "npc_dota_dark_carnival_undead_tusk": {
+      "classification": "captain",
+      "label": "队长判定型",
+      "notes": [
+        "按战斗刷怪组或单位的类英雄标志归入队长类。具体的技能触发仍取决于该技能的目标条件。"
+      ],
+      "encounterIds": [
+        "combat_8_cosmic_tusks"
+      ],
+      "captainEncounterIds": [
+        "combat_8_cosmic_tusks"
+      ],
+      "soldierEncounterIds": [],
+      "bossAffixIds": [],
+      "cannotBeElite": false,
+      "trashAffixIds": []
+    },
+    "npc_dota_dark_carnival_undying_clown": {
+      "classification": "captain",
+      "label": "队长判定型",
+      "notes": [
+        "按战斗刷怪组或单位的类英雄标志归入队长类。具体的技能触发仍取决于该技能的目标条件。"
+      ],
+      "encounterIds": [
+        "combat_11_undying"
+      ],
+      "captainEncounterIds": [
+        "combat_11_undying"
+      ],
+      "soldierEncounterIds": [],
+      "bossAffixIds": [],
+      "cannotBeElite": false,
+      "trashAffixIds": []
+    },
+    "npc_dota_dark_carnival_undying_clown_tombstone": {
+      "classification": "summon",
+      "label": "召唤物／机关",
+      "notes": [
+        "在首领或怪物机制中登场，未按常规房间的队长刷怪统计。"
+      ],
+      "encounterIds": [],
+      "captainEncounterIds": [],
+      "soldierEncounterIds": [],
+      "bossAffixIds": [],
+      "cannotBeElite": false,
+      "trashAffixIds": []
+    },
+    "npc_dota_dark_carnival_undying_clown_zombie": {
+      "classification": "summon",
+      "label": "召唤物／机关",
+      "notes": [
+        "在首领或怪物机制中登场，未按常规房间的队长刷怪统计。"
+      ],
+      "encounterIds": [],
+      "captainEncounterIds": [],
+      "soldierEncounterIds": [],
+      "bossAffixIds": [],
+      "cannotBeElite": false,
+      "trashAffixIds": []
+    },
+    "npc_dota_dark_carnival_whoopie_clown": {
+      "classification": "captain",
+      "label": "队长判定型",
+      "notes": [
+        "按战斗刷怪组或单位的类英雄标志归入队长类。具体的技能触发仍取决于该技能的目标条件。"
+      ],
+      "encounterIds": [
+        "combat_12_clown_confluence",
+        "combat_6_acrobat"
+      ],
+      "captainEncounterIds": [
+        "combat_12_clown_confluence",
+        "combat_6_acrobat"
+      ],
+      "soldierEncounterIds": [],
+      "bossAffixIds": [],
+      "cannotBeElite": false,
+      "trashAffixIds": []
+    },
+    "npc_dota_dark_carnival_zealot_mound": {
+      "classification": "summon",
+      "label": "召唤物／机关",
+      "notes": [
+        "在首领或怪物机制中登场，未按常规房间的队长刷怪统计。"
+      ],
+      "encounterIds": [],
+      "captainEncounterIds": [],
+      "soldierEncounterIds": [],
+      "bossAffixIds": [],
+      "cannotBeElite": false,
+      "trashAffixIds": []
+    },
+    "npc_dota_dark_carnival_zealot_scarab": {
+      "classification": "summon",
+      "label": "召唤物／机关",
+      "notes": [
+        "在首领或怪物机制中登场，未按常规房间的队长刷怪统计。"
+      ],
+      "encounterIds": [],
+      "captainEncounterIds": [],
+      "soldierEncounterIds": [],
+      "bossAffixIds": [],
+      "cannotBeElite": false,
+      "trashAffixIds": []
+    },
+    "npc_dota_exploding_mech_donkey": {
+      "classification": "special",
+      "label": "特殊单位",
+      "notes": [
+        "启用的遭遇刷怪模板没有常规队长出场记录。"
+      ],
+      "encounterIds": [],
+      "captainEncounterIds": [],
+      "soldierEncounterIds": [],
+      "bossAffixIds": [],
+      "cannotBeElite": false,
+      "trashAffixIds": []
+    },
+    "npc_dota_exploding_mech_donkey_giga": {
+      "classification": "special",
+      "label": "特殊单位",
+      "notes": [
+        "启用的遭遇刷怪模板没有常规队长出场记录。"
+      ],
+      "encounterIds": [],
+      "captainEncounterIds": [],
+      "soldierEncounterIds": [],
+      "bossAffixIds": [],
+      "cannotBeElite": false,
+      "trashAffixIds": []
+    },
+    "npc_dota_exploding_mech_donkey_large": {
+      "classification": "special",
+      "label": "特殊单位",
+      "notes": [
+        "启用的遭遇刷怪模板没有常规队长出场记录。"
+      ],
+      "encounterIds": [],
+      "captainEncounterIds": [],
+      "soldierEncounterIds": [],
+      "bossAffixIds": [],
+      "cannotBeElite": false,
+      "trashAffixIds": []
+    },
+    "npc_dota_exploding_swarm_beetle": {
+      "classification": "soldier",
+      "label": "普通刷怪",
+      "notes": [
+        "此单位的直接刷怪组及单位配置均未标记为首领或类英雄。",
+        "单位有专属禁用标志，不能变为邪异敌人。"
+      ],
+      "encounterIds": [
+        "combat_12_sandstinger",
+        "combat_2_exploding_bugs"
+      ],
+      "captainEncounterIds": [],
+      "soldierEncounterIds": [
+        "combat_12_sandstinger",
+        "combat_2_exploding_bugs"
+      ],
+      "bossAffixIds": [],
+      "cannotBeElite": true,
+      "trashAffixIds": []
+    },
+    "npc_dota_frog_melee_creep": {
+      "classification": "soldier",
+      "label": "普通刷怪",
+      "notes": [
+        "此单位的直接刷怪组及单位配置均未标记为首领或类英雄。",
+        "普通杂兵形态只有明确允许施加在杂兵上的邪异词缀可供参考。"
+      ],
+      "encounterIds": [
+        "combat_11_giga_frog",
+        "combat_11_snail_trebuchets",
+        "combat_12_gaolers",
+        "combat_12_smash_bashy",
+        "combat_1_bubble_frogs",
+        "combat_2_stun_frogs",
+        "combat_3_frog_shaman",
+        "combat_4_tidehunter_automaton",
+        "combat_6_submerge",
+        "combat_7_broodmother",
+        "combat_8_frog_mystics",
+        "combat_9_morphling_automaton"
+      ],
+      "captainEncounterIds": [],
+      "soldierEncounterIds": [
+        "combat_11_giga_frog",
+        "combat_11_snail_trebuchets",
+        "combat_12_gaolers",
+        "combat_12_smash_bashy",
+        "combat_1_bubble_frogs",
+        "combat_2_stun_frogs",
+        "combat_3_frog_shaman",
+        "combat_4_tidehunter_automaton",
+        "combat_6_submerge",
+        "combat_7_broodmother",
+        "combat_8_frog_mystics",
+        "combat_9_morphling_automaton"
+      ],
+      "bossAffixIds": [],
+      "cannotBeElite": false,
+      "trashAffixIds": [
+        "elite_extra_strong",
+        "elite_shock",
+        "elite_burning",
+        "elite_freezing"
+      ]
+    },
+    "npc_dota_frog_melee_creep_medium": {
+      "classification": "mixed",
+      "label": "普通／队长两种刷法",
+      "notes": [
+        "同一单位有普通编队，也有遭遇脚本单独标记为类英雄的队长编队。",
+        "普通杂兵形态只有明确允许施加在杂兵上的邪异词缀可供参考。"
+      ],
+      "encounterIds": [
+        "combat_11_snail_trebuchets",
+        "combat_8_frog_mystics"
+      ],
+      "captainEncounterIds": [
+        "combat_8_frog_mystics"
+      ],
+      "soldierEncounterIds": [
+        "combat_11_snail_trebuchets"
+      ],
+      "bossAffixIds": [],
+      "cannotBeElite": false,
+      "trashAffixIds": [
+        "elite_extra_strong",
+        "elite_shock",
+        "elite_burning",
+        "elite_freezing"
+      ]
+    },
+    "npc_dota_giant_melee_clown": {
+      "classification": "captain",
+      "label": "队长判定型",
+      "notes": [
+        "按战斗刷怪组或单位的类英雄标志归入队长类。具体的技能触发仍取决于该技能的目标条件。"
+      ],
+      "encounterIds": [
+        "combat_12_clown_confluence",
+        "combat_3_giant_clowns"
+      ],
+      "captainEncounterIds": [
+        "combat_12_clown_confluence",
+        "combat_3_giant_clowns"
+      ],
+      "soldierEncounterIds": [],
+      "bossAffixIds": [],
+      "cannotBeElite": false,
+      "trashAffixIds": []
+    },
+    "npc_dota_giga_melee_clown": {
+      "classification": "captain",
+      "label": "队长判定型",
+      "notes": [
+        "按战斗刷怪组或单位的类英雄标志归入队长类。具体的技能触发仍取决于该技能的目标条件。"
+      ],
+      "encounterIds": [
+        "combat_12_clown_confluence"
+      ],
+      "captainEncounterIds": [
+        "combat_12_clown_confluence"
+      ],
+      "soldierEncounterIds": [],
+      "bossAffixIds": [],
+      "cannotBeElite": false,
+      "trashAffixIds": []
+    },
+    "npc_dota_giga_melee_frog": {
+      "classification": "captain",
+      "label": "队长判定型",
+      "notes": [
+        "按战斗刷怪组或单位的类英雄标志归入队长类。具体的技能触发仍取决于该技能的目标条件。"
+      ],
+      "encounterIds": [
+        "combat_11_giga_frog"
+      ],
+      "captainEncounterIds": [
+        "combat_11_giga_frog"
+      ],
+      "soldierEncounterIds": [],
+      "bossAffixIds": [],
+      "cannotBeElite": false,
+      "trashAffixIds": []
+    },
+    "npc_dota_jester_archer": {
+      "classification": "captain",
+      "label": "队长判定型",
+      "notes": [
+        "按战斗刷怪组或单位的类英雄标志归入队长类。具体的技能触发仍取决于该技能的目标条件。"
+      ],
+      "encounterIds": [
+        "combat_8_jester_archers"
+      ],
+      "captainEncounterIds": [
+        "combat_8_jester_archers"
+      ],
+      "soldierEncounterIds": [],
+      "bossAffixIds": [],
+      "cannotBeElite": false,
+      "trashAffixIds": []
+    },
+    "npc_dota_jester_jack_in_the_box": {
+      "classification": "summon",
+      "label": "召唤物／机关",
+      "notes": [
+        "在首领或怪物机制中登场，未按常规房间的队长刷怪统计。"
+      ],
+      "encounterIds": [],
+      "captainEncounterIds": [],
+      "soldierEncounterIds": [],
+      "bossAffixIds": [],
+      "cannotBeElite": false,
+      "trashAffixIds": []
+    },
+    "npc_dota_lich_automaton": {
+      "classification": "boss",
+      "label": "首领",
+      "notes": [
+        "首领身份按单位与遭遇标记核对，邪异词缀还取决于首领轮和单位白名单。",
+        "花衣小丑或更高难度，在对应机关首领轮降至 50% 生命时从本体词缀池获得邪异效果。"
+      ],
+      "encounterIds": [
+        "combat_9_lich_automaton"
+      ],
+      "captainEncounterIds": [],
+      "soldierEncounterIds": [],
+      "bossAffixIds": [
+        "elite_shock",
+        "elite_burning",
+        "elite_freezing",
+        "elite_meteoric"
+      ],
+      "cannotBeElite": false,
+      "trashAffixIds": []
+    },
+    "npc_dota_life_stealer_automaton": {
+      "classification": "boss",
+      "label": "首领",
+      "notes": [
+        "首领身份按单位与遭遇标记核对，邪异词缀还取决于首领轮和单位白名单。",
+        "花衣小丑或更高难度，在对应机关首领轮降至 50% 生命时从本体词缀池获得邪异效果。"
+      ],
+      "encounterIds": [
+        "combat_4_life_stealer_automaton"
+      ],
+      "captainEncounterIds": [],
+      "soldierEncounterIds": [],
+      "bossAffixIds": [
+        "elite_extra_fast",
+        "elite_shock",
+        "elite_burning",
+        "elite_freezing",
+        "elite_meteoric",
+        "elite_flicker"
+      ],
+      "cannotBeElite": false,
+      "trashAffixIds": []
+    },
+    "npc_dota_morphling_automaton": {
+      "classification": "boss",
+      "label": "首领",
+      "notes": [
+        "首领身份按单位与遭遇标记核对，邪异词缀还取决于首领轮和单位白名单。",
+        "花衣小丑或更高难度，在对应机关首领轮降至 50% 生命时从本体词缀池获得邪异效果。"
+      ],
+      "encounterIds": [
+        "combat_9_morphling_automaton"
+      ],
+      "captainEncounterIds": [],
+      "soldierEncounterIds": [],
+      "bossAffixIds": [
+        "elite_extra_fast",
+        "elite_shock",
+        "elite_burning",
+        "elite_freezing",
+        "elite_meteoric",
+        "elite_flicker"
+      ],
+      "cannotBeElite": false,
+      "trashAffixIds": []
+    },
+    "npc_dota_pie_catapult": {
+      "classification": "captain",
+      "label": "队长判定型",
+      "notes": [
+        "按战斗刷怪组或单位的类英雄标志归入队长类。具体的技能触发仍取决于该技能的目标条件。"
+      ],
+      "encounterIds": [
+        "combat_7_pie_catapults"
+      ],
+      "captainEncounterIds": [
+        "combat_7_pie_catapults"
+      ],
+      "soldierEncounterIds": [],
+      "bossAffixIds": [],
+      "cannotBeElite": false,
+      "trashAffixIds": []
+    },
+    "npc_dota_pugna_automaton": {
+      "classification": "boss",
+      "label": "首领",
+      "notes": [
+        "首领身份按单位与遭遇标记核对，邪异词缀还取决于首领轮和单位白名单。",
+        "花衣小丑或更高难度，在对应机关首领轮降至 50% 生命时从本体词缀池获得邪异效果。"
+      ],
+      "encounterIds": [
+        "combat_4_pugna_automaton"
+      ],
+      "captainEncounterIds": [],
+      "soldierEncounterIds": [],
+      "bossAffixIds": [
+        "elite_shock",
+        "elite_freezing",
+        "elite_meteoric"
+      ],
+      "cannotBeElite": false,
+      "trashAffixIds": []
+    },
+    "npc_dota_pugna_nether_ward": {
+      "classification": "summon",
+      "label": "召唤物／机关",
+      "notes": [
+        "在首领或怪物机制中登场，未按常规房间的队长刷怪统计。"
+      ],
+      "encounterIds": [],
+      "captainEncounterIds": [],
+      "soldierEncounterIds": [],
+      "bossAffixIds": [],
+      "cannotBeElite": false,
+      "trashAffixIds": []
+    },
+    "npc_dota_ranged_clown": {
+      "classification": "captain",
+      "label": "队长判定型",
+      "notes": [
+        "按战斗刷怪组或单位的类英雄标志归入队长类。具体的技能触发仍取决于该技能的目标条件。"
+      ],
+      "encounterIds": [
+        "combat_12_clown_confluence",
+        "combat_2_ranged_clowns"
+      ],
+      "captainEncounterIds": [
+        "combat_12_clown_confluence",
+        "combat_2_ranged_clowns"
+      ],
+      "soldierEncounterIds": [],
+      "bossAffixIds": [],
+      "cannotBeElite": false,
+      "trashAffixIds": []
+    },
+    "npc_dota_ranged_clown_flamethrower": {
+      "classification": "captain",
+      "label": "队长判定型",
+      "notes": [
+        "按战斗刷怪组或单位的类英雄标志归入队长类。具体的技能触发仍取决于该技能的目标条件。"
+      ],
+      "encounterIds": [
+        "combat_11_primal_beast",
+        "combat_12_clown_confluence"
+      ],
+      "captainEncounterIds": [
+        "combat_11_primal_beast",
+        "combat_12_clown_confluence"
+      ],
+      "soldierEncounterIds": [],
+      "bossAffixIds": [],
+      "cannotBeElite": false,
+      "trashAffixIds": []
+    },
+    "npc_dota_sandstinger": {
+      "classification": "captain",
+      "label": "队长判定型",
+      "notes": [
+        "按战斗刷怪组或单位的类英雄标志归入队长类。具体的技能触发仍取决于该技能的目标条件。"
+      ],
+      "encounterIds": [
+        "combat_12_sandstinger"
+      ],
+      "captainEncounterIds": [
+        "combat_12_sandstinger"
+      ],
+      "soldierEncounterIds": [],
+      "bossAffixIds": [],
+      "cannotBeElite": false,
+      "trashAffixIds": []
+    },
+    "npc_dota_slime_launcher": {
+      "classification": "captain",
+      "label": "队长判定型",
+      "notes": [
+        "按战斗刷怪组或单位的类英雄标志归入队长类。具体的技能触发仍取决于该技能的目标条件。"
+      ],
+      "encounterIds": [
+        "combat_12_sandstinger",
+        "combat_1_slime_launchers"
+      ],
+      "captainEncounterIds": [
+        "combat_12_sandstinger",
+        "combat_1_slime_launchers"
+      ],
+      "soldierEncounterIds": [],
+      "bossAffixIds": [],
+      "cannotBeElite": false,
+      "trashAffixIds": []
+    },
+    "npc_dota_snail_trebuchet": {
+      "classification": "captain",
+      "label": "队长判定型",
+      "notes": [
+        "按战斗刷怪组或单位的类英雄标志归入队长类。具体的技能触发仍取决于该技能的目标条件。"
+      ],
+      "encounterIds": [
+        "combat_11_snail_trebuchets"
+      ],
+      "captainEncounterIds": [
+        "combat_11_snail_trebuchets"
+      ],
+      "soldierEncounterIds": [],
+      "bossAffixIds": [],
+      "cannotBeElite": false,
+      "trashAffixIds": []
+    },
+    "npc_dota_sven_automaton": {
+      "classification": "boss",
+      "label": "首领",
+      "notes": [
+        "首领身份按单位与遭遇标记核对，邪异词缀还取决于首领轮和单位白名单。",
+        "花衣小丑或更高难度，在对应机关首领轮降至 50% 生命时从本体词缀池获得邪异效果。"
+      ],
+      "encounterIds": [
+        "combat_9_sven_automaton"
+      ],
+      "captainEncounterIds": [],
+      "soldierEncounterIds": [],
+      "bossAffixIds": [
+        "elite_extra_fast",
+        "elite_shock",
+        "elite_burning",
+        "elite_freezing",
+        "elite_meteoric",
+        "elite_flicker"
+      ],
+      "cannotBeElite": false,
+      "trashAffixIds": []
+    },
+    "npc_dota_tidehunter_automaton": {
+      "classification": "boss",
+      "label": "首领",
+      "notes": [
+        "首领身份按单位与遭遇标记核对，邪异词缀还取决于首领轮和单位白名单。",
+        "花衣小丑或更高难度，在对应机关首领轮降至 50% 生命时从本体词缀池获得邪异效果。"
+      ],
+      "encounterIds": [
+        "combat_4_tidehunter_automaton"
+      ],
+      "captainEncounterIds": [],
+      "soldierEncounterIds": [],
+      "bossAffixIds": [
+        "elite_extra_fast",
+        "elite_shock",
+        "elite_burning",
+        "elite_freezing",
+        "elite_meteoric",
+        "elite_flicker"
+      ],
+      "cannotBeElite": false,
+      "trashAffixIds": []
+    }
+  },
+  "encounters": {
+    "combat_1_melee_clowns": {
+      "captainIds": [
+        "npc_dota_clown_melee_creep_medium"
+      ],
+      "bossIds": [],
+      "groups": [
+        {
+          "monsterId": "npc_dota_clown_melee_creep_medium",
+          "role": "captain",
+          "template": "linear",
+          "opening": 6,
+          "timed": 47,
+          "flood": 8,
+          "times": [
+            15,
+            20,
+            25,
+            30,
+            35,
+            40,
+            45,
+            50,
+            55,
+            60,
+            65
+          ]
+        },
+        {
+          "monsterId": "npc_dota_clown_melee_creep_medium",
+          "role": "captain",
+          "template": "arena",
+          "opening": 3,
+          "timed": 50,
+          "flood": 8,
+          "times": [
+            23,
+            35,
+            41,
+            47,
+            53,
+            56,
+            59,
+            62,
+            65
+          ]
+        }
+      ],
+      "stages": [
+        "关卡 1-1"
+      ],
+      "inRotation": true
+    },
+    "combat_2_ranged_clowns": {
+      "captainIds": [
+        "npc_dota_ranged_clown"
+      ],
+      "bossIds": [],
+      "groups": [
+        {
+          "monsterId": "npc_dota_ranged_clown",
+          "role": "captain",
+          "template": "linear",
+          "opening": 3,
+          "timed": 8,
+          "flood": 5,
+          "times": [
+            20,
+            25,
+            30,
+            40,
+            45,
+            50,
+            60,
+            70
+          ]
+        },
+        {
+          "monsterId": "npc_dota_ranged_clown",
+          "role": "captain",
+          "template": "arena",
+          "opening": 2,
+          "timed": 12,
+          "flood": 5,
+          "times": [
+            11,
+            17,
+            23,
+            29,
+            35,
+            41,
+            47,
+            59,
+            62,
+            65
+          ]
+        }
+      ],
+      "stages": [
+        "关卡 1-2"
+      ],
+      "inRotation": true
+    },
+    "combat_3_giant_clowns": {
+      "captainIds": [
+        "npc_dota_giant_melee_clown"
+      ],
+      "bossIds": [],
+      "groups": [
+        {
+          "monsterId": "npc_dota_giant_melee_clown",
+          "role": "captain",
+          "template": "linear",
+          "opening": 3,
+          "timed": 8,
+          "flood": 1,
+          "times": [
+            20,
+            25,
+            35,
+            40,
+            50,
+            55,
+            65
+          ]
+        },
+        {
+          "monsterId": "npc_dota_giant_melee_clown",
+          "role": "captain",
+          "template": "arena",
+          "opening": 2,
+          "timed": 11,
+          "flood": 1,
+          "times": [
+            5,
+            11,
+            23,
+            29,
+            41,
+            53,
+            58,
+            63,
+            67
+          ]
+        }
+      ],
+      "stages": [
+        "关卡 1-3"
+      ],
+      "inRotation": true
+    },
+    "combat_4_life_stealer_automaton": {
+      "captainIds": [],
+      "bossIds": [
+        "npc_dota_life_stealer_automaton"
+      ],
+      "groups": [
+        {
+          "monsterId": "npc_dota_life_stealer_automaton",
+          "role": "boss",
+          "template": "arena",
+          "opening": 2,
+          "timed": 0,
+          "flood": 0,
+          "times": []
+        }
+      ],
+      "stages": [
+        "第 1 关：终章"
+      ],
+      "inRotation": true
+    },
+    "combat_6_acrobat": {
+      "captainIds": [
+        "npc_dota_dark_carnival_monkey_king",
+        "npc_dota_dark_carnival_whoopie_clown"
+      ],
+      "bossIds": [],
+      "groups": [
+        {
+          "monsterId": "npc_dota_dark_carnival_whoopie_clown",
+          "role": "captain",
+          "template": "arena",
+          "opening": 1,
+          "timed": 10,
+          "flood": 2,
+          "times": [
+            6,
+            19,
+            32,
+            45,
+            52,
+            59,
+            65,
+            69,
+            72,
+            75
+          ]
+        },
+        {
+          "monsterId": "npc_dota_dark_carnival_monkey_king",
+          "role": "captain",
+          "template": "arena",
+          "opening": 0,
+          "timed": 4,
+          "flood": 0,
+          "times": [
+            12,
+            26,
+            39,
+            65
+          ]
+        }
+      ],
+      "stages": [
+        "关卡 2-1"
+      ],
+      "inRotation": true
+    },
+    "combat_7_pie_catapults": {
+      "captainIds": [
+        "npc_dota_clown_melee_creep_medium",
+        "npc_dota_pie_catapult"
+      ],
+      "bossIds": [],
+      "groups": [
+        {
+          "monsterId": "npc_dota_pie_catapult",
+          "role": "captain",
+          "template": "linear",
+          "opening": 1,
+          "timed": 6,
+          "flood": 0,
+          "times": [
+            15,
+            25,
+            40,
+            50,
+            60
+          ]
+        },
+        {
+          "monsterId": "npc_dota_clown_melee_creep_medium",
+          "role": "captain",
+          "template": "linear",
+          "opening": 15,
+          "timed": 0,
+          "flood": 0,
+          "times": []
+        },
+        {
+          "monsterId": "npc_dota_pie_catapult",
+          "role": "captain",
+          "template": "arena",
+          "opening": 1,
+          "timed": 6,
+          "flood": 0,
+          "times": [
+            13,
+            27,
+            41,
+            55,
+            69,
+            81
+          ]
+        },
+        {
+          "monsterId": "npc_dota_clown_melee_creep_medium",
+          "role": "captain",
+          "template": "arena",
+          "opening": 15,
+          "timed": 0,
+          "flood": 0,
+          "times": []
+        }
+      ],
+      "stages": [
+        "关卡 2-2"
+      ],
+      "inRotation": true
+    },
+    "combat_8_jester_archers": {
+      "captainIds": [
+        "npc_dota_jester_archer"
+      ],
+      "bossIds": [],
+      "groups": [
+        {
+          "monsterId": "npc_dota_jester_archer",
+          "role": "captain",
+          "template": "arena",
+          "opening": 2,
+          "timed": 13,
+          "flood": 2,
+          "times": [
+            6,
+            20,
+            27,
+            34,
+            41,
+            48,
+            62,
+            69,
+            74,
+            79,
+            84,
+            89
+          ]
+        }
+      ],
+      "stages": [
+        "关卡 2-3"
+      ],
+      "inRotation": true
+    },
+    "combat_9_sven_automaton": {
+      "captainIds": [],
+      "bossIds": [
+        "npc_dota_sven_automaton"
+      ],
+      "groups": [
+        {
+          "monsterId": "npc_dota_sven_automaton",
+          "role": "boss",
+          "template": "arena",
+          "opening": 1,
+          "timed": 0,
+          "flood": 0,
+          "times": []
+        }
+      ],
+      "stages": [
+        "第 2 关：终章"
+      ],
+      "inRotation": true
+    },
+    "combat_11_primal_beast": {
+      "captainIds": [
+        "npc_dota_creature_primal_beast",
+        "npc_dota_ranged_clown_flamethrower"
+      ],
+      "bossIds": [],
+      "groups": [
+        {
+          "monsterId": "npc_dota_creature_primal_beast",
+          "role": "captain",
+          "template": "arena",
+          "opening": 1,
+          "timed": 2,
+          "flood": 0,
+          "times": [
+            29,
+            55
+          ]
+        },
+        {
+          "monsterId": "npc_dota_ranged_clown_flamethrower",
+          "role": "captain",
+          "template": "arena",
+          "opening": 0,
+          "timed": 14,
+          "flood": 0,
+          "times": [
+            11,
+            24,
+            36,
+            49,
+            64,
+            76,
+            89,
+            95
+          ]
+        }
+      ],
+      "stages": [
+        "关卡 3-1"
+      ],
+      "inRotation": true
+    },
+    "combat_12_clown_confluence": {
+      "captainIds": [
+        "npc_dota_dark_carnival_whoopie_clown",
+        "npc_dota_giant_melee_clown",
+        "npc_dota_giga_melee_clown",
+        "npc_dota_ranged_clown",
+        "npc_dota_ranged_clown_flamethrower"
+      ],
+      "bossIds": [],
+      "groups": [
+        {
+          "monsterId": "npc_dota_giga_melee_clown",
+          "role": "captain",
+          "template": "arena",
+          "opening": 1,
+          "timed": 2,
+          "flood": 0,
+          "times": [
+            57,
+            68
+          ]
+        },
+        {
+          "monsterId": "npc_dota_giant_melee_clown",
+          "role": "captain",
+          "template": "arena",
+          "opening": 0,
+          "timed": 6,
+          "flood": 1,
+          "times": [
+            7,
+            29,
+            51,
+            73,
+            94,
+            99
+          ]
+        },
+        {
+          "monsterId": "npc_dota_ranged_clown",
+          "role": "captain",
+          "template": "arena",
+          "opening": 0,
+          "timed": 14,
+          "flood": 3,
+          "times": [
+            13,
+            24,
+            35,
+            46,
+            68,
+            79,
+            89,
+            99
+          ]
+        },
+        {
+          "monsterId": "npc_dota_dark_carnival_whoopie_clown",
+          "role": "captain",
+          "template": "arena",
+          "opening": 0,
+          "timed": 6,
+          "flood": 0,
+          "times": [
+            13,
+            35,
+            46,
+            62,
+            79,
+            89
+          ]
+        },
+        {
+          "monsterId": "npc_dota_ranged_clown_flamethrower",
+          "role": "captain",
+          "template": "arena",
+          "opening": 0,
+          "timed": 2,
+          "flood": 0,
+          "times": [
+            40,
+            79
+          ]
+        }
+      ],
+      "stages": [
+        "关卡 3-2"
+      ],
+      "inRotation": true
+    },
+    "combat_11_giga_frog": {
+      "captainIds": [
+        "npc_dota_dark_carnival_bubble_frog",
+        "npc_dota_dark_carnival_frog_mystic",
+        "npc_dota_dark_carnival_frog_shaman",
+        "npc_dota_dark_carnival_stun_frog",
+        "npc_dota_dark_carnival_submerge_frog",
+        "npc_dota_giga_melee_frog"
+      ],
+      "bossIds": [],
+      "groups": [
+        {
+          "monsterId": "npc_dota_giga_melee_frog",
+          "role": "captain",
+          "template": "linear",
+          "opening": 1,
+          "timed": 2,
+          "flood": 0,
+          "times": [
+            55,
+            85
+          ]
+        },
+        {
+          "monsterId": "npc_dota_dark_carnival_frog_shaman",
+          "role": "captain",
+          "template": "linear",
+          "opening": 2,
+          "timed": 2,
+          "flood": 2,
+          "times": [
+            30,
+            55
+          ]
+        },
+        {
+          "monsterId": "npc_dota_dark_carnival_bubble_frog",
+          "role": "captain",
+          "template": "linear",
+          "opening": 3,
+          "timed": 9,
+          "flood": 6,
+          "times": [
+            20,
+            25,
+            40,
+            45,
+            55,
+            65,
+            75,
+            85
+          ]
+        },
+        {
+          "monsterId": "npc_dota_dark_carnival_stun_frog",
+          "role": "captain",
+          "template": "linear",
+          "opening": 1,
+          "timed": 4,
+          "flood": 0,
+          "times": [
+            20,
+            40,
+            55,
+            65
+          ]
+        },
+        {
+          "monsterId": "npc_dota_dark_carnival_submerge_frog",
+          "role": "captain",
+          "template": "linear",
+          "opening": 0,
+          "timed": 2,
+          "flood": 0,
+          "times": [
+            40,
+            65
+          ]
+        },
+        {
+          "monsterId": "npc_dota_dark_carnival_frog_mystic",
+          "role": "captain",
+          "template": "linear",
+          "opening": 0,
+          "timed": 1,
+          "flood": 0,
+          "times": [
+            55
+          ]
+        },
+        {
+          "monsterId": "npc_dota_giga_melee_frog",
+          "role": "captain",
+          "template": "arena",
+          "opening": 1,
+          "timed": 3,
+          "flood": 0,
+          "times": [
+            54,
+            65,
+            80
+          ]
+        },
+        {
+          "monsterId": "npc_dota_dark_carnival_frog_shaman",
+          "role": "captain",
+          "template": "arena",
+          "opening": 0,
+          "timed": 5,
+          "flood": 2,
+          "times": [
+            7,
+            28,
+            49,
+            70,
+            90
+          ]
+        },
+        {
+          "monsterId": "npc_dota_dark_carnival_bubble_frog",
+          "role": "captain",
+          "template": "arena",
+          "opening": 0,
+          "timed": 13,
+          "flood": 6,
+          "times": [
+            12,
+            23,
+            33,
+            44,
+            65,
+            75,
+            85,
+            94
+          ]
+        },
+        {
+          "monsterId": "npc_dota_dark_carnival_stun_frog",
+          "role": "captain",
+          "template": "arena",
+          "opening": 0,
+          "timed": 6,
+          "flood": 0,
+          "times": [
+            12,
+            33,
+            44,
+            59,
+            75,
+            85
+          ]
+        },
+        {
+          "monsterId": "npc_dota_dark_carnival_frog_mystic",
+          "role": "captain",
+          "template": "arena",
+          "opening": 0,
+          "timed": 1,
+          "flood": 0,
+          "times": [
+            38
+          ]
+        },
+        {
+          "monsterId": "npc_dota_dark_carnival_submerge_frog",
+          "role": "captain",
+          "template": "arena",
+          "opening": 0,
+          "timed": 1,
+          "flood": 0,
+          "times": [
+            75
+          ]
+        }
+      ],
+      "stages": [
+        "关卡 3-1"
+      ],
+      "inRotation": true
+    },
+    "combat_12_gaolers": {
+      "captainIds": [
+        "npc_dota_dark_carnival_bubble_frog",
+        "npc_dota_dark_carnival_frog_mystic",
+        "npc_dota_dark_carnival_frog_shaman",
+        "npc_dota_dark_carnival_gaoler",
+        "npc_dota_dark_carnival_naga_siren",
+        "npc_dota_dark_carnival_stun_frog",
+        "npc_dota_dark_carnival_submerge_frog"
+      ],
+      "bossIds": [],
+      "groups": [
+        {
+          "monsterId": "npc_dota_dark_carnival_naga_siren",
+          "role": "captain",
+          "template": "linear",
+          "opening": 2,
+          "timed": 12,
+          "flood": 0,
+          "times": [
+            15,
+            25,
+            45,
+            60,
+            75,
+            90
+          ]
+        },
+        {
+          "monsterId": "npc_dota_dark_carnival_gaoler",
+          "role": "captain",
+          "template": "linear",
+          "opening": 1,
+          "timed": 3,
+          "flood": 0,
+          "times": [
+            35,
+            55,
+            85
+          ]
+        },
+        {
+          "monsterId": "npc_dota_dark_carnival_frog_shaman",
+          "role": "captain",
+          "template": "linear",
+          "opening": 2,
+          "timed": 2,
+          "flood": 2,
+          "times": [
+            30,
+            55
+          ]
+        },
+        {
+          "monsterId": "npc_dota_dark_carnival_bubble_frog",
+          "role": "captain",
+          "template": "linear",
+          "opening": 3,
+          "timed": 9,
+          "flood": 6,
+          "times": [
+            20,
+            25,
+            40,
+            45,
+            55,
+            65,
+            75,
+            85
+          ]
+        },
+        {
+          "monsterId": "npc_dota_dark_carnival_stun_frog",
+          "role": "captain",
+          "template": "linear",
+          "opening": 1,
+          "timed": 4,
+          "flood": 0,
+          "times": [
+            20,
+            40,
+            55,
+            65
+          ]
+        },
+        {
+          "monsterId": "npc_dota_dark_carnival_submerge_frog",
+          "role": "captain",
+          "template": "linear",
+          "opening": 0,
+          "timed": 2,
+          "flood": 0,
+          "times": [
+            40,
+            65
+          ]
+        },
+        {
+          "monsterId": "npc_dota_dark_carnival_frog_mystic",
+          "role": "captain",
+          "template": "linear",
+          "opening": 0,
+          "timed": 1,
+          "flood": 0,
+          "times": [
+            55
+          ]
+        },
+        {
+          "monsterId": "npc_dota_dark_carnival_naga_siren",
+          "role": "captain",
+          "template": "arena",
+          "opening": 2,
+          "timed": 12,
+          "flood": 0,
+          "times": [
+            13,
+            24,
+            40,
+            51,
+            73,
+            89
+          ]
+        },
+        {
+          "monsterId": "npc_dota_dark_carnival_gaoler",
+          "role": "captain",
+          "template": "arena",
+          "opening": 1,
+          "timed": 3,
+          "flood": 0,
+          "times": [
+            29,
+            57,
+            84
+          ]
+        },
+        {
+          "monsterId": "npc_dota_dark_carnival_frog_shaman",
+          "role": "captain",
+          "template": "arena",
+          "opening": 0,
+          "timed": 5,
+          "flood": 2,
+          "times": [
+            7,
+            29,
+            51,
+            73,
+            94
+          ]
+        },
+        {
+          "monsterId": "npc_dota_dark_carnival_bubble_frog",
+          "role": "captain",
+          "template": "arena",
+          "opening": 0,
+          "timed": 13,
+          "flood": 6,
+          "times": [
+            13,
+            24,
+            35,
+            46,
+            68,
+            79,
+            89,
+            99
+          ]
+        },
+        {
+          "monsterId": "npc_dota_dark_carnival_stun_frog",
+          "role": "captain",
+          "template": "arena",
+          "opening": 0,
+          "timed": 6,
+          "flood": 0,
+          "times": [
+            13,
+            35,
+            46,
+            62,
+            79,
+            89
+          ]
+        },
+        {
+          "monsterId": "npc_dota_dark_carnival_frog_mystic",
+          "role": "captain",
+          "template": "arena",
+          "opening": 0,
+          "timed": 1,
+          "flood": 0,
+          "times": [
+            40
+          ]
+        },
+        {
+          "monsterId": "npc_dota_dark_carnival_submerge_frog",
+          "role": "captain",
+          "template": "arena",
+          "opening": 0,
+          "timed": 1,
+          "flood": 0,
+          "times": [
+            79
+          ]
+        }
+      ],
+      "stages": [
+        "关卡 3-2"
+      ],
+      "inRotation": true
+    },
+    "combat_1_bubble_frogs": {
+      "captainIds": [
+        "npc_dota_dark_carnival_bubble_frog"
+      ],
+      "bossIds": [],
+      "groups": [
+        {
+          "monsterId": "npc_dota_dark_carnival_bubble_frog",
+          "role": "captain",
+          "template": "linear",
+          "opening": 5,
+          "timed": 11,
+          "flood": 6,
+          "times": [
+            20,
+            30,
+            40,
+            45,
+            55,
+            65
+          ]
+        },
+        {
+          "monsterId": "npc_dota_dark_carnival_bubble_frog",
+          "role": "captain",
+          "template": "arena",
+          "opening": 1,
+          "timed": 15,
+          "flood": 6,
+          "times": [
+            11,
+            23,
+            29,
+            35,
+            41,
+            47,
+            53,
+            59,
+            62,
+            65
+          ]
+        }
+      ],
+      "stages": [
+        "关卡 1-1"
+      ],
+      "inRotation": true
+    },
+    "combat_2_stun_frogs": {
+      "captainIds": [
+        "npc_dota_dark_carnival_stun_frog"
+      ],
+      "bossIds": [],
+      "groups": [
+        {
+          "monsterId": "npc_dota_dark_carnival_stun_frog",
+          "role": "captain",
+          "template": "linear",
+          "opening": 4,
+          "timed": 9,
+          "flood": 4,
+          "times": [
+            20,
+            35,
+            40,
+            50,
+            65
+          ]
+        },
+        {
+          "monsterId": "npc_dota_dark_carnival_stun_frog",
+          "role": "captain",
+          "template": "arena",
+          "opening": 2,
+          "timed": 12,
+          "flood": 4,
+          "times": [
+            11,
+            23,
+            35,
+            41,
+            47,
+            56,
+            59,
+            62,
+            65
+          ]
+        }
+      ],
+      "stages": [
+        "关卡 1-2"
+      ],
+      "inRotation": true
+    },
+    "combat_3_frog_shaman": {
+      "captainIds": [
+        "npc_dota_dark_carnival_frog_shaman"
+      ],
+      "bossIds": [],
+      "groups": [
+        {
+          "monsterId": "npc_dota_dark_carnival_frog_shaman",
+          "role": "captain",
+          "template": "arena",
+          "opening": 1,
+          "timed": 6,
+          "flood": 2,
+          "times": [
+            5,
+            23,
+            29,
+            53,
+            62,
+            65
+          ]
+        }
+      ],
+      "stages": [
+        "关卡 1-3"
+      ],
+      "inRotation": true
+    },
+    "combat_4_tidehunter_automaton": {
+      "captainIds": [],
+      "bossIds": [
+        "npc_dota_tidehunter_automaton"
+      ],
+      "groups": [
+        {
+          "monsterId": "npc_dota_tidehunter_automaton",
+          "role": "boss",
+          "template": "arena",
+          "opening": 1,
+          "timed": 0,
+          "flood": 0,
+          "times": []
+        }
+      ],
+      "stages": [
+        "第 1 关：终章"
+      ],
+      "inRotation": true
+    },
+    "combat_6_submerge": {
+      "captainIds": [
+        "npc_dota_dark_carnival_bubble_frog",
+        "npc_dota_dark_carnival_submerge_frog"
+      ],
+      "bossIds": [],
+      "groups": [
+        {
+          "monsterId": "npc_dota_dark_carnival_submerge_frog",
+          "role": "captain",
+          "template": "arena",
+          "opening": 1,
+          "timed": 5,
+          "flood": 1,
+          "times": [
+            12,
+            26,
+            45,
+            59,
+            75
+          ]
+        },
+        {
+          "monsterId": "npc_dota_dark_carnival_bubble_frog",
+          "role": "captain",
+          "template": "arena",
+          "opening": 0,
+          "timed": 25,
+          "flood": 0,
+          "times": [
+            6,
+            19,
+            32,
+            39,
+            52,
+            59,
+            65,
+            69,
+            72,
+            77,
+            80,
+            83
+          ]
+        }
+      ],
+      "stages": [
+        "关卡 2-1"
+      ],
+      "inRotation": true
+    },
+    "combat_7_broodmother": {
+      "captainIds": [
+        "npc_dota_dark_carnival_broodmother",
+        "npc_dota_dark_carnival_bubble_frog"
+      ],
+      "bossIds": [],
+      "groups": [
+        {
+          "monsterId": "npc_dota_dark_carnival_broodmother",
+          "role": "captain",
+          "template": "linear",
+          "opening": 2,
+          "timed": 3,
+          "flood": 0,
+          "times": [
+            30,
+            50,
+            65
+          ]
+        },
+        {
+          "monsterId": "npc_dota_dark_carnival_bubble_frog",
+          "role": "captain",
+          "template": "linear",
+          "opening": 10,
+          "timed": 14,
+          "flood": 10,
+          "times": [
+            20,
+            30,
+            40,
+            50,
+            60,
+            65,
+            75,
+            85
+          ]
+        },
+        {
+          "monsterId": "npc_dota_dark_carnival_broodmother",
+          "role": "captain",
+          "template": "arena",
+          "opening": 2,
+          "timed": 3,
+          "flood": 0,
+          "times": [
+            26,
+            46,
+            66
+          ]
+        },
+        {
+          "monsterId": "npc_dota_dark_carnival_bubble_frog",
+          "role": "captain",
+          "template": "arena",
+          "opening": 0,
+          "timed": 24,
+          "flood": 10,
+          "times": [
+            16,
+            36,
+            46,
+            56,
+            66,
+            76,
+            84
+          ]
+        }
+      ],
+      "stages": [
+        "关卡 2-2"
+      ],
+      "inRotation": true
+    },
+    "combat_8_frog_mystics": {
+      "captainIds": [
+        "npc_dota_dark_carnival_frog_mystic",
+        "npc_dota_frog_melee_creep_medium"
+      ],
+      "bossIds": [],
+      "groups": [
+        {
+          "monsterId": "npc_dota_dark_carnival_frog_mystic",
+          "role": "captain",
+          "template": "arena",
+          "opening": 1,
+          "timed": 6,
+          "flood": 1,
+          "times": [
+            8,
+            24,
+            32,
+            48,
+            64,
+            80
+          ]
+        },
+        {
+          "monsterId": "npc_dota_frog_melee_creep_medium",
+          "role": "captain",
+          "template": "arena",
+          "opening": 0,
+          "timed": 33,
+          "flood": 3,
+          "times": [
+            16,
+            32,
+            40,
+            56,
+            72,
+            88
+          ]
+        }
+      ],
+      "stages": [
+        "关卡 2-3"
+      ],
+      "inRotation": true
+    },
+    "combat_9_morphling_automaton": {
+      "captainIds": [],
+      "bossIds": [
+        "npc_dota_morphling_automaton"
+      ],
+      "groups": [
+        {
+          "monsterId": "npc_dota_morphling_automaton",
+          "role": "boss",
+          "template": "arena",
+          "opening": 1,
+          "timed": 0,
+          "flood": 0,
+          "times": []
+        }
+      ],
+      "stages": [
+        "第 2 关：终章"
+      ],
+      "inRotation": true
+    },
+    "combat_11_snail_trebuchets": {
+      "captainIds": [
+        "npc_dota_dark_carnival_bubble_frog",
+        "npc_dota_dark_carnival_frog_shaman",
+        "npc_dota_snail_trebuchet"
+      ],
+      "bossIds": [],
+      "groups": [
+        {
+          "monsterId": "npc_dota_snail_trebuchet",
+          "role": "captain",
+          "template": "linear",
+          "opening": 3,
+          "timed": 3,
+          "flood": 0,
+          "times": [
+            15,
+            36,
+            61
+          ]
+        },
+        {
+          "monsterId": "npc_dota_dark_carnival_frog_shaman",
+          "role": "captain",
+          "template": "linear",
+          "opening": 0,
+          "timed": 10,
+          "flood": 0,
+          "times": [
+            8,
+            25,
+            36,
+            48,
+            61,
+            74,
+            88
+          ]
+        },
+        {
+          "monsterId": "npc_dota_dark_carnival_bubble_frog",
+          "role": "captain",
+          "template": "linear",
+          "opening": 0,
+          "timed": 6,
+          "flood": 10,
+          "times": [
+            15,
+            48
+          ]
+        }
+      ],
+      "stages": [],
+      "inRotation": false
+    },
+    "combat_1_cosmic_horrors": {
+      "captainIds": [
+        "npc_dota_dark_carnival_cosmic_jelly"
+      ],
+      "bossIds": [],
+      "groups": [
+        {
+          "monsterId": "npc_dota_dark_carnival_cosmic_jelly",
+          "role": "captain",
+          "template": "linear",
+          "opening": 4,
+          "timed": 7,
+          "flood": 5,
+          "times": [
+            25,
+            40,
+            55,
+            60
+          ]
+        },
+        {
+          "monsterId": "npc_dota_dark_carnival_cosmic_jelly",
+          "role": "captain",
+          "template": "arena",
+          "opening": 3,
+          "timed": 9,
+          "flood": 5,
+          "times": [
+            11,
+            23,
+            35,
+            41,
+            47,
+            53,
+            59,
+            62
+          ]
+        }
+      ],
+      "stages": [
+        "关卡 1-1"
+      ],
+      "inRotation": true
+    },
+    "combat_2_cosmic_siphon": {
+      "captainIds": [
+        "npc_dota_dark_carnival_death_prophet"
+      ],
+      "bossIds": [],
+      "groups": [
+        {
+          "monsterId": "npc_dota_dark_carnival_death_prophet",
+          "role": "captain",
+          "template": "linear",
+          "opening": 1,
+          "timed": 4,
+          "flood": 2,
+          "times": [
+            20,
+            35,
+            50,
+            65
+          ]
+        },
+        {
+          "monsterId": "npc_dota_dark_carnival_death_prophet",
+          "role": "captain",
+          "template": "arena",
+          "opening": 1,
+          "timed": 4,
+          "flood": 2,
+          "times": [
+            17,
+            29,
+            41,
+            62
+          ]
+        }
+      ],
+      "stages": [
+        "关卡 1-2"
+      ],
+      "inRotation": true
+    },
+    "combat_3_cosmic_impale": {
+      "captainIds": [
+        "npc_dota_dark_carnival_nyx_assassin"
+      ],
+      "bossIds": [],
+      "groups": [
+        {
+          "monsterId": "npc_dota_dark_carnival_nyx_assassin",
+          "role": "captain",
+          "template": "linear",
+          "opening": 3,
+          "timed": 3,
+          "flood": 1,
+          "times": [
+            20,
+            40,
+            50
+          ]
+        },
+        {
+          "monsterId": "npc_dota_dark_carnival_nyx_assassin",
+          "role": "captain",
+          "template": "arena",
+          "opening": 1,
+          "timed": 3,
+          "flood": 1,
+          "times": [
+            23,
+            41,
+            65
+          ]
+        }
+      ],
+      "stages": [
+        "关卡 1-3"
+      ],
+      "inRotation": true
+    },
+    "combat_3_cosmic_tentacle_valley": {
+      "captainIds": [
+        "npc_dota_dark_carnival_cosmic_jelly",
+        "npc_dota_dark_carnival_tendril_of_beyond"
+      ],
+      "bossIds": [],
+      "groups": [
+        {
+          "monsterId": "npc_dota_dark_carnival_cosmic_jelly",
+          "role": "captain",
+          "template": "linear",
+          "opening": 2,
+          "timed": 8,
+          "flood": 1,
+          "times": [
+            10,
+            20,
+            30,
+            40,
+            50,
+            55,
+            65,
+            75
+          ]
+        },
+        {
+          "monsterId": "npc_dota_dark_carnival_tendril_of_beyond",
+          "role": "captain",
+          "template": "linear",
+          "opening": 10,
+          "timed": 0,
+          "flood": 0,
+          "times": []
+        },
+        {
+          "monsterId": "npc_dota_dark_carnival_tendril_of_beyond",
+          "role": "captain",
+          "template": "arena",
+          "opening": 6,
+          "timed": 6,
+          "flood": 0,
+          "times": [
+            11,
+            23,
+            35,
+            47,
+            56,
+            62
+          ]
+        },
+        {
+          "monsterId": "npc_dota_dark_carnival_cosmic_jelly",
+          "role": "captain",
+          "template": "arena",
+          "opening": 1,
+          "timed": 3,
+          "flood": 1,
+          "times": [
+            23,
+            41,
+            65
+          ]
+        }
+      ],
+      "stages": [
+        "关卡 1-3"
+      ],
+      "inRotation": true
+    },
+    "combat_4_pugna_automaton": {
+      "captainIds": [],
+      "bossIds": [
+        "npc_dota_pugna_automaton"
+      ],
+      "groups": [
+        {
+          "monsterId": "npc_dota_pugna_automaton",
+          "role": "boss",
+          "template": "arena",
+          "opening": 1,
+          "timed": 0,
+          "flood": 0,
+          "times": []
+        }
+      ],
+      "stages": [
+        "第 1 关：终章"
+      ],
+      "inRotation": true
+    },
+    "combat_6_splitting_horrors": {
+      "captainIds": [
+        "npc_dota_dark_carnival_cosmic_jelly",
+        "npc_dota_dark_carnival_splitting_horror_large"
+      ],
+      "bossIds": [],
+      "groups": [
+        {
+          "monsterId": "npc_dota_dark_carnival_splitting_horror_large",
+          "role": "captain",
+          "template": "linear",
+          "opening": 2,
+          "timed": 2,
+          "flood": 3,
+          "times": [
+            40,
+            60
+          ]
+        },
+        {
+          "monsterId": "npc_dota_dark_carnival_cosmic_jelly",
+          "role": "captain",
+          "template": "linear",
+          "opening": 4,
+          "timed": 4,
+          "flood": 0,
+          "times": [
+            20,
+            30,
+            50,
+            70
+          ]
+        },
+        {
+          "monsterId": "npc_dota_dark_carnival_splitting_horror_large",
+          "role": "captain",
+          "template": "arena",
+          "opening": 2,
+          "timed": 7,
+          "flood": 3,
+          "times": [
+            12,
+            24,
+            36,
+            48,
+            60,
+            70,
+            78
+          ]
+        },
+        {
+          "monsterId": "npc_dota_dark_carnival_cosmic_jelly",
+          "role": "captain",
+          "template": "arena",
+          "opening": 1,
+          "timed": 16,
+          "flood": 0,
+          "times": [
+            12,
+            24,
+            36,
+            48,
+            60,
+            70,
+            78
+          ]
+        }
+      ],
+      "stages": [
+        "关卡 2-1"
+      ],
+      "inRotation": true
+    },
+    "combat_7_cosmic_ogre_seals": {
+      "captainIds": [
+        "npc_dota_dark_carnival_undead_ogre_seal"
+      ],
+      "bossIds": [],
+      "groups": [
+        {
+          "monsterId": "npc_dota_dark_carnival_undead_ogre_seal",
+          "role": "captain",
+          "template": "linear",
+          "opening": 3,
+          "timed": 5,
+          "flood": 1,
+          "times": [
+            20,
+            40,
+            50,
+            65,
+            85
+          ]
+        },
+        {
+          "monsterId": "npc_dota_dark_carnival_undead_ogre_seal",
+          "role": "captain",
+          "template": "arena",
+          "opening": 1,
+          "timed": 4,
+          "flood": 1,
+          "times": [
+            18,
+            42,
+            54,
+            66
+          ]
+        }
+      ],
+      "stages": [
+        "关卡 2-2"
+      ],
+      "inRotation": true
+    },
+    "combat_8_cosmic_tusks": {
+      "captainIds": [
+        "npc_dota_dark_carnival_undead_tusk"
+      ],
+      "bossIds": [],
+      "groups": [
+        {
+          "monsterId": "npc_dota_dark_carnival_undead_tusk",
+          "role": "captain",
+          "template": "linear",
+          "opening": 3,
+          "timed": 3,
+          "flood": 1,
+          "times": [
+            30,
+            50,
+            70
+          ]
+        },
+        {
+          "monsterId": "npc_dota_dark_carnival_undead_tusk",
+          "role": "captain",
+          "template": "arena",
+          "opening": 1,
+          "timed": 4,
+          "flood": 1,
+          "times": [
+            18,
+            36,
+            48,
+            72
+          ]
+        }
+      ],
+      "stages": [
+        "关卡 2-3"
+      ],
+      "inRotation": true
+    },
+    "combat_9_lich_automaton": {
+      "captainIds": [],
+      "bossIds": [
+        "npc_dota_lich_automaton"
+      ],
+      "groups": [
+        {
+          "monsterId": "npc_dota_lich_automaton",
+          "role": "boss",
+          "template": "arena",
+          "opening": 1,
+          "timed": 0,
+          "flood": 0,
+          "times": []
+        }
+      ],
+      "stages": [
+        "第 2 关：终章"
+      ],
+      "inRotation": true
+    },
+    "combat_11_undying": {
+      "captainIds": [
+        "npc_dota_dark_carnival_cosmic_jelly",
+        "npc_dota_dark_carnival_death_prophet",
+        "npc_dota_dark_carnival_undying_clown"
+      ],
+      "bossIds": [],
+      "groups": [
+        {
+          "monsterId": "npc_dota_dark_carnival_undying_clown",
+          "role": "captain",
+          "template": "arena",
+          "opening": 1,
+          "timed": 4,
+          "flood": 0,
+          "times": [
+            28,
+            54,
+            65
+          ]
+        },
+        {
+          "monsterId": "npc_dota_dark_carnival_cosmic_jelly",
+          "role": "captain",
+          "template": "arena",
+          "opening": 0,
+          "timed": 4,
+          "flood": 6,
+          "times": [
+            12,
+            33,
+            70,
+            84
+          ]
+        },
+        {
+          "monsterId": "npc_dota_dark_carnival_death_prophet",
+          "role": "captain",
+          "template": "arena",
+          "opening": 0,
+          "timed": 2,
+          "flood": 0,
+          "times": [
+            23,
+            75
+          ]
+        }
+      ],
+      "stages": [
+        "关卡 3-1"
+      ],
+      "inRotation": true
+    },
+    "combat_12_cosmic_voids": {
+      "captainIds": [
+        "npc_dota_dark_carnival_cosmic_jelly",
+        "npc_dota_dark_carnival_faceless_void"
+      ],
+      "bossIds": [],
+      "groups": [
+        {
+          "monsterId": "npc_dota_dark_carnival_faceless_void",
+          "role": "captain",
+          "template": "linear",
+          "opening": 2,
+          "timed": 4,
+          "flood": 1,
+          "times": [
+            30,
+            50,
+            55,
+            80
+          ]
+        },
+        {
+          "monsterId": "npc_dota_dark_carnival_cosmic_jelly",
+          "role": "captain",
+          "template": "linear",
+          "opening": 3,
+          "timed": 12,
+          "flood": 0,
+          "times": [
+            20,
+            25,
+            30,
+            45,
+            50,
+            70,
+            80,
+            90,
+            100
+          ]
+        },
+        {
+          "monsterId": "npc_dota_dark_carnival_faceless_void",
+          "role": "captain",
+          "template": "arena",
+          "opening": 2,
+          "timed": 4,
+          "flood": 1,
+          "times": [
+            21,
+            42,
+            63,
+            84
+          ]
+        },
+        {
+          "monsterId": "npc_dota_dark_carnival_cosmic_jelly",
+          "role": "captain",
+          "template": "arena",
+          "opening": 2,
+          "timed": 15,
+          "flood": 0,
+          "times": [
+            14,
+            28,
+            35,
+            49,
+            63,
+            77,
+            91,
+            98
+          ]
+        }
+      ],
+      "stages": [
+        "关卡 3-2"
+      ],
+      "inRotation": true
+    },
+    "combat_1_slime_launchers": {
+      "captainIds": [
+        "npc_dota_slime_launcher"
+      ],
+      "bossIds": [],
+      "groups": [
+        {
+          "monsterId": "npc_dota_slime_launcher",
+          "role": "captain",
+          "template": "linear",
+          "opening": 3,
+          "timed": 8,
+          "flood": 5,
+          "times": [
+            20,
+            25,
+            30,
+            40,
+            45,
+            50,
+            60,
+            65
+          ]
+        },
+        {
+          "monsterId": "npc_dota_slime_launcher",
+          "role": "captain",
+          "template": "arena",
+          "opening": 2,
+          "timed": 11,
+          "flood": 5,
+          "times": [
+            11,
+            17,
+            23,
+            29,
+            35,
+            41,
+            47,
+            53
+          ]
+        }
+      ],
+      "stages": [],
+      "inRotation": false
+    },
+    "combat_3_nyx_bugs": {
+      "captainIds": [
+        "npc_dota_dark_carnival_nyx_assassin"
+      ],
+      "bossIds": [],
+      "groups": [
+        {
+          "monsterId": "npc_dota_dark_carnival_nyx_assassin",
+          "role": "captain",
+          "template": "linear",
+          "opening": 3,
+          "timed": 3,
+          "flood": 1,
+          "times": [
+            20,
+            40,
+            50
+          ]
+        },
+        {
+          "monsterId": "npc_dota_dark_carnival_nyx_assassin",
+          "role": "captain",
+          "template": "arena",
+          "opening": 1,
+          "timed": 3,
+          "flood": 1,
+          "times": [
+            23,
+            41,
+            65
+          ]
+        }
+      ],
+      "stages": [],
+      "inRotation": false
+    },
+    "combat_2_exploding_bugs": {
+      "captainIds": [
+        "npc_dota_bug_melee_creep_giant"
+      ],
+      "bossIds": [],
+      "groups": [
+        {
+          "monsterId": "npc_dota_bug_melee_creep_giant",
+          "role": "captain",
+          "template": "linear",
+          "opening": 4,
+          "timed": 6,
+          "flood": 3,
+          "times": [
+            20,
+            30,
+            40,
+            50,
+            55,
+            60
+          ]
+        },
+        {
+          "monsterId": "npc_dota_bug_melee_creep_giant",
+          "role": "captain",
+          "template": "arena",
+          "opening": 2,
+          "timed": 8,
+          "flood": 3,
+          "times": [
+            17,
+            23,
+            29,
+            35,
+            41,
+            47,
+            53,
+            59
+          ]
+        }
+      ],
+      "stages": [],
+      "inRotation": false
+    },
+    "combat_6_bug": {
+      "captainIds": [],
+      "bossIds": [],
+      "groups": [],
+      "stages": [],
+      "inRotation": false
+    },
+    "combat_7_bug": {
+      "captainIds": [],
+      "bossIds": [],
+      "groups": [],
+      "stages": [],
+      "inRotation": false
+    },
+    "combat_8_bug": {
+      "captainIds": [],
+      "bossIds": [],
+      "groups": [],
+      "stages": [],
+      "inRotation": false
+    },
+    "combat_11_bug": {
+      "captainIds": [],
+      "bossIds": [],
+      "groups": [],
+      "stages": [],
+      "inRotation": false
+    },
+    "combat_12_sandstinger": {
+      "captainIds": [
+        "npc_dota_bug_melee_creep_giant",
+        "npc_dota_sandstinger",
+        "npc_dota_slime_launcher"
+      ],
+      "bossIds": [],
+      "groups": [
+        {
+          "monsterId": "npc_dota_sandstinger",
+          "role": "captain",
+          "template": "linear",
+          "opening": 1,
+          "timed": 0,
+          "flood": 0,
+          "times": []
+        },
+        {
+          "monsterId": "npc_dota_slime_launcher",
+          "role": "captain",
+          "template": "linear",
+          "opening": 3,
+          "timed": 8,
+          "flood": 5,
+          "times": [
+            20,
+            30,
+            40,
+            50,
+            60,
+            70,
+            80,
+            90
+          ]
+        },
+        {
+          "monsterId": "npc_dota_bug_melee_creep_giant",
+          "role": "captain",
+          "template": "linear",
+          "opening": 2,
+          "timed": 6,
+          "flood": 2,
+          "times": [
+            20,
+            30,
+            40,
+            50,
+            60,
+            70
+          ]
+        },
+        {
+          "monsterId": "npc_dota_sandstinger",
+          "role": "captain",
+          "template": "arena",
+          "opening": 1,
+          "timed": 0,
+          "flood": 0,
+          "times": []
+        },
+        {
+          "monsterId": "npc_dota_slime_launcher",
+          "role": "captain",
+          "template": "arena",
+          "opening": 2,
+          "timed": 11,
+          "flood": 5,
+          "times": [
+            17,
+            29,
+            41,
+            53,
+            65,
+            71,
+            77,
+            83
+          ]
+        },
+        {
+          "monsterId": "npc_dota_bug_melee_creep_giant",
+          "role": "captain",
+          "template": "arena",
+          "opening": 2,
+          "timed": 8,
+          "flood": 2,
+          "times": [
+            17,
+            29,
+            41,
+            53,
+            65,
+            71,
+            77,
+            83
+          ]
+        }
+      ],
+      "stages": [],
+      "inRotation": false
+    },
+    "combat_12_smash_bashy": {
+      "captainIds": [
+        "npc_dota_dark_carnival_bashy",
+        "npc_dota_dark_carnival_bubble_frog",
+        "npc_dota_dark_carnival_frog_shaman",
+        "npc_dota_dark_carnival_smashy"
+      ],
+      "bossIds": [],
+      "groups": [
+        {
+          "monsterId": "npc_dota_dark_carnival_smashy",
+          "role": "captain",
+          "template": "arena",
+          "opening": 1,
+          "timed": 0,
+          "flood": 0,
+          "times": []
+        },
+        {
+          "monsterId": "npc_dota_dark_carnival_bashy",
+          "role": "captain",
+          "template": "arena",
+          "opening": 0,
+          "timed": 1,
+          "flood": 0,
+          "times": [
+            52
+          ]
+        },
+        {
+          "monsterId": "npc_dota_dark_carnival_bubble_frog",
+          "role": "captain",
+          "template": "arena",
+          "opening": 0,
+          "timed": 0,
+          "flood": 6,
+          "times": []
+        },
+        {
+          "monsterId": "npc_dota_dark_carnival_frog_shaman",
+          "role": "captain",
+          "template": "arena",
+          "opening": 0,
+          "timed": 0,
+          "flood": 2,
+          "times": []
+        }
+      ],
+      "stages": [],
+      "inRotation": false
+    },
+    "starting_room": {
+      "captainIds": [],
+      "bossIds": [],
+      "groups": [],
+      "stages": [
+        "后台"
+      ],
+      "inRotation": true
+    },
+    "combat_13_holdout_stadium": {
+      "captainIds": [],
+      "bossIds": [],
+      "groups": [],
+      "stages": [
+        "关卡 3-3"
+      ],
+      "inRotation": true,
+      "holdoutHeavyTimes": [
+        60,
+        90
+      ],
+      "holdoutFloodGroups": 8,
+      "holdoutFloodCaptainsPerGroup": 1
+    },
+    "combat_15_cogliacci": {
+      "captainIds": [],
+      "bossIds": [
+        "npc_dota_boss_cogliacci"
+      ],
+      "groups": [
+        {
+          "monsterId": "npc_dota_boss_cogliacci",
+          "role": "boss",
+          "template": "arena",
+          "opening": 1,
+          "timed": 0,
+          "flood": 0,
+          "times": []
+        }
+      ],
+      "stages": [
+        "盛大终场"
+      ],
+      "inRotation": true
+    },
+    "combat_15_aghanim": {
+      "captainIds": [],
+      "bossIds": [
+        "npc_dota_boss_aghanim"
+      ],
+      "groups": [
+        {
+          "monsterId": "npc_dota_boss_aghanim",
+          "role": "boss",
+          "template": "arena",
+          "opening": 1,
+          "timed": 0,
+          "flood": 0,
+          "times": []
+        }
+      ],
+      "stages": [
+        "隐藏首领"
+      ],
+      "inRotation": true
+    },
+    "combat_16_cogliacci_transformed": {
+      "captainIds": [],
+      "bossIds": [
+        "npc_dota_boss_cogliacci"
+      ],
+      "groups": [
+        {
+          "monsterId": "npc_dota_boss_cogliacci",
+          "role": "boss",
+          "template": "arena",
+          "opening": 1,
+          "timed": 0,
+          "flood": 0,
+          "times": []
+        }
+      ],
+      "stages": [
+        "安可"
+      ],
+      "inRotation": true
+    },
+    "bonus_unicycle_race": {
+      "captainIds": [],
+      "bossIds": [],
+      "groups": [],
+      "stages": [
+        "杂耍表演 1"
+      ],
+      "inRotation": true
+    },
+    "bonus_player_battle": {
+      "captainIds": [],
+      "bossIds": [],
+      "groups": [],
+      "stages": [
+        "杂耍表演 2"
+      ],
+      "inRotation": true
+    },
+    "bonus_tight_rope": {
+      "captainIds": [],
+      "bossIds": [],
+      "groups": [],
+      "stages": [
+        "杂耍表演 1"
+      ],
+      "inRotation": true
+    },
+    "bonus_rolling_globe": {
+      "captainIds": [],
+      "bossIds": [],
+      "groups": [],
+      "stages": [
+        "杂耍表演 1"
+      ],
+      "inRotation": true
+    },
+    "bonus_hero_cannonball": {
+      "captainIds": [],
+      "bossIds": [],
+      "groups": [],
+      "stages": [
+        "杂耍表演 2"
+      ],
+      "inRotation": true
+    },
+    "bonus_mystery_box": {
+      "captainIds": [],
+      "bossIds": [],
+      "groups": [],
+      "stages": [
+        "杂耍表演 2"
+      ],
+      "inRotation": true
+    },
+    "bonus_chicken": {
+      "captainIds": [],
+      "bossIds": [],
+      "groups": [],
+      "stages": [],
+      "inRotation": false
+    }
+  },
+  "eliteTrashHealthFloors": {
+    "2": 2450,
+    "3": 3900,
+    "6": 6925,
+    "7": 9175,
+    "8": 10725,
+    "11": 21450,
+    "12": 30750
+  },
+  "bossRoundIndices": [
+    4,
+    9
+  ]
+}

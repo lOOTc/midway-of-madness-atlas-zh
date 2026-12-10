@@ -13,7 +13,7 @@ ROOT = Path(__file__).resolve().parents[1]
 SLUG = "midway-of-madness-atlas-zh"
 SITE_PATHS = [
     ".gitignore", ".nojekyll", "README.md", "index.html", "app.js", "catalog.js",
-    "profiles.js", "teams.js", "world.js", "style.css", "teams.css", "assets", "data", "scripts",
+    "profiles.js", "teams.js", "world.js", "battle.js", "style.css", "teams.css", "assets", "data", "scripts",
 ]
 
 def run(*cmd, capture=False, check=True):
