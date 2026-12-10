@@ -5,6 +5,8 @@ window.renderProfiles=(root,c,params)=>{
   const newState=()=>({version:1,members:[],active:'',squad:[]});
   const validId=v=>typeof v==='string'&&/^[\w-]{1,80}$/.test(v);
   const newId=()=>globalThis.crypto?.randomUUID?.()||('p-'+Date.now().toString(36)+'-'+Math.random().toString(36).slice(2));
+  const requestedFriends=[...new Set((params.get('friends')||'').split(',').map(s=>s.trim()).filter(s=>/^[1-9]\d{0,9}$/.test(s)&&Number(s)<=4294967295))];
+  const hasFriend=(s,code)=>s.members.some(p=>p.id==='steam-'+code||p.name===code);
   function parseState(text){
     const s=JSON.parse(text);
     if(s?.version!==1||!Array.isArray(s.members)||!Array.isArray(s.squad)||s.squad.length>4)throw Error('文件版本或车队结构不受支持。');
@@ -28,7 +30,7 @@ window.renderProfiles=(root,c,params)=>{
   catch(err){storageError='浏览器档案无法读取：'+err.message+'。可用备份恢复。';safe=false;}
   function latest(){const s=localStorage.getItem(KEY);return s?parseState(s):newState();}
   function change(fn){
-    try{if(!safe)throw Error('请先导入有效档案。');const s=latest();fn(s);localStorage.setItem(KEY,JSON.stringify(s));state=s;flash='';draw();}
+    try{if(!safe)throw Error('请先导入有效档案。');const s=latest();const message=fn(s);localStorage.setItem(KEY,JSON.stringify(s));state=s;flash=typeof message==='string'?message:'';draw();}
     catch(err){flash='未保存。'+err.message;draw();}
   }
   const member=s=>s.members.find(p=>p.id===s.active);
@@ -37,7 +39,9 @@ window.renderProfiles=(root,c,params)=>{
   const selOpts=(s)=>s.members.map(p=>`<option value="${e(p.id)}" ${p.id===s.active?'selected':''}>${e(p.name)}</option>`).join('');
   function draw(){
     const p=member(state),active=state.members.filter(p=>state.squad.includes(p.id));
+    const pending=requestedFriends.filter(code=>!hasFriend(state,code));
     root.innerHTML=`<div class="profiles">${title('车队档案','在这台设备上登记每名队员的进度，选择最多四名队员对照本次刷取目标。')}
+    ${requestedFriends.length?group('按 Steam 好友号加入车队',`<div class="pills">${requestedFriends.map(code=>'<span class="chip">'+e(code)+(hasFriend(state,code)?' · 已登记':'')+'</span>').join('')}</div>${pending.length?'<button type="button" class="action primary gap" id="add-friends">将 '+pending.length+' 位队员加入本机档案</button>':'<p class="hint gap">名单中的队员均已登记。</p>'}`):''}
     <div class="toolbar"><form id="new-profile" class="toolrow"><label>队员名 <input id="pname" type="text" required maxlength="50" placeholder="输入昵称"></label><button class="action primary">${icon('person-plus')} 添加队员</button></form>
     <button class="action" id="save-file">${icon('download')} 导出备份</button><button class="action" id="load-file">${icon('upload')} 导入备份</button><input id="file" type="file" accept=".json,application/json" hidden></div>
     <p class="${storageError?'bad':'hint'}" aria-live="polite">${e(flash||storageError||'进度自动保存在当前浏览器。换设备前请导出 JSON 备份。')}</p>
@@ -45,6 +49,17 @@ window.renderProfiles=(root,c,params)=>{
     <div class="pills profiletabs"><button class="tab ${panel==='heroes'?'active':''}" data-panel="heroes">英雄通关</button><button class="tab ${panel==='achievements'?'active':''}" data-panel="achievements">成就 ${p.achievements.length} / ${data.achievements.length}</button></div><div id="personal"></div></section>
     ${group('四人队伍进度对照',`<div class="pills">${state.members.map(v=>`<label class="chip chk">${checkbox(v.id,state.squad.includes(v.id),'data-squad',v.name)} ${e(v.name)}</label>`).join('')}</div>${active.length?`<div class="toolbar gap"><label>查看 <select id="compareTab"><option value="heroes" ${compareTab==='heroes'?'selected':''}>英雄通关</option><option value="achievements" ${compareTab==='achievements'?'selected':''}>成就完成</option></select></label>${compareTab==='heroes'?`<label>难度 <select id="cmpLevel">${options(levels,level)}</select></label>`:''}</div><div class="tablewrap"><table><thead><tr><th>${compareTab==='heroes'?'英雄':'成就'}</th>${active.map(v=>`<th>${e(v.name)}</th>`).join('')}</tr></thead><tbody>${(compareTab==='heroes'?data.heroes:data.achievements).map(x=>`<tr><td><a href="${path(compareTab==='heroes'?'hero':'achievement',x.id)}">${e(x.name)}</a></td>${active.map(v=>{const ok=compareTab==='heroes'?v.heroes[x.id]?.clear.includes(level):v.achievements.includes(x.id);return `<td class="${ok?'yes':'muted'}">${ok?'已完成':'待完成'}${level===5&&compareTab==='heroes'&&v.heroes[x.id]?.insanity?' · '+v.heroes[x.id].insanity+' 层':''}</td>`;}).join('')}</tr>`).join('')}</tbody></table></div>`:'<p class="hint gap">勾选本次一起游戏的队员后，即可查看各自缺少的英雄或成就。</p>'}`)}`:'<div class="empty gap">添加第一名队员，即可登记英雄通关与成就。</div>'}</div>`;
     root.querySelector('#new-profile').onsubmit=ev=>{ev.preventDefault();const name=root.querySelector('#pname').value.trim();if(!name)return;change(s=>{const id=newId();s.members.push({id,name,achievements:[],heroes:{}});s.active=id;if(s.squad.length<4)s.squad.push(id);});};
+    const addFriends=root.querySelector('#add-friends');
+    if(addFriends)addFriends.onclick=()=>change(s=>{
+      const missing=requestedFriends.filter(code=>!hasFriend(s,code));
+      for(const code of missing){
+        const id='steam-'+code;
+        s.members.push({id,name:code,achievements:[],heroes:{}});
+        if(!s.active)s.active=id;
+        if(s.squad.length<4)s.squad.push(id);
+      }
+      return '已加入 '+missing.length+' 名队员，可在当前队员栏修改昵称。';
+    });
     root.querySelector('#save-file').onclick=()=>{
       try{const s=latest();const url=URL.createObjectURL(new Blob([JSON.stringify(s,null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download='迷乱奇境-车队档案.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}
       catch(err){flash='导出未完成。'+err.message;draw();}
